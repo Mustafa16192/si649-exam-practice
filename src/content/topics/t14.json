@@ -1,0 +1,2380 @@
+[
+  {
+    "id": "t14-01",
+    "topic": "t14",
+    "difficulty": "foundation",
+    "concept": "Declarative grammar: data, mark and encoding",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "In Altair, which specification describes one point per observation, with measured temperature on x and measured yield on y?",
+    "explanation": "A chart specification must identify both the mark and the data-to-channel mappings. Point geometry alone does not establish what either axis means.",
+    "sources": [
+      {
+        "label": "Altair: encoding fields and semantic types",
+        "url": "https://altair-viz.github.io/user_guide/encodings/index.html"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use the observation table and mark_point(); field-to-axis mappings are inferred from the task description.",
+        "explanation": "Altair needs encoding fields; a natural-language analytical goal does not specify their mappings."
+      },
+      {
+        "id": "b",
+        "text": "Use the observation table, mark_point(), and quantitative encodings for temperature and yield.",
+        "explanation": "The table supplies observations, the point mark supplies geometry, and the encodings map fields to positions."
+      },
+      {
+        "id": "c",
+        "text": "Use axis titles 'temperature' and 'yield'; titles determine which fields are plotted.",
+        "explanation": "Titles label guides but do not bind data fields to channels."
+      },
+      {
+        "id": "d",
+        "text": "Aggregate all observations into one row before using mark_point().",
+        "explanation": "That changes the observation granularity and prevents one point per original observation."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t14-02",
+    "topic": "t14",
+    "difficulty": "foundation",
+    "concept": "Semantic type versus storage type",
+    "relatedTopics": [
+      "t02",
+      "t06"
+    ],
+    "prompt": "A table stores district IDs as integers 101, 205 and 309. The IDs are names, with no meaningful magnitude or order. Which Altair color encoding states their intended semantics?",
+    "explanation": "Choose an encoding type from the meaning of a field, not merely from its integer, string or date-like representation.",
+    "sources": [
+      {
+        "label": "Altair: encoding fields and semantic types",
+        "url": "https://altair-viz.github.io/user_guide/encodings/index.html"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "color='district_id:Q'",
+        "explanation": "Quantitative treats the IDs as magnitudes, implying numerical relationships that are absent."
+      },
+      {
+        "id": "b",
+        "text": "color='district_id:O'",
+        "explanation": "Ordinal would assert a meaningful category order, which the prompt excludes."
+      },
+      {
+        "id": "c",
+        "text": "color='district_id:T'",
+        "explanation": "Temporal would treat the field as time, which these identifiers do not represent."
+      },
+      {
+        "id": "d",
+        "text": "color='district_id:N'",
+        "explanation": "Nominal describes unordered identities even when their storage representation is numeric."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t14-03",
+    "topic": "t14",
+    "difficulty": "foundation",
+    "concept": "Scale mappings versus guides",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "In D3 7.x, x is a linear scale with domain [0, 100] and range [0, 400]. Which statement correctly separates the scale from an axis?",
+    "explanation": "Marks and an axis can share a scale, but each must be rendered using that scale. Neither the axis title nor the axis call assigns mark positions.",
+    "sources": [
+      {
+        "label": "D3: continuous linear scales and inversion",
+        "url": "https://d3js.org/d3-scale/linear"
+      },
+      {
+        "label": "D3: axis generators and tick formatting",
+        "url": "https://d3js.org/d3-axis"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "x maps data values to coordinates; an axis built from x draws a guide to that mapping.",
+        "explanation": "The scale is a function, while the axis creates or updates visible ticks and labels."
+      },
+      {
+        "id": "b",
+        "text": "The domain contains pixel positions and the range contains observations.",
+        "explanation": "This reverses the data input and visual output roles stated in the prompt."
+      },
+      {
+        "id": "c",
+        "text": "Calling axisBottom(x) automatically sets every circle's cx attribute.",
+        "explanation": "An axis generator does not bind the scale to arbitrary marks."
+      },
+      {
+        "id": "d",
+        "text": "Changing an axis title changes x's numerical domain.",
+        "explanation": "A title describes the guide; it does not redefine the scale function."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t14-04",
+    "topic": "t14",
+    "difficulty": "foundation",
+    "concept": "Band scales for categorical positions",
+    "relatedTopics": [
+      "t02",
+      "t04"
+    ],
+    "prompt": "A D3 7.x bar chart needs equally spaced category bands for three unrelated product names, with a usable width for each bar. Which scale directly provides this?",
+    "explanation": "Band position and color identity solve different encoding problems. A categorical position scale can allocate both a band's start and its width.",
+    "sources": [
+      {
+        "label": "D3: band scales",
+        "url": "https://d3js.org/d3-scale/band"
+      },
+      {
+        "label": "D3: ordinal scales and explicit domains",
+        "url": "https://d3js.org/d3-scale/ordinal"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "scaleLinear with names as numerical endpoints.",
+        "explanation": "Unordered names do not form the numeric domain required for this linear mapping."
+      },
+      {
+        "id": "b",
+        "text": "scaleTime with one product assigned to each invented date.",
+        "explanation": "Inventing dates introduces temporal meaning that the product names do not have."
+      },
+      {
+        "id": "c",
+        "text": "scaleBand with the product names as its domain and a pixel interval as its range.",
+        "explanation": "Band scales partition a continuous output interval into category bands and expose bandwidth()."
+      },
+      {
+        "id": "d",
+        "text": "scaleOrdinal with a list of fill colors as its range.",
+        "explanation": "That maps categories to colors, not to position bands with a computed bandwidth."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t14-05",
+    "topic": "t14",
+    "difficulty": "foundation",
+    "concept": "Explicit numeric conversion before sorting",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "A D3 7.x csvParse call has no row converter. The duration field contains the nonempty strings '9', '12' and '100'. You need ascending numerical order. Which approach is appropriate?",
+    "explanation": "D3's default CSV parsing returns string fields. Parsing, validation and numerical ordering are data preparation tasks, independent of how tick labels look.",
+    "sources": [
+      {
+        "label": "D3: delimited data and row conversion",
+        "url": "https://d3js.org/d3-dsv"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Raw CSV field values",
+      "columns": [
+        "Record",
+        "duration (string)"
+      ],
+      "rows": [
+        [
+          "A",
+          "9"
+        ],
+        [
+          "B",
+          "12"
+        ],
+        [
+          "C",
+          "100"
+        ]
+      ],
+      "note": "Synthetic input records; quotes in the prompt indicate string storage."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sort the original duration strings lexicographically.",
+        "explanation": "That yields '100', '12', '9', which is not ascending numerical order."
+      },
+      {
+        "id": "b",
+        "text": "Use the first character of each duration to choose the order.",
+        "explanation": "A leading digit does not determine the magnitude of a multi-digit value."
+      },
+      {
+        "id": "c",
+        "text": "Convert duration to a number, validate it, then sort with (a, b) => a.duration - b.duration.",
+        "explanation": "This makes the intended numerical comparison explicit and permits malformed records to be handled."
+      },
+      {
+        "id": "d",
+        "text": "Convert only the axis labels after sorting the original strings.",
+        "explanation": "Changing displayed labels cannot repair an already incorrect data order."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t14-06",
+    "topic": "t14",
+    "difficulty": "foundation",
+    "concept": "Conditional encodings versus filtering",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "Using Altair 5.5's parameter API, a point chart encodes opacity with alt.when(brush).then(alt.value(1)).otherwise(alt.value(0.15)). No filter transform is present. What does this specification do?",
+    "explanation": "Selection state can drive several behaviors. A conditional encoding expresses highlighting; transform_filter expresses row inclusion.",
+    "sources": [
+      {
+        "label": "Altair: parameters, conditions and filters",
+        "url": "https://altair-viz.github.io/user_guide/interactions/parameters.html"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "It changes the opacity of matching and nonmatching points while retaining their rows.",
+        "explanation": "A conditional channel changes appearance without removing records from the dataflow."
+      },
+      {
+        "id": "b",
+        "text": "It removes nonmatching rows before all aggregations.",
+        "explanation": "Removing rows requires a filtering operation, not merely conditional opacity."
+      },
+      {
+        "id": "c",
+        "text": "It replaces the nonmatching measurements with zero.",
+        "explanation": "A visual condition does not rewrite the encoded numerical fields."
+      },
+      {
+        "id": "d",
+        "text": "It guarantees that the x and y domains shrink to the brush extent.",
+        "explanation": "Conditional opacity alone does not make the positional domains follow the selection."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t14-07",
+    "topic": "t14",
+    "difficulty": "foundation",
+    "concept": "Registering a bound variable parameter",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "In Altair 5.5, cutoff = alt.param(value=20, bind=alt.binding_range(min=0, max=100)) is used in a chart's filter expression. Which chart method explicitly registers this parameter and its binding?",
+    "explanation": "A variable parameter supplies a value that expressions can reference. The chart's parameter declaration connects the value and its browser input binding.",
+    "sources": [
+      {
+        "label": "Altair: parameters, conditions and filters",
+        "url": "https://altair-viz.github.io/user_guide/interactions/parameters.html"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "mark_point(cutoff)",
+        "explanation": "Mark construction is not the operation for registering a parameter."
+      },
+      {
+        "id": "b",
+        "text": "configure_axis(cutoff)",
+        "explanation": "Axis styling does not register a variable parameter."
+      },
+      {
+        "id": "c",
+        "text": "transform_fold([cutoff])",
+        "explanation": "Fold reshapes fields; it does not attach a slider parameter to a chart."
+      },
+      {
+        "id": "d",
+        "text": "add_params(cutoff)",
+        "explanation": "The parameter must be included in the chart specification so its value and input binding can participate."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t14-08",
+    "topic": "t14",
+    "difficulty": "foundation",
+    "concept": "Entity identity in a data join",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A D3 7.x scatterplot reorders patient records whenever a score changes. Patient IDs are unique and stable. Which join best preserves each patient's existing circle across the reorder?",
+    "explanation": "Keys express which entity a mark represents. Sorting order, mutable attributes and identity are separate concepts.",
+    "sources": [
+      {
+        "label": "D3: data joins and stable keys",
+        "url": "https://d3js.org/d3-selection/joining"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "selection.data(records), relying on array index",
+        "explanation": "An index join matches positions, so a reordered patient can inherit another patient's element."
+      },
+      {
+        "id": "b",
+        "text": "selection.data(records, d => d.patientId)",
+        "explanation": "The stable unique identifier matches an entity to its previous element despite changes in array position."
+      },
+      {
+        "id": "c",
+        "text": "selection.data(records, d => d.score)",
+        "explanation": "Scores can change or be shared; neither stability nor uniqueness is guaranteed."
+      },
+      {
+        "id": "d",
+        "text": "Delete every circle and recreate all circles after each sort.",
+        "explanation": "Recreation can draw the values but discards the element identity the task asks to preserve."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t14-09",
+    "topic": "t14",
+    "difficulty": "foundation",
+    "concept": "Specifying aggregation and categorical grammar",
+    "relatedTopics": [
+      "t02",
+      "t04"
+    ],
+    "prompt": "The table contains daily observations. Describe an Altair chart specification for one horizontal bar per service showing its mean wait across both days. Calculate both service means, and identify the mark, each positional encoding, the aggregation level and an appropriate quantitative baseline. No code is required.",
+    "explanation": "Grouping controls which observations contribute to each mean. Encoding day separately would change the requested mark granularity.",
+    "sources": [
+      {
+        "label": "Altair: encoding fields and semantic types",
+        "url": "https://altair-viz.github.io/user_guide/encodings/index.html"
+      },
+      {
+        "label": "Altair: aggregate transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/aggregate.html"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Wait observations",
+      "columns": [
+        "Service",
+        "Day",
+        "Wait (minutes)"
+      ],
+      "rows": [
+        [
+          "North",
+          1,
+          6
+        ],
+        [
+          "North",
+          2,
+          10
+        ],
+        [
+          "South",
+          1,
+          4
+        ],
+        [
+          "South",
+          2,
+          6
+        ]
+      ],
+      "note": "Synthetic data; each row is one service-day observation."
+    },
+    "type": "written",
+    "modelAnswer": "Use a bar mark. Encode service nominally on y and mean(wait_minutes) quantitatively on x, with a zero baseline. Aggregate across days within each service, giving one bar per service: North 8 minutes and South 5 minutes. Do not encode day as an additional grouping channel when the goal is this two-day service mean.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies a bar mark with service as nominal y and wait as quantitative x.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Specifies mean wait grouped by service across days, without splitting by day.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Calculates North = 8 and South = 5 minutes.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Specifies a zero baseline for length comparisons.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t14-10",
+    "topic": "t14",
+    "difficulty": "foundation",
+    "concept": "Static deployment after preprocessing",
+    "relatedTopics": [
+      "t09",
+      "t07"
+    ],
+    "prompt": "A teammate computes a summary with pandas, passes that table to Altair, adds a browser-side selection, and saves an HTML chart with embedded data. They claim every viewer needs a running Python server because pandas was used. Assess the claim and state two concrete checks before sharing the page.",
+    "explanation": "Deployment requirements follow the runtime dependencies of the exported artifact. The mere use of Python during authoring does not create a viewer-side Python dependency.",
+    "sources": [
+      {
+        "label": "Altair: saving charts",
+        "url": "https://altair-viz.github.io/user_guide/saving_charts.html"
+      },
+      {
+        "label": "Altair: parameters, conditions and filters",
+        "url": "https://altair-viz.github.io/user_guide/interactions/parameters.html"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "The claim is too broad. Pandas can run once during authoring; its saved result can be embedded in a static chart. A supported Vega-Lite selection can then run in the browser without calling Python. Check that the exported file contains the intended data and working selection, and that the required JavaScript assets and any remaining data URLs load in the target hosting environment. New computations that specifically call a live Python process would require a suitable runtime or service.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Separates author-time pandas preprocessing from viewer-time execution.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains that supported exported selection behavior can run in the browser.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Checks exported data and interaction behavior on the actual saved artifact.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Checks runtime assets or remote dependencies and distinguishes live Python recomputation.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t14-11",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "Linear scale interpolation and bar length",
+    "relatedTopics": [
+      "t04",
+      "t05"
+    ],
+    "prompt": "You recreate these zero-baseline horizontal bars in D3 7.x using x = d3.scaleLinear().domain([0, 100]).range([0, 400]), measured in local plot pixels. What width should the Reserve bar have?",
+    "explanation": "With a zero origin, bar width is x(value) - x(0). Here the conversion factor is four pixels per unit, so 50 units occupy 200 pixels.",
+    "sources": [
+      {
+        "label": "D3: continuous linear scales and inversion",
+        "url": "https://d3js.org/d3-scale/linear"
+      }
+    ],
+    "stimulus": {
+      "kind": "bars",
+      "title": "Stored water by tank",
+      "xLabel": "Volume (liters)",
+      "yLabel": "Tank",
+      "values": [
+        {
+          "label": "Main",
+          "value": 80
+        },
+        {
+          "label": "Reserve",
+          "value": 50
+        },
+        {
+          "label": "Auxiliary",
+          "value": 20
+        }
+      ],
+      "baseline": 0,
+      "domainMax": 100,
+      "note": "Synthetic volumes. The prompt specifies the pixel range of a hypothetical D3 recreation, not this display's screen width."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "50 pixels",
+        "explanation": "This uses the data value directly and ignores the scale's pixel range."
+      },
+      {
+        "id": "b",
+        "text": "400 pixels",
+        "explanation": "That width represents 100 units, not the Reserve value of 50."
+      },
+      {
+        "id": "c",
+        "text": "250 pixels",
+        "explanation": "That would represent 62.5 units on the stated linear scale."
+      },
+      {
+        "id": "d",
+        "text": "200 pixels",
+        "explanation": "Reserve is 50 of a 100-unit domain, so its width is half of 400."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t14-12",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "SVG y coordinates and bar geometry",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "A hypothetical D3 7.x vertical bar chart uses y = scaleLinear().domain([0, 100]).range([300, 0]) in local SVG pixels. A bar represents 40 and starts from data zero. Which pair gives its top coordinate and height?",
+    "explanation": "The scale's reversed output interval compensates for SVG's downward-increasing y coordinates. Geometry uses the scaled coordinates, not raw measurements.",
+    "sources": [
+      {
+        "label": "D3: continuous linear scales and inversion",
+        "url": "https://d3js.org/d3-scale/linear"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "top = 120; height = 180",
+        "explanation": "This swaps the distance upward from the baseline with the actual top coordinate."
+      },
+      {
+        "id": "b",
+        "text": "top = 180; height = 120",
+        "explanation": "y(40) = 180 and the baseline is y(0) = 300, giving a height of 300 - 180."
+      },
+      {
+        "id": "c",
+        "text": "top = 40; height = 260",
+        "explanation": "This treats a data value as a pixel coordinate."
+      },
+      {
+        "id": "d",
+        "text": "top = 180; height = -120",
+        "explanation": "SVG rectangle height must be positive here; subtracting the baseline in the wrong order gives the negative value."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t14-13",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "Temporal parsing and line order",
+    "relatedTopics": [
+      "t02",
+      "t11"
+    ],
+    "prompt": "The rows are received in the table's order. Each date is a valid YYYY-MM-DD string. A D3 7.x line should represent chronological change. Which preparation is appropriate?",
+    "explanation": "D3's line generator follows the supplied record order. Valid date parsing and an appropriate time scale cannot by themselves repair an unsorted sequence.",
+    "sources": [
+      {
+        "label": "D3: line generators",
+        "url": "https://d3js.org/d3-shape/line"
+      },
+      {
+        "label": "D3: delimited data and row conversion",
+        "url": "https://d3js.org/d3-dsv"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Received daily measurements",
+      "columns": [
+        "Input position",
+        "Date",
+        "Measurement"
+      ],
+      "rows": [
+        [
+          1,
+          "2026-04-03",
+          6
+        ],
+        [
+          2,
+          "2026-04-01",
+          2
+        ],
+        [
+          3,
+          "2026-04-02",
+          8
+        ]
+      ],
+      "note": "Synthetic observations; row order is arrival order."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use a time scale; it automatically sorts the array passed to d3.line.",
+        "explanation": "A positional scale does not reorder the generator's input records."
+      },
+      {
+        "id": "b",
+        "text": "Sort only the time-axis tick labels, leaving the record order unchanged.",
+        "explanation": "Tick ordering does not change the path's point sequence."
+      },
+      {
+        "id": "c",
+        "text": "Parse the dates consistently, sort the records by their parsed dates, then pass that ordered array to the line generator.",
+        "explanation": "Parsing establishes temporal values and sorting establishes the sequence the line should connect."
+      },
+      {
+        "id": "d",
+        "text": "Sort by measurement value so the line never slopes downward.",
+        "explanation": "That connects observations by magnitude and destroys chronological meaning."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t14-14",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "Wide-to-long transformation",
+    "relatedTopics": [
+      "t02",
+      "t08"
+    ],
+    "prompt": "An Altair fold transform folds only fields A and B into the default key and value fields. There are no filters or aggregations. What output supports plotting a separate temporal series for each sensor?",
+    "explanation": "Long form makes the sensor identity a field that can drive a series encoding. The output grain becomes date-by-sensor.",
+    "sources": [
+      {
+        "label": "Altair: fold transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/fold.html"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Wide sensor data",
+      "columns": [
+        "Date",
+        "A",
+        "B"
+      ],
+      "rows": [
+        [
+          "2026-05-01",
+          3,
+          7
+        ],
+        [
+          "2026-05-02",
+          5,
+          9
+        ]
+      ],
+      "note": "Synthetic wide-form observations."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Four rows, with date retained and key identifying A or B for each value.",
+        "explanation": "Each input date contributes one row per folded sensor field."
+      },
+      {
+        "id": "b",
+        "text": "Two rows, with key equal to the sum of A and B.",
+        "explanation": "Fold reshapes parallel fields; it does not add them."
+      },
+      {
+        "id": "c",
+        "text": "Four rows, but the date must be discarded.",
+        "explanation": "Other input fields can be retained to support alignment and encodings."
+      },
+      {
+        "id": "d",
+        "text": "One row for each distinct numerical reading, regardless of date or sensor.",
+        "explanation": "Fold does not deduplicate observations by their value."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t14-15",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "Aggregate versus joinaggregate",
+    "relatedTopics": [
+      "t02",
+      "t08"
+    ],
+    "prompt": "You want to retain one point for each trial and add that trial's group mean for a residual calculation. Which Altair transformation result fits the table?",
+    "explanation": "Use aggregate when the group is the output observation. Use joinaggregate when group statistics must be compared with individual observations.",
+    "sources": [
+      {
+        "label": "Altair: join aggregate transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/joinaggregate.html"
+      },
+      {
+        "label": "Altair: aggregate transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/aggregate.html"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Trial measurements",
+      "columns": [
+        "Trial",
+        "Group",
+        "Value"
+      ],
+      "rows": [
+        [
+          "A1",
+          "A",
+          2
+        ],
+        [
+          "A2",
+          "A",
+          8
+        ],
+        [
+          "B1",
+          "B",
+          6
+        ],
+        [
+          "B2",
+          "B",
+          14
+        ]
+      ],
+      "note": "Synthetic measurements; each trial is a distinct observation."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "joinaggregate grouped by group retains four rows and adds means 5, 5, 10, 10.",
+        "explanation": "The group summary is attached to each existing trial without collapsing its identity."
+      },
+      {
+        "id": "b",
+        "text": "aggregate grouped by group retains all four trial IDs automatically.",
+        "explanation": "Aggregation produces group-level rows, so the original per-trial grain is not retained automatically."
+      },
+      {
+        "id": "c",
+        "text": "joinaggregate with no grouping adds 5, 5, 10, 10.",
+        "explanation": "Without grouping it uses the whole table, whose mean is 7.5."
+      },
+      {
+        "id": "d",
+        "text": "A calculate transform using only each row's value can infer its group mean without accessing a summary.",
+        "explanation": "A row-local arithmetic expression alone does not supply the other observations needed for the mean."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t14-16",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "Transformation order and denominator",
+    "relatedTopics": [
+      "t07",
+      "t09"
+    ],
+    "prompt": "The diagram shows two candidate pipelines. Input values are A=20, B=30 and C=50. 'Keep A,B' removes C; 'Total' adds a whole-input sum to each remaining row without collapsing rows; 'Share' divides each row's value by its attached total. Which output pair describes A's share in the upper and lower branches?",
+    "explanation": "A filter changes the rows available to later transforms. A denominator computed earlier can preserve the full-population reference even when fewer rows are displayed.",
+    "sources": [
+      {
+        "label": "Altair: filter transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/filter.html"
+      },
+      {
+        "label": "Altair: join aggregate transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/joinaggregate.html"
+      },
+      {
+        "label": "Altair: calculate transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/calculate.html"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Two dataflow orders",
+      "directed": true,
+      "nodes": [
+        {
+          "id": "input",
+          "label": "Input",
+          "x": 6,
+          "y": 50
+        },
+        {
+          "id": "f1",
+          "label": "Keep A,B",
+          "x": 34,
+          "y": 22
+        },
+        {
+          "id": "t1",
+          "label": "Total",
+          "x": 61,
+          "y": 22
+        },
+        {
+          "id": "s1",
+          "label": "Share",
+          "x": 88,
+          "y": 22
+        },
+        {
+          "id": "t2",
+          "label": "Total",
+          "x": 34,
+          "y": 78
+        },
+        {
+          "id": "f2",
+          "label": "Keep A,B",
+          "x": 61,
+          "y": 78
+        },
+        {
+          "id": "s2",
+          "label": "Share",
+          "x": 88,
+          "y": 78
+        }
+      ],
+      "edges": [
+        {
+          "from": "input",
+          "to": "f1"
+        },
+        {
+          "from": "f1",
+          "to": "t1"
+        },
+        {
+          "from": "t1",
+          "to": "s1"
+        },
+        {
+          "from": "input",
+          "to": "t2"
+        },
+        {
+          "from": "t2",
+          "to": "f2"
+        },
+        {
+          "from": "f2",
+          "to": "s2"
+        }
+      ],
+      "note": "Synthetic dataflow diagram. Arrows indicate transform order; node position does not encode a measured value."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "0.20 above and 0.40 below",
+        "explanation": "This reverses which branch computes its denominator on the full input."
+      },
+      {
+        "id": "b",
+        "text": "0.40 in both branches",
+        "explanation": "The lower branch already attached the full-table total before C was removed."
+      },
+      {
+        "id": "c",
+        "text": "0.40 above and 0.20 below",
+        "explanation": "The upper total is computed after filtering (50); the lower total is computed before filtering (100)."
+      },
+      {
+        "id": "d",
+        "text": "0.20 in both branches",
+        "explanation": "The upper branch never includes C in its total calculation."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t14-17",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "One-dimensional interval selections",
+    "relatedTopics": [
+      "t09",
+      "t04"
+    ],
+    "prompt": "Consider these points in an Altair 5.5 chart. A hypothetical interval parameter is restricted to encodings=['x'] and has a nonempty x interval [2, 4], with boundaries included for this question. A conditional opacity encoding emphasizes matches. Which points are emphasized?",
+    "explanation": "An interval's projected encoding determines what the selection means. The plot can be two-dimensional while the selection uses only one axis.",
+    "sources": [
+      {
+        "label": "Altair: parameters, conditions and filters",
+        "url": "https://altair-viz.github.io/user_guide/interactions/parameters.html"
+      }
+    ],
+    "stimulus": {
+      "kind": "scatter",
+      "title": "Candidate observations",
+      "xLabel": "Input x (units)",
+      "yLabel": "Response y (units)",
+      "points": [
+        {
+          "x": 1,
+          "y": 4,
+          "label": "A"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "label": "B"
+        },
+        {
+          "x": 4,
+          "y": 9,
+          "label": "C"
+        },
+        {
+          "x": 6,
+          "y": 3,
+          "label": "D"
+        }
+      ],
+      "note": "Synthetic observations. The brush is described in the prompt and is not drawn on this static chart."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only B because C has a large y value",
+        "explanation": "The specified selection has no y constraint."
+      },
+      {
+        "id": "b",
+        "text": "B and C, regardless of their y positions",
+        "explanation": "Only x participates in this selection; both points have x between 2 and 4."
+      },
+      {
+        "id": "c",
+        "text": "A and D because they lie outside the interval",
+        "explanation": "Those points fail the stated interval predicate."
+      },
+      {
+        "id": "d",
+        "text": "Every point because interval selections always match the whole dataset",
+        "explanation": "The specified interval is nonempty and restricts matches to its x range."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t14-18",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "Enter, update and exit membership",
+    "relatedTopics": [
+      "t02",
+      "t09"
+    ],
+    "prompt": "A D3 7.x join uses d => d.id. Existing circles have keys A, B, C; incoming records have unique keys C, A, D, in that order. What are the join memberships before creating or removing elements?",
+    "explanation": "A keyed join answers which entities continue, appear or disappear. Its update selection follows incoming data order, but selection.data alone does not reorder existing DOM nodes. Use selection.join or an explicit ordering operation when the document order should match the data order.",
+    "sources": [
+      {
+        "label": "D3: data joins and stable keys",
+        "url": "https://d3js.org/d3-selection/joining"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Update: C only; enter: A and D; exit: A and B",
+        "explanation": "A still has the same key, so its changed position does not make it new."
+      },
+      {
+        "id": "b",
+        "text": "Update: all three old circles; enter and exit: none",
+        "explanation": "That describes positional matching with equal lengths, not the stated keyed join."
+      },
+      {
+        "id": "c",
+        "text": "Update: A and B; enter: C; exit: D",
+        "explanation": "B is absent from the incoming records and D has no existing element."
+      },
+      {
+        "id": "d",
+        "text": "Update: A and C; enter: D; exit: B",
+        "explanation": "Membership follows matching keys, independent of their array positions."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t14-19",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "Formatting tick labels without rescaling data",
+    "relatedTopics": [
+      "t07",
+      "t04"
+    ],
+    "prompt": "In D3 7.x, the stored fraction is 0.25 and the scale domain is [0, 1]. You want the corresponding tick to read 25% while preserving positions and data values. Which axis configuration is suitable?",
+    "explanation": "Formatting is a representation of a value. Unit conversions that affect data or domain must be coordinated separately.",
+    "sources": [
+      {
+        "label": "D3: axis generators and tick formatting",
+        "url": "https://d3js.org/d3-axis"
+      },
+      {
+        "label": "D3: number formatting",
+        "url": "https://d3js.org/d3-format"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multiply all data values by 100 but leave the domain at [0, 1].",
+        "explanation": "That changes positions relative to the unchanged domain."
+      },
+      {
+        "id": "b",
+        "text": "axis.tickFormat(d3.format('.0%'))",
+        "explanation": "The percentage formatter multiplies for display and appends the percent sign without mutating the scale or data."
+      },
+      {
+        "id": "c",
+        "text": "Change the domain to [0, 100] but leave all fractional data unchanged.",
+        "explanation": "That compresses the same fractional observations into a tiny part of the range."
+      },
+      {
+        "id": "d",
+        "text": "axis.tickFormat(d => d + '%')",
+        "explanation": "This appends a symbol but would label 0.25 as 0.25%, not 25%."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t14-20",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "Updating marks after changing a scale",
+    "relatedTopics": [
+      "t09",
+      "t07"
+    ],
+    "prompt": "A D3 7.x chart initially sets circle cx attributes using x. Later it changes x.domain(...) and redraws the x axis, but it does not set the circles' attributes again. Why can the chart now misrepresent the observations?",
+    "explanation": "An update should render both marks and guides from consistent state. Recompute mark attributes after changing the relevant scale.",
+    "sources": [
+      {
+        "label": "D3: continuous linear scales and inversion",
+        "url": "https://d3js.org/d3-scale/linear"
+      },
+      {
+        "label": "D3: axis generators and tick formatting",
+        "url": "https://d3js.org/d3-axis"
+      },
+      {
+        "label": "D3: modifying element attributes",
+        "url": "https://d3js.org/d3-selection/modifying"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Existing cx attributes retain their old pixel numbers while the axis displays the new mapping.",
+        "explanation": "D3 does not make an existing attribute a live formula merely because a scale was used when setting it."
+      },
+      {
+        "id": "b",
+        "text": "Changing a scale deletes the circles' bound data.",
+        "explanation": "A domain change does not remove data bindings."
+      },
+      {
+        "id": "c",
+        "text": "Redrawing an axis automatically divides every bound measurement by its maximum.",
+        "explanation": "Axis rendering does not perform that data transformation."
+      },
+      {
+        "id": "d",
+        "text": "The new domain changes the patient IDs used as join keys.",
+        "explanation": "A positional domain is independent of the records' identity keys."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t14-21",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "One array datum for one line path",
+    "relatedTopics": [
+      "t04",
+      "t11"
+    ],
+    "prompt": "Assume path is a selection containing one SVG path, rows is an ordered array of observations, and line is a configured D3 7.x line generator. Which expression binds the entire series as that path's datum and generates its geometry?",
+    "explanation": "A line path usually represents a series, while a circle usually represents a record. The data-binding grain should match the mark's role.",
+    "sources": [
+      {
+        "label": "D3: data joins and stable keys",
+        "url": "https://d3js.org/d3-selection/joining"
+      },
+      {
+        "label": "D3: line generators",
+        "url": "https://d3js.org/d3-shape/line"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "path.data(rows).attr('d', line)",
+        "explanation": "This joins individual records to elements; it does not bind the complete series array to the single path."
+      },
+      {
+        "id": "b",
+        "text": "path.attr('d', rows)",
+        "explanation": "An observation array is not an SVG path-data string."
+      },
+      {
+        "id": "c",
+        "text": "path.datum(line).attr('d', rows)",
+        "explanation": "This reverses the roles of data and generator and does not produce path geometry."
+      },
+      {
+        "id": "d",
+        "text": "path.datum(rows).attr('d', line)",
+        "explanation": "datum assigns the whole array to the one path; the line generator receives that array."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t14-22",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "Converting a brush interval into data units",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A D3 7.x brushX reports local plot pixel coordinates [150, 350]. Its x scale has domain [0, 50] minutes and range [50, 550] pixels. Which data interval should be sent to a linked chart?",
+    "explanation": "Use the same continuous scale's invert operation on the brush coordinates in the matching coordinate system: [x.invert(150), x.invert(350)].",
+    "sources": [
+      {
+        "label": "D3: brushing and selection coordinates",
+        "url": "https://d3js.org/d3-brush"
+      },
+      {
+        "label": "D3: continuous linear scales and inversion",
+        "url": "https://d3js.org/d3-scale/linear"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "[15, 35] minutes",
+        "explanation": "This ignores the range's 50-pixel origin."
+      },
+      {
+        "id": "b",
+        "text": "[150, 350] minutes",
+        "explanation": "These are the brush's pixel coordinates, not data values."
+      },
+      {
+        "id": "c",
+        "text": "[10, 30] minutes",
+        "explanation": "Subtract the range origin 50, then divide by 10 pixels per minute."
+      },
+      {
+        "id": "d",
+        "text": "[5, 25] minutes",
+        "explanation": "That subtracts the 50-pixel offset twice."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t14-23",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "Cumulative race gaps from individual lap times",
+    "relatedTopics": [
+      "t11",
+      "t02"
+    ],
+    "prompt": "For this synthetic workshop-style trace, define gap after lap k as the driver's cumulative time through k minus reference R's cumulative time through k. Both start together and have no missing laps. Calculate driver's gap after each lap, interpret the sign after lap 3, and explain why plotting only the latest lap-time difference would answer a different question.",
+    "explanation": "The derivative-like lap difference describes a change in gap; the cumulative difference describes the gap itself. They can have different magnitudes and signs.",
+    "sources": [
+      {
+        "label": "D3: cumulative sums",
+        "url": "https://d3js.org/d3-array/summarize"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Individual lap durations",
+      "columns": [
+        "Lap",
+        "Driver (seconds)",
+        "Reference R (seconds)"
+      ],
+      "rows": [
+        [
+          1,
+          62,
+          60
+        ],
+        [
+          2,
+          59,
+          60
+        ],
+        [
+          3,
+          58,
+          60
+        ]
+      ],
+      "note": "Synthetic complete lap times; the prompt defines the cumulative reference calculation."
+    },
+    "type": "written",
+    "modelAnswer": "The driver's cumulative times are 62, 121 and 179 seconds; R's are 60, 120 and 180. The gaps are +2, +1 and -1 seconds. The driver is one second ahead after lap 3 under the stated convention. The latest lap difference is 58 - 60 = -2 seconds, which describes the gain on that lap, not the accumulated gap of -1 second.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes cumulative driver/reference times or equivalent cumulative differences correctly.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Gives gaps +2, +1, -1 seconds.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Interprets -1 as the driver being one second ahead at equal completed lap count.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Distinguishes the lap-3 difference of -2 from cumulative gap -1.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t14-24",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "Interpreting and validating a reference trace",
+    "relatedTopics": [
+      "t11",
+      "t07"
+    ],
+    "prompt": "The chart plots g(k) = cumulative time of D minus cumulative time of R after the same lap k; both started together and all laps are observed. Explain D's status at lap 3, the time gained over laps 2 and 3 together, and one arithmetic invariant useful for testing the code. Do not infer finishing order beyond the displayed laps.",
+    "explanation": "A downward numerical gap can indicate improvement while remaining positive. The reference and sign convention are more informative than an informal description such as 'the line is low'.",
+    "sources": [
+      {
+        "label": "D3: cumulative sums",
+        "url": "https://d3js.org/d3-array/summarize"
+      },
+      {
+        "label": "D3: line generators",
+        "url": "https://d3js.org/d3-shape/line"
+      }
+    ],
+    "stimulus": {
+      "kind": "lines",
+      "title": "Cumulative gap from reference R",
+      "xLabel": "Completed lap (count)",
+      "yLabel": "D minus R cumulative time (seconds)",
+      "series": [
+        {
+          "name": "D",
+          "values": [
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 1
+            }
+          ]
+        },
+        {
+          "name": "Reference R",
+          "values": [
+            {
+              "x": 1,
+              "y": 0
+            },
+            {
+              "x": 2,
+              "y": 0
+            },
+            {
+              "x": 3,
+              "y": 0
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic cumulative values. Line identity is provided by the legend."
+    },
+    "type": "written",
+    "modelAnswer": "D is still one second behind R at lap 3 because g(3)=+1. The gap fell from +4 at lap 1 to +1 at lap 3, so D gained three seconds over laps 2 and 3 together. A useful invariant is g(k)-g(k-1) = lapTimeD(k)-lapTimeR(k); another is that R compared with itself has a zero trace. These values establish the displayed relative position, not any later finishing order.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Reads g(3)=+1 and interprets one second behind.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Computes a three-second gain over laps 2 and 3.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "States a valid arithmetic invariant for cumulative/reference calculations.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Limits the conclusion to the observed laps rather than predicting finishing order.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t14-25",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "Safe calculated fields and invalid denominators",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "An Altair chart needs sales per customer for the table. All fields are already numeric. State each output, give a suitable calculate-expression strategy, and explain why replacing an undefined rate with zero would be misleading. Treat a zero customer count as having no defined per-customer rate, and state how to communicate that case.",
+    "explanation": "Calculate expressions execute in the visualization's expression language. Numerical validity and missing-value policy must be specified independently of whether the chart can draw the result.",
+    "sources": [
+      {
+        "label": "Altair: calculate transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/calculate.html"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Sales and customer counts",
+      "columns": [
+        "Branch",
+        "Sales (currency units)",
+        "Customers"
+      ],
+      "rows": [
+        [
+          "A",
+          120,
+          4
+        ],
+        [
+          "B",
+          0,
+          0
+        ],
+        [
+          "C",
+          90,
+          3
+        ]
+      ],
+      "note": "Synthetic counts and sales; all values are numeric."
+    },
+    "type": "written",
+    "modelAnswer": "A gives 120/4=30 and C gives 90/3=30. B has no defined per-customer rate. A suitable Vega expression for a calculated field is 'datum.customers > 0 ? datum.sales / datum.customers : null'; equivalent guarded preprocessing is acceptable. Explicitly mark or explain the undefined record if it is omitted from marks. Assigning zero would assert an observed rate of zero rather than an undefined denominator.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes both defined rates as 30.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Treats B as undefined, not zero or a finite quotient.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Gives a guard before division, with null or an explicit missing-value representation.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains the semantic difference and makes omission/missingness explicit.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t14-26",
+    "topic": "t14",
+    "difficulty": "intermediate",
+    "concept": "Layering versus faceting for a comparative task",
+    "relatedTopics": [
+      "t04",
+      "t08"
+    ],
+    "prompt": "You have one daily temperature series for each of three buildings and a common comfort threshold of 24 degrees Celsius. Viewers must compare temperatures across buildings on the same dates. Describe an Altair composition with a threshold reference, and explain whether layering or faceting serves each part of your design. State how you would keep cross-building magnitude comparisons valid.",
+    "explanation": "Composition choices follow the comparison task. Independent automatic y domains in separate panels can undermine direct magnitude comparison even when each panel looks readable.",
+    "sources": [
+      {
+        "label": "Altair: layered and multiview charts",
+        "url": "https://altair-viz.github.io/user_guide/compound_charts.html"
+      },
+      {
+        "label": "Altair: encoding fields and semantic types",
+        "url": "https://altair-viz.github.io/user_guide/encodings/index.html"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "One defensible design facets by building into three aligned panels, layers a temperature line and a 24-degree horizontal rule within each panel, and shares the date and temperature scales. Faceting separates the building subsets; layering places observations and a reference in the same coordinate system. Alternatively, layer all three named series and one threshold rule in a single view with distinguishable series encodings. In either design, keep units and scale domains consistent and label the threshold.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Provides a coherent composition that distinguishes all three building series.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains layering the threshold with data in a common coordinate system.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Correctly describes faceting as separate subsets, or justifies a single layered comparison.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Uses consistent temperature/date scales and labels the threshold and units.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t14-27",
+    "topic": "t14",
+    "difficulty": "difficult",
+    "concept": "Ties in window ranking and an exact top-k",
+    "relatedTopics": [
+      "t03",
+      "t02"
+    ],
+    "prompt": "An Altair window sorts scores descending and computes rank(). Scores are A=90, B=90, C=80, D=70. Filtering rank <= 2 retains A and B here. The product requirement, however, is exactly two records for any input with at least two records, even if three records tie for the highest score. Which change meets that requirement reproducibly?",
+    "explanation": "An exact record count and inclusion of all ties are different requirements. A deterministic tie-breaking policy should be stated when exactly k records must be selected.",
+    "sources": [
+      {
+        "label": "Altair: window transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/window.html"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Scores before ranking",
+      "columns": [
+        "ID",
+        "Score"
+      ],
+      "rows": [
+        [
+          "A",
+          90
+        ],
+        [
+          "B",
+          90
+        ],
+        [
+          "C",
+          80
+        ],
+        [
+          "D",
+          70
+        ]
+      ],
+      "note": "Synthetic scores; the requirement also covers other possible tie patterns."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep rank() and add more decimal places to its displayed labels.",
+        "explanation": "Formatting does not change rank ties or the number of included rows."
+      },
+      {
+        "id": "b",
+        "text": "Use dense_rank() sorted only by score and keep dense_rank <= 2.",
+        "explanation": "Dense rank includes all records in the first two score groups, which may be more than two."
+      },
+      {
+        "id": "c",
+        "text": "Use row_number() with score descending and a unique ID as a deterministic secondary sort, then keep row_number <= 2.",
+        "explanation": "Consecutive row numbers yield two rows, while a complete tie-break order makes the chosen pair reproducible."
+      },
+      {
+        "id": "d",
+        "text": "Use rank() sorted only by score and keep rank < 3.",
+        "explanation": "This is the same cutoff and can still include three first-place ties."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t14-28",
+    "topic": "t14",
+    "difficulty": "difficult",
+    "concept": "Grouped cumulative windows and filter placement",
+    "relatedTopics": [
+      "t11",
+      "t09"
+    ],
+    "prompt": "An Altair pipeline computes cumulative sales using a window sum, groupby=['store'], sort by day ascending, and frame=[None, 0]. Days are unique within each store. It then filters to day >= 2. What cumulative value remains for store A on day 3?",
+    "explanation": "Window partitions define whose history is accumulated. Transform order defines whether an excluded display interval still contributes to that history.",
+    "sources": [
+      {
+        "label": "Altair: window transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/window.html"
+      },
+      {
+        "label": "Altair: filter transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/filter.html"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Daily store sales",
+      "columns": [
+        "Store",
+        "Day",
+        "Sales (units)"
+      ],
+      "rows": [
+        [
+          "A",
+          1,
+          4
+        ],
+        [
+          "A",
+          2,
+          7
+        ],
+        [
+          "A",
+          3,
+          3
+        ],
+        [
+          "B",
+          1,
+          10
+        ],
+        [
+          "B",
+          2,
+          5
+        ],
+        [
+          "B",
+          3,
+          6
+        ]
+      ],
+      "note": "Synthetic complete observations; day is measured as an integer count."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "10",
+        "explanation": "This omits day 1, as if the filter had run before the cumulative window."
+      },
+      {
+        "id": "b",
+        "text": "35",
+        "explanation": "This combines both stores, contrary to the specified groupby."
+      },
+      {
+        "id": "c",
+        "text": "3",
+        "explanation": "This is the individual day-3 value, not the cumulative sum."
+      },
+      {
+        "id": "d",
+        "text": "14",
+        "explanation": "The window runs before the display filter, so A's total is 4+7+3."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t14-29",
+    "topic": "t14",
+    "difficulty": "difficult",
+    "concept": "Categorical hit testing and band gaps",
+    "relatedTopics": [
+      "t09",
+      "t04"
+    ],
+    "prompt": "In a D3 7.x view, a band scale places A in local pixels [0, 20), B in [30, 50), and C in [60, 80). A click occurs at pixel 25. The interaction policy is to select a category only when the click is inside its bar, excluding gaps. Which implementation is sound?",
+    "explanation": "A categorical mapping is not a continuous numerical bijection. Hit testing needs a defined rule for padding and boundaries.",
+    "sources": [
+      {
+        "label": "D3: band scales",
+        "url": "https://d3js.org/d3-scale/band"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Call scaleBand.invert(25); all D3 scales supply invert.",
+        "explanation": "A band scale does not provide the continuous invert operation claimed here."
+      },
+      {
+        "id": "b",
+        "text": "Test the click against each band's start and bandwidth; return no category at 25.",
+        "explanation": "Pixel 25 is in the padding gap, and explicit interval testing implements the stated policy."
+      },
+      {
+        "id": "c",
+        "text": "Divide 25 by the bandwidth 20 and choose the resulting category index.",
+        "explanation": "Bandwidth excludes gaps; the formula neither models the starts nor honors the no-gap-selection policy."
+      },
+      {
+        "id": "d",
+        "text": "Always select the nearest category center.",
+        "explanation": "Nearest-center snapping is a possible different policy, but it would select a category in a gap."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t14-30",
+    "topic": "t14",
+    "difficulty": "difficult",
+    "concept": "Matching pointer and scale coordinate systems",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A D3 7.x SVG plot group is translated 60 pixels right of the outer SVG. Its x scale maps [0, 100] data units to [0, 500] group-local pixels. d3.pointer(event, plotGroup.node()) returns [200, 40]. What x value should a tooltip report, assuming no additional transforms?",
+    "explanation": "The pointer target chooses the coordinate frame. Inversion must receive coordinates in the same frame as the scale's range.",
+    "sources": [
+      {
+        "label": "D3: pointer coordinates",
+        "url": "https://d3js.org/d3-selection/events"
+      },
+      {
+        "label": "D3: continuous linear scales and inversion",
+        "url": "https://d3js.org/d3-scale/linear"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "40",
+        "explanation": "The pointer result is already local to the group: x.invert(200)=40."
+      },
+      {
+        "id": "b",
+        "text": "28",
+        "explanation": "Subtracting the margin again gives 140/5=28 and double-applies the offset correction."
+      },
+      {
+        "id": "c",
+        "text": "52",
+        "explanation": "Adding the margin gives 260/5=52 and moves from local toward outer coordinates unnecessarily."
+      },
+      {
+        "id": "d",
+        "text": "200",
+        "explanation": "That is the group-local pixel coordinate, not the data coordinate."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t14-31",
+    "topic": "t14",
+    "difficulty": "difficult",
+    "concept": "Stable categorical colors across filtered views",
+    "relatedTopics": [
+      "t06",
+      "t09"
+    ],
+    "prompt": "Two D3 7.x views create separate ordinal color scales with the same three-color range but infer domains from encountered data. One sees A,B,C; the other sees C,A after filtering. The same category acquires different colors. Which repair addresses the cause?",
+    "explanation": "Implicit ordinal domains can depend on usage order. Stable category identity across views requires a stable mapping as part of shared state.",
+    "sources": [
+      {
+        "label": "D3: ordinal scales and explicit domains",
+        "url": "https://d3js.org/d3-scale/ordinal"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sort each view's numerical measure before inferring its color domain.",
+        "explanation": "Different measures or subsets can still yield different first-encounter orders."
+      },
+      {
+        "id": "b",
+        "text": "Remove the legends so the inconsistency is less noticeable.",
+        "explanation": "This hides evidence of the problem and does not restore consistent identity."
+      },
+      {
+        "id": "c",
+        "text": "Use a continuous gradient over arbitrary category indices separately in each view.",
+        "explanation": "Arbitrary local indices still change the mapping and add unwarranted order."
+      },
+      {
+        "id": "d",
+        "text": "Give both scales the same explicit category domain and range, or share one scale.",
+        "explanation": "An explicit mapping makes category identity independent of encounter order and the current subset."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t14-32",
+    "topic": "t14",
+    "difficulty": "difficult",
+    "concept": "Missing values in cumulative computation",
+    "relatedTopics": [
+      "t02",
+      "t07",
+      "t11"
+    ],
+    "prompt": "A D3 race trace accumulates a driver's lap durations. Lap 2 is unobserved; the analyst explicitly estimates it as 65 seconds and then adds observed laps 3 and 4. No independent total-time measurement is available. Which provenance statement is correct?",
+    "explanation": "Keep observed and estimated values distinguishable, and propagate the dependency through cumulative results. A summation function's missing-value behavior is not a scientifically justified imputation policy.",
+    "sources": [
+      {
+        "label": "D3: cumulative sums",
+        "url": "https://d3js.org/d3-array/summarize"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only the lap-2 cumulative point depends on the estimate.",
+        "explanation": "Later cumulative totals still contain lap 2, so the dependency does not disappear."
+      },
+      {
+        "id": "b",
+        "text": "Cumulative totals at laps 2, 3 and 4 all depend on the estimate, even when later individual laps are observed.",
+        "explanation": "The estimated increment remains inside every later prefix sum."
+      },
+      {
+        "id": "c",
+        "text": "Passing undefined to d3.cumsum recovers the unknown lap duration from neighboring laps.",
+        "explanation": "cumsum skips undefined/NaN contributions; it does not infer the missing duration."
+      },
+      {
+        "id": "d",
+        "text": "Replace the missing lap with zero and describe the cumulative totals as fully observed.",
+        "explanation": "Zero would assert a duration unsupported by the data and bias every later total."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t14-33",
+    "topic": "t14",
+    "difficulty": "difficult",
+    "concept": "Linked selection predicates and empty state",
+    "relatedTopics": [
+      "t09",
+      "t03"
+    ],
+    "prompt": "An Altair 5.5 dashboard has a complete overview scatterplot and a separate detail table. The detail must be empty until the user brushes, show only matches while a brush exists, and return to empty after clearing. Explain how to connect the views using an interval parameter, including the empty-selection policy and why the overview should remain unfiltered.",
+    "explanation": "The meaning of 'no selection' is a design choice. A predicate that matches nothing when empty supports a deliberate overview-to-detail workflow.",
+    "sources": [
+      {
+        "label": "Altair: parameters, conditions and filters",
+        "url": "https://altair-viz.github.io/user_guide/interactions/parameters.html"
+      },
+      {
+        "label": "Altair: filter transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/filter.html"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Define one interval selection with empty=False and add it to the overview with add_params. Reference that same parameter in the detail's transform_filter. A nonempty brush includes matching rows; when no brush exists, the selection predicate is false for all rows, so the detail is empty. Keep the overview's complete data available so users retain context and can establish another selection. Test initial, nonempty and cleared states; do not confuse an empty predicate with a stored list of every record.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Uses one shared interval parameter registered on the overview.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Specifies empty=False and correctly predicts initial and cleared detail states.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Filters detail rows using that parameter rather than only changing their appearance.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Keeps overview context available and checks the nonempty/clear interaction.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t14-34",
+    "topic": "t14",
+    "difficulty": "difficult",
+    "concept": "Group totals versus averaging row rates",
+    "relatedTopics": [
+      "t07",
+      "t02"
+    ],
+    "prompt": "The dashboard reports each service's overall success proportion across shifts. For service A, an author calculates success/attempts per row, then uses mean(rate). Calculate both the reported and correct proportions, explain the error, specify a suitable Altair transformation sequence, and state what a filter to the late shift would mean if applied before that aggregation.",
+    "explanation": "A mean of proportions usually answers a different question from a ratio of totals when denominators differ. Transform ordering must match the reported population.",
+    "sources": [
+      {
+        "label": "Altair: aggregate transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/aggregate.html"
+      },
+      {
+        "label": "Altair: calculate transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/calculate.html"
+      },
+      {
+        "label": "Altair: filter transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/filter.html"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Success counts by shift",
+      "columns": [
+        "Service",
+        "Shift",
+        "Successes",
+        "Attempts"
+      ],
+      "rows": [
+        [
+          "A",
+          "Early",
+          9,
+          10
+        ],
+        [
+          "A",
+          "Late",
+          1,
+          90
+        ]
+      ],
+      "note": "Synthetic outcomes; successes are a subset of attempts in each row."
+    },
+    "type": "written",
+    "modelAnswer": "The early rate is 9/10=0.9 and the late rate is 1/90, approximately 0.0111. Their unweighted mean is approximately 45.56%, but the overall A proportion is (9+1)/(10+90)=10%. Aggregate sums of success and attempts by service, then calculate total_success/total_attempts with a denominator guard. If the late-shift filter runs first, the denominator is only late-shift attempts and A's rate is 1/90, approximately 1.11%; it should be labeled as late-shift performance.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies the inappropriate equal weighting of shifts and gives the approximate 45.56% row-rate mean.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Calculates the overall proportion as 10/100=10%.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Aggregates numerator and denominator by service before guarded division.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains that pre-aggregation filtering changes the population to late-shift attempts and gives 1/90.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t14-35",
+    "topic": "t14",
+    "difficulty": "difficult",
+    "concept": "Reproducible exports and runtime dependencies",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A browser-based visualization works in the author's notebook. Its exported page imports JavaScript from an unpinned 'latest' URL and fetches data from a mutable public URL. A screenshot is the only saved output. Design a compact reproducibility and deployment check that would let a reviewer rerun the same chart and verify its interaction, without requiring the notebook to remain open.",
+    "explanation": "A reproducible artifact needs the computation, inputs and runtime context, not just a picture. Static hosting can execute browser-side chart logic when its dependencies are available.",
+    "sources": [
+      {
+        "label": "Altair: saving charts",
+        "url": "https://altair-viz.github.io/user_guide/saving_charts.html"
+      },
+      {
+        "label": "D3: getting started and script imports",
+        "url": "https://d3js.org/getting-started"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Preserve the source specification or code and an identified snapshot of the input data, plus transformation and parsing decisions. Pin the exact visualization runtime/dependency versions and save or package the needed assets where permitted. Load the actual exported page from the intended HTTP hosting path in a clean session, check resource requests and relative paths, and exercise selection/reset behavior. Compare a small computed result and record count with an independent calculation. A screenshot documents appearance but does not preserve executable behavior or prove that the hosted artifact loads.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Preserves executable specification/code and an identifiable input snapshot with transformations.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Pins exact dependency versions and accounts for required assets and data access.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Tests the actual exported page's loading and interaction outside the notebook.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Independently checks a numerical/count result and explains the screenshot's limits.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t14-36",
+    "topic": "t14",
+    "difficulty": "difficult",
+    "concept": "Preserving selection meaning across resize",
+    "relatedTopics": [
+      "t09",
+      "t07"
+    ],
+    "prompt": "A D3 7.x overview uses x.domain([0, 100]).range([0, 500]). A user brushes pixels [100, 250]. The plot then widens to a range of [0, 1000], with its domain unchanged. Explain what state to preserve, where to redraw the brush, how to update marks and axes, and how to prevent a programmatic brush redraw from triggering an endless linked-view update loop.",
+    "explanation": "Data-space selection state survives changes in screen geometry. Rendering that state and changing that state should be controlled separately.",
+    "sources": [
+      {
+        "label": "D3: continuous linear scales and inversion",
+        "url": "https://d3js.org/d3-scale/linear"
+      },
+      {
+        "label": "D3: brushing and selection coordinates",
+        "url": "https://d3js.org/d3-brush"
+      },
+      {
+        "label": "D3: modifying element attributes",
+        "url": "https://d3js.org/d3-selection/modifying"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Store the selected data interval [20, 50], not only the old pixel interval. After resize, map those data endpoints through the new scale to redraw the brush at [200, 500] pixels. Recompute the positions of marks and redraw the axes from the updated scale so all views agree. Use an explicit update guard, compare old and new semantic state, or distinguish user events from programmatic brush moves so rendering the shared state does not recursively change it.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Converts and stores the semantic interval [20, 50].",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Redraws the resized brush at [200, 500] pixels.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Updates marks and axes coherently with the resized scale.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Provides a workable guard against repeated programmatic updates.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t14-37",
+    "topic": "t14",
+    "difficulty": "challenge",
+    "concept": "Two-dimensional inversion with a reversed y range",
+    "relatedTopics": [
+      "t09",
+      "t04"
+    ],
+    "prompt": "A hypothetical D3 7.x plot uses x.domain([0,100]).range([0,500]) and y.domain([0,80]).range([400,0]). A rectangular brush in that same local coordinate frame is [[100,100],[300,300]]. Bounds are inclusive, and the filter must use BOTH dimensions. Which result is correct for the table?",
+    "explanation": "Brush pixels describe a rectangle in display coordinates. Each scale must be inverted independently; decreasing ranges reverse endpoint order, and a rectangular selection uses the intersection of both constraints.",
+    "sources": [
+      {
+        "label": "D3: continuous linear scales and inversion",
+        "url": "https://d3js.org/d3-scale/linear"
+      },
+      {
+        "label": "D3: brushing and selection coordinates",
+        "url": "https://d3js.org/d3-brush"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Candidate records in data units",
+      "columns": [
+        "ID",
+        "x",
+        "y"
+      ],
+      "rows": [
+        [
+          "A",
+          20,
+          60
+        ],
+        [
+          "B",
+          40,
+          40
+        ],
+        [
+          "C",
+          60,
+          20
+        ],
+        [
+          "D",
+          70,
+          40
+        ],
+        [
+          "E",
+          40,
+          70
+        ]
+      ],
+      "note": "Synthetic records for the hypothetical coordinate system specified in the prompt."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "x in [20,60] and y in [20,60]; select A, B and C.",
+        "explanation": "Inversion gives x endpoints 20,60 and y endpoints 60,20; normalize the latter before applying the two-dimensional intersection."
+      },
+      {
+        "id": "b",
+        "text": "x in [20,60] and y in [60,20]; select no records using y >= 60 and y <= 20.",
+        "explanation": "The reversed range requires reordering inverted y endpoints into lower and upper data bounds."
+      },
+      {
+        "id": "c",
+        "text": "x in [20,60] with no y condition; select A, B, C and E.",
+        "explanation": "This drops the vertical constraint and incorrectly includes E."
+      },
+      {
+        "id": "d",
+        "text": "x in [20,60] and y in [20,60], with strict inequalities; select only B.",
+        "explanation": "The prompt explicitly includes boundary points A and C."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t14-38",
+    "topic": "t14",
+    "difficulty": "challenge",
+    "concept": "Changing reference without resetting cumulative history",
+    "relatedTopics": [
+      "t11",
+      "t09"
+    ],
+    "prompt": "The chart gives cumulative gaps A minus R and B minus R after equal completed laps. A user switches the reference to B and displays only laps 2 and 3. Display filtering must retain full-race history; it must not restart accumulation at lap 2. Which result is correct?",
+    "explanation": "Reference substitution uses (A-R)-(B-R)=A-B. A display filter changes which existing values are shown, while a window rebase changes the quantity being reported.",
+    "sources": [
+      {
+        "label": "D3: cumulative sums",
+        "url": "https://d3js.org/d3-array/summarize"
+      },
+      {
+        "label": "Altair: filter transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/filter.html"
+      }
+    ],
+    "stimulus": {
+      "kind": "lines",
+      "title": "Full-history gaps relative to R",
+      "xLabel": "Completed lap (count)",
+      "yLabel": "Cumulative time minus R (seconds)",
+      "series": [
+        {
+          "name": "A minus R",
+          "values": [
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 1
+            },
+            {
+              "x": 3,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "name": "B minus R",
+          "values": [
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": -1
+            },
+            {
+              "x": 3,
+              "y": 4
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic complete lap histories; the reference change is hypothetical and is not applied to this chart."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "A's displayed gaps stay +1 and +3 seconds; only the reference label changes.",
+        "explanation": "Changing the reference requires recomputing differences, not just renaming a guide."
+      },
+      {
+        "id": "b",
+        "text": "A's displayed gaps become 0 and -3 seconds because every display window must start at zero.",
+        "explanation": "That would rebase the window and lose the explicitly required full-history gap."
+      },
+      {
+        "id": "c",
+        "text": "A's displayed gaps become +2 and -1 seconds; B is zero; A gains 3 seconds relative to B during lap 3.",
+        "explanation": "Subtract B-minus-R from A-minus-R at each lap: 1-(-1)=2 and 3-4=-1. The change is -3 seconds."
+      },
+      {
+        "id": "d",
+        "text": "A's displayed gaps become -2 and +1 seconds, meaning it gains 3 seconds during lap 3.",
+        "explanation": "Those values reverse the subtraction; their increase would indicate a loss under the specified sign convention."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t14-39",
+    "topic": "t14",
+    "difficulty": "challenge",
+    "concept": "Separating cumulative display filtering from interval accumulation",
+    "relatedTopics": [
+      "t11",
+      "t09",
+      "t07"
+    ],
+    "prompt": "A dashboard supports two modes for the same selected day interval: 'Full-history cumulative total' and 'Total accumulated within selected days'. For days 1 through 4, the increments are 3, 5, 2, 4, and the selection is days 3 through 4 inclusive. Give the values displayed on days 3 and 4 in each mode. Specify where an Altair window sum with frame=[None,0] belongs relative to the selection filter, how to sort/group the records, and a test that would catch accidental equivalence of the two modes.",
+    "explanation": "The same visible day range can represent different cumulative quantities. Make the baseline part of the interaction semantics, not an accidental effect of transform order.",
+    "sources": [
+      {
+        "label": "Altair: window transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/window.html"
+      },
+      {
+        "label": "Altair: filter transform",
+        "url": "https://altair-viz.github.io/user_guide/transform/filter.html"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Daily increments",
+      "columns": [
+        "Day",
+        "Increment (units)"
+      ],
+      "rows": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "note": "Synthetic complete increments for one entity; day is an integer count."
+    },
+    "type": "written",
+    "modelAnswer": "Full-history cumulative totals are 10 and 14 on days 3 and 4: compute the cumulative window over all days, then filter its output for display. Within-selected-days totals are 2 and 6: filter to days 3 and 4 first, then compute the cumulative window. Sort by day ascending and partition by entity if multiple entities exist; assume one row per entity-day, or explicitly aggregate that grain first. A test with a selection starting after day 1 must assert different first displayed values here, 10 versus 2, and should also verify that selecting the whole history makes the modes agree.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Calculates full-history displayed values 10 and 14 with window before display filter.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Calculates selected-days values 2 and 6 with filter before window.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Specifies chronological sort, entity partitioning when needed, and a defined observation grain.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Provides a test distinguishing a late-start selection and/or validating agreement over full history.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t14-40",
+    "topic": "t14",
+    "difficulty": "challenge",
+    "concept": "Independent verification of a linked implementation",
+    "relatedTopics": [
+      "t02",
+      "t07",
+      "t09"
+    ],
+    "prompt": "An AI-generated D3 dashboard uses this table. Its circles are joined by value, missing values are converted to zero, and a brush passes pixel endpoints directly to a linked chart that expects data units. The app loads and looks plausible. Give a repair for each defect and one concrete behavioral test for each repair. Explain why successful loading alone does not validate the implementation. Use the stable ID field where relevant; no full implementation is required.",
+    "explanation": "Rendering success does not validate entity identity, missing-value semantics or interaction coordinates. Each failure needs a small test with a known expected outcome.",
+    "sources": [
+      {
+        "label": "D3: data joins and stable keys",
+        "url": "https://d3js.org/d3-selection/joining"
+      },
+      {
+        "label": "D3: delimited data and row conversion",
+        "url": "https://d3js.org/d3-dsv"
+      },
+      {
+        "label": "D3: continuous linear scales and inversion",
+        "url": "https://d3js.org/d3-scale/linear"
+      },
+      {
+        "label": "D3: brushing and selection coordinates",
+        "url": "https://d3js.org/d3-brush"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Rows supplied to the dashboard",
+      "columns": [
+        "Stable ID",
+        "Position x",
+        "Measured value"
+      ],
+      "rows": [
+        [
+          "A",
+          10,
+          8
+        ],
+        [
+          "B",
+          20,
+          8
+        ],
+        [
+          "C",
+          30,
+          "missing"
+        ]
+      ],
+      "note": "Synthetic data. 'missing' denotes an absent measurement, not a numerical zero."
+    },
+    "type": "written",
+    "modelAnswer": "Join circles by stable ID rather than value, since A and B share value 8 and values can change; test a reorder/value update and verify each element still represents the same ID. Keep C's missing measurement explicitly missing rather than inventing a zero; test that C is absent from quantitative calculations or clearly represented as missing, according to the documented policy, while observed zero would remain a valid measurement. Invert brush endpoints through the correct positional scale in the matching local coordinate frame before passing data bounds; test known endpoint conversions and interval-boundary membership. Verify these behaviors on the executable artifact instead of treating successful loading as evidence of correctness.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Repairs the join with unique stable IDs and tests identity under reorder or value change.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Preserves missingness and tests its documented treatment separately from an observed zero.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Converts brush pixels using the matching scale/frame and tests known bounds or membership.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains why visual plausibility/loading is insufficient and verifies behavior on the actual artifact.",
+        "weight": 1
+      }
+    ]
+  }
+]

@@ -1,0 +1,2208 @@
+[
+  {
+    "id": "t09-01",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Analytical task, intent, and technique",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "A housing analyst wants to compare rents among eligible apartments. They activate a button that sorts the current listings by rent. Which description correctly separates the three layers?",
+    "explanation": "Choose an interaction by the analysis it supports. Sorting preserves the represented records while changing their arrangement, so its intent here is reconfigure.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 4",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p3"
+      },
+      {
+        "label": "SI 649 W10, slide 14",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p13"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Compare rents is the task; reconfigure is the intent; activating the sort button is the technique.",
+        "explanation": "The analytical goal, arrangement change, and physical control belong to different layers."
+      },
+      {
+        "id": "b",
+        "text": "Activating the button is the task; compare rents is the technique; filter is the intent.",
+        "explanation": "This confuses the goal with the input and calls sorting a subset restriction."
+      },
+      {
+        "id": "c",
+        "text": "Compare rents is the task; encode is the intent; rent is the technique.",
+        "explanation": "Rent is a data attribute, and sorting changes arrangement rather than the mapping to a visual channel."
+      },
+      {
+        "id": "d",
+        "text": "Sort is the task; select is the intent; compare rents is the technique.",
+        "explanation": "No items are designated as a selection, and comparing is not a physical input technique."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t09-02",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Highlighting without filtering",
+    "relatedTopics": [],
+    "prompt": "In this scatterplot, a brush selects P and Q. The interface gives them an outline and dims the other three points, but every point remains represented. What changed?",
+    "explanation": "Brushing names an input technique. Whether it filters depends on its effect; here it selects and highlights while preserving context.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 19",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p18"
+      }
+    ],
+    "stimulus": {
+      "kind": "scatter",
+      "title": "Five synthetic apartment listings",
+      "xLabel": "Monthly rent (USD)",
+      "yLabel": "Area (square metres)",
+      "points": [
+        {
+          "x": 900,
+          "y": 42,
+          "label": "P"
+        },
+        {
+          "x": 1100,
+          "y": 49,
+          "label": "Q"
+        },
+        {
+          "x": 1400,
+          "y": 65,
+          "label": "R"
+        },
+        {
+          "x": 1600,
+          "y": 70,
+          "label": "S"
+        },
+        {
+          "x": 1900,
+          "y": 82,
+          "label": "T"
+        }
+      ],
+      "note": "Synthetic data. The diagram is the pre-brush view; the prompt describes the subsequent highlighting."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "The represented subset now contains only P and Q.",
+        "explanation": "Dimming is not removal when the other three points remain represented."
+      },
+      {
+        "id": "b",
+        "text": "The analytical meaning of both position axes changed.",
+        "explanation": "The stated operation changes emphasis, not what x and y encode."
+      },
+      {
+        "id": "c",
+        "text": "The selection set and visual emphasis changed; the represented subset did not.",
+        "explanation": "Selection identifies P and Q, and highlighting communicates the selection without excluding other records."
+      },
+      {
+        "id": "d",
+        "text": "The five records were aggregated into two groups.",
+        "explanation": "No grouping or replacement of individual records is described."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t09-03",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Connect intent",
+    "relatedTopics": [],
+    "prompt": "Activating a book in a borrowing chart highlights that same book in a table of publication dates. Neither view removes records or changes its axes. Which interaction intent is most directly demonstrated?",
+    "explanation": "Coordinated views connect identities or explicitly defined relationships. They need not use identical visual encodings.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 7",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p6"
+      },
+      {
+        "label": "SI 649 W10, slide 17",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p16"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Filter, because highlighting always removes unselected records.",
+        "explanation": "Highlighting can preserve every record, as it does here."
+      },
+      {
+        "id": "b",
+        "text": "Connect, because the views reveal the same entity across representations.",
+        "explanation": "The linkage follows a book identity through two sets of attributes."
+      },
+      {
+        "id": "c",
+        "text": "Encode, because the chart and table must now use the same channels.",
+        "explanation": "Coordinated views may use different channels and show different attributes."
+      },
+      {
+        "id": "d",
+        "text": "Explore, because the user necessarily moved to another spatial region.",
+        "explanation": "No navigation to another region is described."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t09-04",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Semantic zoom",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "A collection view initially shows one mark per subject area with a book count. On zooming in, these marks are replaced by marks for individual books. What makes this semantic zoom?",
+    "explanation": "Semantic zoom changes detail or representation. Because mark meaning changes, a level label or overview should make the transition understandable.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 13",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W10, slide 16",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p15"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Every existing mark is drawn with twice its original radius.",
+        "explanation": "Magnifying the same marks would be geometric zoom."
+      },
+      {
+        "id": "b",
+        "text": "The display uses a circular gesture rather than a button.",
+        "explanation": "Input technique does not determine whether a zoom is semantic."
+      },
+      {
+        "id": "c",
+        "text": "The user sees fewer pixels of the same representation.",
+        "explanation": "A change in viewport alone does not change representation or abstraction."
+      },
+      {
+        "id": "d",
+        "text": "The unit represented by a mark changes from a group to an individual record.",
+        "explanation": "The change is in meaning and detail, not simply size."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t09-05",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Reconfiguration preserves data membership",
+    "relatedTopics": [],
+    "prompt": "A chart initially orders workshops alphabetically. A control rearranges the same bars from highest to lowest attendance without changing any values. Which intent does it implement?",
+    "explanation": "Reconfiguration changes the arrangement of an existing representation. Its benefit here is locating high and low attendance quickly.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 6",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p5"
+      },
+      {
+        "label": "SI 649 W10, slide 14",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p13"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Filter.",
+        "explanation": "No workshops are excluded."
+      },
+      {
+        "id": "b",
+        "text": "Reconfigure.",
+        "explanation": "The control changes arrangement, making a rank comparison easier."
+      },
+      {
+        "id": "c",
+        "text": "Abstract / elaborate.",
+        "explanation": "The level of aggregation and amount of detail remain the same."
+      },
+      {
+        "id": "d",
+        "text": "Select.",
+        "explanation": "Reordering alone does not define a set of items of interest."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t09-06",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Interactive encoding and redundant cues",
+    "relatedTopics": [
+      "t06"
+    ],
+    "prompt": "A scatterplot keeps both position axes fixed. A control switches the extra encoding from department color to overdue status, using both color and shape for status. Which account is most accurate?",
+    "explanation": "Encode changes the visual representation. Using shape alongside color makes a status distinction available through more than one cue.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 15",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W10, slide 25",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p24"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "This is encode; shape supplies a second cue for the same status distinction.",
+        "explanation": "The mapping changes, and redundant cues reduce dependence on color alone."
+      },
+      {
+        "id": "b",
+        "text": "This is filter; records without the selected color must disappear.",
+        "explanation": "A change of mapping does not itself restrict records."
+      },
+      {
+        "id": "c",
+        "text": "This is reconfigure; the points must have moved to new coordinates.",
+        "explanation": "The prompt explicitly keeps position fixed."
+      },
+      {
+        "id": "d",
+        "text": "This is connect; shape establishes a link to a second view.",
+        "explanation": "Redundancy within one view is not evidence of linked views."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t09-07",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Dynamic queries",
+    "relatedTopics": [],
+    "prompt": "A numeric capacity control updates matching room listings as its value changes. Which feature makes it a dynamic query?",
+    "explanation": "Dynamic queries tie control changes to result updates. Exact boundaries, match counts, feedback, and reset make the effect interpretable.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 5",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W10, slide 20",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p19"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The control is drawn as a slider rather than a text field.",
+        "explanation": "A slider can require a separate submission, and a text field can update results dynamically."
+      },
+      {
+        "id": "b",
+        "text": "The control is animated even when no records change.",
+        "explanation": "Motion alone is not a query response."
+      },
+      {
+        "id": "c",
+        "text": "The interface hides the exact threshold to simplify the display.",
+        "explanation": "An exact value helps users interpret the query; hiding it is not the defining feature."
+      },
+      {
+        "id": "d",
+        "text": "The displayed result responds to the evolving query value.",
+        "explanation": "The control and result participate in an immediate exploration loop."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t09-08",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Explore intent and orientation",
+    "relatedTopics": [
+      "t12"
+    ],
+    "prompt": "A user pans a facility map eastward to inspect a district outside the initial viewport. The data and symbol definitions stay unchanged. Which pair best identifies the intent and a useful orientation cue?",
+    "explanation": "Panning is an exploration technique. A location cue helps the user connect the new region to the larger spatial context.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 12",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p11"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Encode; a new facility-type legend.",
+        "explanation": "The symbol mapping has not changed."
+      },
+      {
+        "id": "b",
+        "text": "Abstract / elaborate; a new total for aggregated facilities.",
+        "explanation": "Neither aggregation nor the unit of a mark changes."
+      },
+      {
+        "id": "c",
+        "text": "Explore; an overview showing the current viewport.",
+        "explanation": "Panning inspects another region, and an overview preserves location context."
+      },
+      {
+        "id": "d",
+        "text": "Connect; a list of unrelated districts.",
+        "explanation": "A list of unrelated entities does not explain this navigation or preserve the current location."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t09-09",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Conjunctive filters and boundary conditions",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "The filters are rent ≤ $1,200 per month AND walk time < 15 minutes AND bedrooms ≥ 2. Which listings remain?",
+    "explanation": "Combined AND filters retain only rows satisfying every predicate. Boundary operators matter: equality is accepted for rent and bedrooms here, but not for walk time.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 18",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p17"
+      },
+      {
+        "label": "SI 649 W10, slide 20",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p19"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Synthetic rental search",
+      "columns": [
+        "Listing",
+        "Rent (USD/month)",
+        "Walk (minutes)",
+        "Bedrooms"
+      ],
+      "rows": [
+        [
+          "L",
+          1150,
+          12,
+          2
+        ],
+        [
+          "M",
+          1200,
+          15,
+          2
+        ],
+        [
+          "N",
+          1250,
+          10,
+          3
+        ],
+        [
+          "O",
+          1200,
+          14,
+          2
+        ],
+        [
+          "P",
+          1000,
+          8,
+          1
+        ]
+      ],
+      "note": "Synthetic data. All required fields are observed; the three filters are combined with AND."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "L, M, and O.",
+        "explanation": "M has a walk time of exactly 15 minutes and fails the strict less-than condition."
+      },
+      {
+        "id": "b",
+        "text": "L, N, and O.",
+        "explanation": "N costs $1,250 and exceeds the rent limit."
+      },
+      {
+        "id": "c",
+        "text": "L and O.",
+        "explanation": "L passes all three tests; O passes at both inclusive boundaries. M fails the strict walk boundary, N fails rent, and P fails bedrooms."
+      },
+      {
+        "id": "d",
+        "text": "L and P.",
+        "explanation": "P has only one bedroom, and O satisfies every condition."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t09-10",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Aggregation changes the mark unit",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "The bars count packages by weight band. Selecting the 'Under 2 kg' bar opens a scatterplot with one point for each package in that band. Which label change is essential?",
+    "explanation": "An aggregate mark can expand into records. Shared source data do not imply a shared unit of representation.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 16",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p15"
+      }
+    ],
+    "stimulus": {
+      "kind": "bars",
+      "title": "Synthetic package overview",
+      "xLabel": "Number of packages",
+      "yLabel": "Weight band",
+      "values": [
+        {
+          "label": "Under 2 kg",
+          "value": 4
+        },
+        {
+          "label": "2 to under 5 kg",
+          "value": 3
+        },
+        {
+          "label": "5 kg or more",
+          "value": 2
+        }
+      ],
+      "baseline": 0,
+      "domainMax": 5,
+      "note": "Synthetic package counts by weight band."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep 'one mark = one weight band' on the scatterplot because the source data are unchanged.",
+        "explanation": "That label would incorrectly describe the detailed marks."
+      },
+      {
+        "id": "b",
+        "text": "Label each scatterplot point '4 packages' because the selected bar had value 4.",
+        "explanation": "The bar count is not the meaning of each individual point."
+      },
+      {
+        "id": "c",
+        "text": "Remove units from both views so the transition looks continuous.",
+        "explanation": "Hiding units makes the change in abstraction harder to interpret."
+      },
+      {
+        "id": "d",
+        "text": "Identify the overview unit as a weight band and the detail unit as an individual package.",
+        "explanation": "The interaction changes what one mark represents."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t09-11",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Stable identifiers in linked views",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "Two records share the display name 'Design' but belong to different years. A table is sorted by year and a chart is sorted by rate. Which linking rule preserves record identity?",
+    "explanation": "Coordinated selection should use a stable key at the intended unit. Here that unit is a program-year record, not merely a program name.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 17",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W11, slide 54",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p37"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Synthetic records with a repeated name",
+      "columns": [
+        "Record ID",
+        "Program",
+        "Year",
+        "Completion rate (%)"
+      ],
+      "rows": [
+        [
+          "D-2024",
+          "Design",
+          2024,
+          72
+        ],
+        [
+          "D-2025",
+          "Design",
+          2025,
+          81
+        ],
+        [
+          "M-2025",
+          "Media",
+          2025,
+          76
+        ]
+      ],
+      "note": "Synthetic data. Each row is one program-year record."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Match the stable program-year record ID across both views.",
+        "explanation": "A composite identity can distinguish the two records regardless of ordering."
+      },
+      {
+        "id": "b",
+        "text": "Match the row index after each view sorts independently.",
+        "explanation": "Different sorts can put unrelated records at the same index."
+      },
+      {
+        "id": "c",
+        "text": "Match the display name and accept whichever record appears first.",
+        "explanation": "The repeated display name is not a unique record identity."
+      },
+      {
+        "id": "d",
+        "text": "Match the nearest plotted point to the table's screen position.",
+        "explanation": "Screen geometry does not establish data identity."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t09-12",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Asynchronous query feedback",
+    "relatedTopics": [],
+    "prompt": "A user requests a budget cap of $900, then changes it to $1,100. The $1,100 result arrives first; the older $900 result arrives later. Which response best preserves the meaning of the current view?",
+    "explanation": "The interface should acknowledge work in progress and avoid stale results appearing current. Request completion order is not the same as the user's current state.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 24",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p23"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Always show the last response received and retain the $1,100 label.",
+        "explanation": "This can present $900 results as though they came from the current query."
+      },
+      {
+        "id": "b",
+        "text": "Keep the result for the current $1,100 state and prevent the older result from replacing it.",
+        "explanation": "Results must correspond to the visible active query, regardless of completion order."
+      },
+      {
+        "id": "c",
+        "text": "Show a zero-match message while either request is pending.",
+        "explanation": "Pending results do not establish that no records match."
+      },
+      {
+        "id": "d",
+        "text": "Automatically restore the $900 control value so that it matches the older response.",
+        "explanation": "This silently discards the user's latest $1,100 choice instead of keeping the response aligned with the current request."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t09-13",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Informative query controls",
+    "relatedTopics": [],
+    "prompt": "A minimum-score slider shows its exact threshold, but users repeatedly move it through a range that has no observations and cannot explain why the result count is unchanged. Which addition addresses that particular problem?",
+    "explanation": "A useful control can expose the consequences of possible actions. A distribution explains why equal changes in a threshold need not change equal numbers of records.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 20",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p19"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A longer animation for the slider handle.",
+        "explanation": "Animation does not reveal the data distribution."
+      },
+      {
+        "id": "b",
+        "text": "Hide the match count until the user stops exploring.",
+        "explanation": "Removing feedback makes unchanged membership harder to understand."
+      },
+      {
+        "id": "c",
+        "text": "Randomly rearrange the results after every movement.",
+        "explanation": "Unrelated reordering adds apparent change without explaining the query."
+      },
+      {
+        "id": "d",
+        "text": "A small score distribution beside the slider, with the current threshold indicated.",
+        "explanation": "It reveals empty intervals and where a threshold movement can affect membership."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t09-14",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Details on demand depend on findability",
+    "relatedTopics": [],
+    "prompt": "A dense plot has thousands of overlapping points. A tooltip contains the complete record for each point, but a user must locate a named record whose point is obscured. What is the most direct improvement?",
+    "explanation": "Details on demand help once the user has identified an item. Search, priority labels, or a list can supply a route to a target that cannot be located visually.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p9"
+      },
+      {
+        "label": "SI 649 W10, slide 11",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p10"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Add more fields to every tooltip.",
+        "explanation": "More detail does not make an obscured target findable."
+      },
+      {
+        "id": "b",
+        "text": "Provide search or a linked list that can locate and reveal the named record.",
+        "explanation": "The obstacle occurs before tooltip inspection: the user cannot find or reach the target."
+      },
+      {
+        "id": "c",
+        "text": "Make tooltips disappear faster to reduce clutter.",
+        "explanation": "This reduces reading time without solving target acquisition."
+      },
+      {
+        "id": "d",
+        "text": "Require the user to hover every visible point in order.",
+        "explanation": "This leaves the search burden in place and may never expose an obscured record."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t09-15",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Preserving scale across filter states",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "The user compares a saved bar chart of all departments with a filtered version showing two departments. The values for those two departments are unchanged. To support direct comparison of bar lengths across the two views, which design is best?",
+    "explanation": "Filtering and rescaling are separate operations. Stable axes preserve direct comparison; if rescaling is necessary, it must be apparent and comparison needs another reference.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Independently stretch the tallest bar in each view to the panel's full height.",
+        "explanation": "Equal screen lengths could represent different values across states."
+      },
+      {
+        "id": "b",
+        "text": "Remove tick labels because the bars use the same color.",
+        "explanation": "Color does not communicate a changed quantitative domain."
+      },
+      {
+        "id": "c",
+        "text": "Keep a common quantitative scale and zero baseline, with the filter state visible.",
+        "explanation": "The same length then retains the same meaning across the views."
+      },
+      {
+        "id": "d",
+        "text": "Replace all bars with equally sized rectangles after filtering.",
+        "explanation": "Equal rectangles discard the magnitude comparison the task requires."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t09-16",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Selection changes percentage denominators",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "The current filter retains 20 applications, of which 12 are approved. The full dataset contains 80 applications, of which 32 are approved. A label reads '60% approved among the filtered applications.' Which interpretation is justified?",
+    "explanation": "A filter changes the population described by a percentage. Name that population explicitly rather than letting a selected-subset rate appear to describe all records.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "12 of the 20 retained applications are approved; this is not the full-dataset approval rate.",
+        "explanation": "The displayed percentage uses the filtered denominator: 12/20 = 60%."
+      },
+      {
+        "id": "b",
+        "text": "60% of all 80 applications are approved.",
+        "explanation": "The full-dataset rate is 32/80 = 40%, not 60%."
+      },
+      {
+        "id": "c",
+        "text": "The filter caused the approval rate of individual applications to increase.",
+        "explanation": "Changing a subset does not demonstrate a causal change in outcomes."
+      },
+      {
+        "id": "d",
+        "text": "The filtered group contains 60% of all approved applications.",
+        "explanation": "Its share of all approvals is 12/32 = 37.5%, a different denominator."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t09-17",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Accessible multidimensional selection",
+    "relatedTopics": [
+      "t08"
+    ],
+    "prompt": "A rectangular brush on a scatterplot selects records with 20 ≤ duration ≤ 40 minutes AND 5 ≤ cost ≤ 12 dollars. Which non-pointer alternative preserves that selection logic?",
+    "explanation": "Accessibility requires equivalent functionality. For an axis-aligned numeric brush, explicit ranges can express the same constraints and make their boundaries visible.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 25",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p24"
+      },
+      {
+        "label": "SI 649 W10, slide 20",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p19"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Keyboard-operable inputs for both pairs of numeric endpoints, combined with AND.",
+        "explanation": "This permits the same subset to be defined without dragging."
+      },
+      {
+        "id": "b",
+        "text": "A keyboard control that selects only duration and ignores cost.",
+        "explanation": "It changes the predicate and can include records outside the intended rectangle."
+      },
+      {
+        "id": "c",
+        "text": "A button that selects a random record near the rectangle.",
+        "explanation": "Approximate random selection does not provide equivalent functionality."
+      },
+      {
+        "id": "d",
+        "text": "A tooltip explaining that users need a mouse.",
+        "explanation": "Instruction alone does not supply an alternative input route."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t09-18",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Readable and dismissible tooltips",
+    "relatedTopics": [],
+    "prompt": "A tooltip appears on keyboard focus, but disappears after one second and cannot be dismissed except by moving focus away. Which revision best supports reading and control?",
+    "explanation": "Tooltip accessibility involves more than triggering it from the keyboard. Readers need persistent content, dismissal, and access without precise pointer movement.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 26",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p25"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the one-second timer but enlarge the font.",
+        "explanation": "Larger text does not ensure enough reading time or provide independent dismissal."
+      },
+      {
+        "id": "b",
+        "text": "Remove keyboard activation and require hover.",
+        "explanation": "That removes an existing access route."
+      },
+      {
+        "id": "c",
+        "text": "Keep the detail available while being read and allow dismissal without moving focus.",
+        "explanation": "Focus access, sufficient reading persistence, and dismissal are complementary requirements."
+      },
+      {
+        "id": "d",
+        "text": "Prevent dismissal until focus leaves the entire application.",
+        "explanation": "This traps unwanted detail instead of giving the user control."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t09-19",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Distinct recovery actions",
+    "relatedTopics": [],
+    "prompt": "A dashboard has an active date filter, a selected customer, and a descending sort. Its 'Clear selection' action silently resets all three. What is the main design problem?",
+    "explanation": "Recovery controls should describe what they change. Clear selection, clear a criterion, restore the view, and undo can have different scopes.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 21",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p20"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Selection and filtering must always share one state variable.",
+        "explanation": "They represent different operations and need not be coupled."
+      },
+      {
+        "id": "b",
+        "text": "A reset is never useful in exploratory analysis.",
+        "explanation": "Recovery is useful when its scope is visible and understandable."
+      },
+      {
+        "id": "c",
+        "text": "Descending sort is incompatible with selecting a customer.",
+        "explanation": "Sorting and selecting can coexist."
+      },
+      {
+        "id": "d",
+        "text": "The action's name promises a narrower state change than it performs.",
+        "explanation": "Users can lose their analysis context because selection, filtering, and sorting are distinct states."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t09-20",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Recording reproducible analysis state",
+    "relatedTopics": [
+      "t13"
+    ],
+    "prompt": "A report contains a screenshot of a filtered chart but omits the active region, time window, and selection. A colleague must reproduce the finding. Which addition best supports this task?",
+    "explanation": "Recording and sharing support the analysis process beyond manipulation of marks. A screenshot may omit the state necessary to interpret or reproduce its evidence.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 27",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p26"
+      },
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A higher-resolution copy of the same screenshot.",
+        "explanation": "More pixels do not recover omitted query state."
+      },
+      {
+        "id": "b",
+        "text": "A saved view containing the filters, time window, selection, and relevant representation state.",
+        "explanation": "The colleague can reconstruct which records and encodings produced the screenshot."
+      },
+      {
+        "id": "c",
+        "text": "A caption saying that the chart was interactive.",
+        "explanation": "That describes a capability without specifying the state used."
+      },
+      {
+        "id": "d",
+        "text": "A different color palette with the same missing context.",
+        "explanation": "Palette changes do not document inclusion rules."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t09-21",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Linking aggregate and record selections",
+    "relatedTopics": [
+      "t02",
+      "t10"
+    ],
+    "prompt": "A hierarchy view contains one node per division, while a linked table contains one row per employee. Selecting a division must show its staff. Which design is semantically sound?",
+    "explanation": "Compatible linking does not always mean identical mark units. When units differ, the data relationship must specify how a group selection maps to records.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 54",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p37"
+      },
+      {
+        "label": "SI 649 W10, slide 16",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W10, slide 17",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p16"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Join the division's screen position to the employee table's row number.",
+        "explanation": "Visual positions do not encode organizational membership."
+      },
+      {
+        "id": "b",
+        "text": "Require a division ID to equal an employee ID, without a membership mapping.",
+        "explanation": "Distinct entity types do not become equivalent by matching identifiers."
+      },
+      {
+        "id": "c",
+        "text": "Use the selected division ID to resolve its employee membership, and label that the table shows members of the selected division.",
+        "explanation": "The views have different units, so linking needs an explicit containment relation."
+      },
+      {
+        "id": "d",
+        "text": "Highlight only the first employee whose name starts with the division's first letter.",
+        "explanation": "A textual coincidence does not define containment."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t09-22",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Different effects of one brush across views",
+    "relatedTopics": [
+      "t08"
+    ],
+    "prompt": "Brushing a temperature interval in view A outlines matching observations but keeps all points visible. View B then displays only the matching observations' humidity distribution. Which description captures both effects?",
+    "explanation": "Identify an operation by its result in each view. A single brush can define a selection, drive a contextual highlight, and filter another representation.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 19",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W10, slide 17",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Both views only highlight because the same brush initiated the change.",
+        "explanation": "A technique can cause different state changes in different views."
+      },
+      {
+        "id": "b",
+        "text": "A selects and highlights; B filters; shared observation IDs connect the views.",
+        "explanation": "A preserves context while B changes the subset used for its distribution."
+      },
+      {
+        "id": "c",
+        "text": "A filters and B reconfigures because B redraws its distribution.",
+        "explanation": "A excludes no points, while B explicitly changes data membership."
+      },
+      {
+        "id": "d",
+        "text": "Both views change the underlying measurements.",
+        "explanation": "Changing emphasis or inclusion does not alter recorded temperature or humidity values."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t09-23",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Rescaling can imitate growth",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "The table describes the same revenue bar before and after a filter. Both charts use a zero baseline and a 200-pixel plotting height. What should an analyst conclude about the bar's change?",
+    "explanation": "A filter can trigger a scale change without changing a retained value. Comparing screen lengths across states requires compatible scales, not just identical baselines.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Synthetic chart states",
+      "columns": [
+        "State",
+        "Category revenue (USD)",
+        "Axis minimum (USD)",
+        "Axis maximum (USD)",
+        "Plot height (pixels)"
+      ],
+      "rows": [
+        [
+          "Before filter",
+          40,
+          0,
+          100,
+          200
+        ],
+        [
+          "After filter",
+          40,
+          0,
+          50,
+          200
+        ]
+      ],
+      "note": "Synthetic values. The bars use linear scales."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Revenue is unchanged; its drawn height doubles because the domain maximum halves.",
+        "explanation": "At $40, the bar is 40/100 × 200 = 80 pixels initially and 40/50 × 200 = 160 pixels afterward."
+      },
+      {
+        "id": "b",
+        "text": "Revenue doubled because the bar is twice as tall.",
+        "explanation": "The encoded value is $40 in both states."
+      },
+      {
+        "id": "c",
+        "text": "The filter added $40 of revenue to the retained category.",
+        "explanation": "The table explicitly holds revenue fixed."
+      },
+      {
+        "id": "d",
+        "text": "A zero baseline guarantees comparable lengths even when domains differ.",
+        "explanation": "A common origin does not compensate for different scale factors."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t09-24",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Playback versus simultaneous comparison",
+    "relatedTopics": [
+      "t11"
+    ],
+    "prompt": "An analyst needs to compare the exact sizes of brief peaks in twelve weekly series. The interface shows one week at a time in automatic playback. Which change best reduces the comparison's memory burden?",
+    "explanation": "Animation can convey change, but exact cross-state comparison often benefits from static references or small multiples. Pause and scrub support user control.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p22"
+      },
+      {
+        "label": "SI 649 W11, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p24"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Speed up the playback so all weeks appear more quickly.",
+        "explanation": "This reduces viewing time and does not provide a stable comparison reference."
+      },
+      {
+        "id": "b",
+        "text": "Loop playback indefinitely without pause.",
+        "explanation": "Repetition alone does not remove dependence on visual memory."
+      },
+      {
+        "id": "c",
+        "text": "Randomize the series' positions every frame.",
+        "explanation": "Unstable positions make tracking identities harder."
+      },
+      {
+        "id": "d",
+        "text": "Offer aligned small multiples or a saved reference alongside pause and scrub controls.",
+        "explanation": "Simultaneous stable views make exact comparisons possible without remembering successive frames."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t09-25",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Zero matches, missing data, and errors",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "After a filter change, a chart becomes blank. The application knows the query failed, but displays 'No items match your criteria.' Why is this feedback analytically dangerous?",
+    "explanation": "Visible state is part of correct interpretation. Zero results, missingness, loading, and errors need distinct feedback.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 24",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p23"
+      },
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A blank chart always means exactly zero valid records exist.",
+        "explanation": "Blank output can reflect several states, including errors and missing data."
+      },
+      {
+        "id": "b",
+        "text": "It turns an unavailable result into an apparent finding about the data.",
+        "explanation": "A failed query supplies no evidence that the true matching set is empty."
+      },
+      {
+        "id": "c",
+        "text": "Errors should be interpreted as excluded observations.",
+        "explanation": "System failures are not a documented data filter."
+      },
+      {
+        "id": "d",
+        "text": "The message is valid if the previous query had zero matches.",
+        "explanation": "The previous query's result does not establish the current query's result."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t09-26",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Guided defaults without hidden scope",
+    "relatedTopics": [
+      "t13"
+    ],
+    "prompt": "A public dashboard opens with a recommended region and month selected. Its headline describes the whole country, and the controls reveal the default filters only after expansion. What is the best repair?",
+    "explanation": "Guided entry points can reduce effort, but they must disclose the subset and support the claim actually shown. Essential context should be visible at the start.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 28",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p27"
+      },
+      {
+        "label": "SI 649 W10, slide 29",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p28"
+      },
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Remove every default and present an empty screen with unlabeled controls.",
+        "explanation": "Eliminating guidance does not address the need for clear state and a meaningful starting question."
+      },
+      {
+        "id": "b",
+        "text": "Keep the national headline because users can eventually discover the filters.",
+        "explanation": "A hidden limitation still makes the initial claim misleading."
+      },
+      {
+        "id": "c",
+        "text": "Disable all controls so the initial view becomes a fixed story.",
+        "explanation": "Removing interaction does not correct the scope mismatch."
+      },
+      {
+        "id": "d",
+        "text": "Make the default scope visible, align the headline with that scope, and offer clear routes to broader exploration.",
+        "explanation": "Guidance remains useful while the evidence's boundaries become explicit."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t09-27",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Query order and conditional reference sets",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "An interface offers 'top two by score' and 'region = East'. All scores are distinct. Workflow A first takes the global top two, then keeps East records. Workflow B first keeps East records, then takes its top two. Which output pair is correct?",
+    "explanation": "Ordinary independent predicates may commute, but a rank-based subset is conditional on its input population. The interface should expose the operation order or the ranking's reference set.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 14",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p13"
+      },
+      {
+        "label": "SI 649 W10, slide 18",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p17"
+      },
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Synthetic ranked proposals",
+      "columns": [
+        "Proposal",
+        "Region",
+        "Score"
+      ],
+      "rows": [
+        [
+          "W1",
+          "West",
+          99
+        ],
+        [
+          "E1",
+          "East",
+          95
+        ],
+        [
+          "W2",
+          "West",
+          93
+        ],
+        [
+          "E2",
+          "East",
+          91
+        ],
+        [
+          "E3",
+          "East",
+          88
+        ]
+      ],
+      "note": "Synthetic data. 'Top two' retains exactly the two highest scores in the current input; there are no ties."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Both return E1 and E2 because filters always commute.",
+        "explanation": "A top-k operation depends on the population over which ranking occurs."
+      },
+      {
+        "id": "b",
+        "text": "A returns W1 and E1; B returns E1 and E2.",
+        "explanation": "A still applies the East restriction, which removes W1."
+      },
+      {
+        "id": "c",
+        "text": "A returns E1 only; B returns E1 and E2.",
+        "explanation": "Global ranking retains W1 and E1 before the region filter; ranking within East retains its two highest scores."
+      },
+      {
+        "id": "d",
+        "text": "A returns no records; B returns E2 and E3.",
+        "explanation": "E1 is globally second and highest in East, so it survives both workflows."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t09-28",
+    "topic": "t09",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Evaluating interaction by the analytical task",
+    "relatedTopics": [
+      "t01",
+      "t03",
+      "t07"
+    ],
+    "prompt": "A prototype is intended to support comparing eligible applicants across filter states. Implementation checks confirm that predicates and shared IDs are correct, and a benchmark finds it twice as fast as the old interface. In a user trial, users identify the displayed maximum correctly but mistake selected-subset percentages for full-population rates and cannot recover a previous comparison state. Which assessment and next step are best justified?",
+    "explanation": "Validation must match the claim being made. Correct implementation and speed are valuable, but neither validates a broader analytical workflow when users misread the population or lose comparison context.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W8, slide 16",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p7"
+      },
+      {
+        "label": "SI 649 W10, slide 21",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p20"
+      },
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      },
+      {
+        "label": "SI 649 W10, slide 29",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p28"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The computation and a local lookup work, but cross-state interpretation remains unvalidated; revise scope and recovery cues, then test the full comparison task.",
+        "explanation": "Correct filtering and a successful maximum lookup do not establish correct interpretation of changing denominators or recoverable comparisons."
+      },
+      {
+        "id": "b",
+        "text": "The implementation is correct and faster, so the comparison workflow is validated; treat the interpretation failures as unrelated.",
+        "explanation": "The failures concern the intended analytical task, so technical correctness and speed cannot dismiss them."
+      },
+      {
+        "id": "c",
+        "text": "The maximum lookup succeeded, so retain the workflow and test only whether users like the visual style.",
+        "explanation": "A narrow task success does not validate cross-state scope interpretation or recovery."
+      },
+      {
+        "id": "d",
+        "text": "The interpretation failures prove the predicate calculations are wrong; replace the filtering algorithm before investigating the interface.",
+        "explanation": "The stated checks support correct computation. The observed failures instead call for examining representation, feedback, and task fit."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t09-29",
+    "topic": "t09",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Inspection is distinct from persistent selection",
+    "relatedTopics": [],
+    "prompt": "An analyst opens a record's details, closes them, and later wants to compare that record with two others. Explain how inspection differs from persistent selection. Propose a design that supports the later comparison without relying on remembered tooltip contents.",
+    "explanation": "Details on demand and selection support different needs. Keeping candidate details visible can support a comparison that transient inspection alone cannot.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 9",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W10, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p9"
+      },
+      {
+        "label": "SI 649 W10, slide 19",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p18"
+      }
+    ],
+    "modelAnswer": "Inspection exposes a record's attributes; it does not necessarily add the record to a persistent set of interest. Selection can retain a record as a candidate after its details are closed. Provide an explicit add-to-comparison action and a persistent detail panel or comparison table for the selected records, with clear selection feedback and a way to remove candidates.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Distinguishes revealing details from maintaining a persistent selected set.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Proposes a persistent panel, comparison table, or equivalent that lets the user compare retained candidates without relying on memory.",
+        "weight": 2
+      }
+    ]
+  },
+  {
+    "id": "t09-30",
+    "topic": "t09",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "One gesture can support different intents",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "In one visualization, dragging moves the viewport. In another, dragging changes which dates are represented. Name the intent of each operation and explain why 'dragging' alone does not specify an analytical interaction.",
+    "explanation": "The interaction-intent vocabulary describes purpose rather than input hardware or gestures.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 4",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p3"
+      },
+      {
+        "label": "SI 649 W10, slide 6",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p5"
+      },
+      {
+        "label": "SI 649 W10, slide 7",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p6"
+      }
+    ],
+    "modelAnswer": "Moving the viewport is explore, because the user inspects another region. Restricting represented dates is filter. Dragging describes the physical input technique; its meaning depends on the resulting state change and the analytical task it supports.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Names explore for viewport navigation and filter for restricting represented dates.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Explains that a gesture is a technique whose purpose depends on state change and task.",
+        "weight": 2
+      }
+    ]
+  },
+  {
+    "id": "t09-31",
+    "topic": "t09",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Orientation during semantic drill-down",
+    "relatedTopics": [
+      "t10",
+      "t02"
+    ],
+    "prompt": "A catalog begins with one mark per subject category and a count of titles. Activating a category replaces the overview with individual titles. Specify four pieces of interface information or control that would help a reader understand and recover from this change.",
+    "explanation": "Semantic drill-down changes abstraction and scope. Orientation, unit labels, subset feedback, and recovery make that change interpretable.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 13",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W10, slide 16",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W10, slide 21",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p20"
+      },
+      {
+        "label": "SI 649 W11, slide 7",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p7"
+      }
+    ],
+    "modelAnswer": "Show the selected category and its ancestry in a breadcrumb or overview. State that a mark now represents an individual title rather than a category total. Show the current subset and its count, distinguishing it from the full catalog. Provide a clear back or reset action to return to the prior level.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Provides a category breadcrumb, overview, or equivalent ancestry cue.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Makes the new mark unit explicit.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Discloses the current subset or match count relative to the catalog.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Provides a clear return or reset action.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t09-32",
+    "topic": "t09",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Essential evidence should not depend on hover",
+    "relatedTopics": [
+      "t04",
+      "t06"
+    ],
+    "prompt": "The plot shows commute time and rent for four apartments. An additional stored field says whether each permits pets. The main task is finding affordable, pet-friendly options, but pet policy appears only in a tiny hover target. Propose a design that makes the main comparison visible and provides accessible supporting detail.",
+    "explanation": "The central decision should be supported directly by visible evidence. On-demand detail is useful for secondary attributes, but cannot compensate for an inaccessible or undiscoverable target.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 47",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.h7a42f33f40651c3d_1_1910"
+      },
+      {
+        "label": "SI 649 W10, slide 11",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W10, slide 25",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p24"
+      },
+      {
+        "label": "SI 649 W10, slide 26",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p25"
+      },
+      {
+        "label": "SI 649 W10, slide 29",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p28"
+      }
+    ],
+    "stimulus": {
+      "kind": "scatter",
+      "title": "Synthetic apartment overview",
+      "xLabel": "Commute (minutes)",
+      "yLabel": "Rent (USD/month)",
+      "points": [
+        {
+          "x": 10,
+          "y": 1400,
+          "label": "A"
+        },
+        {
+          "x": 20,
+          "y": 1100,
+          "label": "B"
+        },
+        {
+          "x": 25,
+          "y": 1250,
+          "label": "C"
+        },
+        {
+          "x": 35,
+          "y": 900,
+          "label": "D"
+        }
+      ],
+      "note": "Synthetic data. Pet-policy values are intentionally not included in this overview; the task is to propose how to expose that field, not classify the four apartments."
+    },
+    "modelAnswer": "Keep rent and commute time in the overview and visibly encode or label pet eligibility, for example with a redundant shape and color cue or a nearby eligibility column. Display the rent threshold and the meaning of the eligibility cue so qualifying options can be recognized without inspection. Put supporting attributes in a persistent or readable detail view available on focus or activation as well as pointer input. If points are difficult to target, provide a linked list or search.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Makes pet eligibility visible in the overview or an aligned companion view.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Keeps the rent criterion and main comparison understandable without hover.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Provides keyboard or activation access to supporting details.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Addresses target findability or persistent readable detail.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t09-33",
+    "topic": "t09",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Designing query feedback as distinct states",
+    "relatedTopics": [],
+    "prompt": "A search can be updating, successfully return zero matches, or fail. Write one appropriate feedback message for each state, and explain how you would handle the previous results while an update runs.",
+    "explanation": "Feedback should communicate what evidence is currently available. A loading state, an empty set, and an error support different conclusions.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 20",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p19"
+      },
+      {
+        "label": "SI 649 W10, slide 24",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p23"
+      }
+    ],
+    "modelAnswer": "Updating: 'Updating results for the current criteria.' Zero matches: '0 records match these criteria,' with the criteria and a way to revise or clear them. Failure: 'Results could not be loaded; try again.' Previous results may remain as context if clearly labeled as belonging to the prior query and not the current answer; alternatively retain other context while withholding current-result claims.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Communicates that an update is pending rather than complete.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Distinguishes a successful empty result and offers an understandable next step.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Labels failure as inability to retrieve a result rather than zero data.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Prevents previous results from appearing to answer the current query.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t09-34",
+    "topic": "t09",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Annotation and recorded views",
+    "relatedTopics": [
+      "t13"
+    ],
+    "prompt": "A researcher has selected three unusual observations and wants a colleague to understand why they matter and reproduce the view. Distinguish what an annotation contributes from what a saved view contributes. Specify what should be saved.",
+    "explanation": "Record, annotate, and share support different parts of analysis. A reproducible view and a reasoned note complement each other.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 27",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p26"
+      },
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "modelAnswer": "An annotation records the researcher's interpretation, such as why an observation merits follow-up; it should distinguish that interpretation from measured facts. A saved view records how the evidence was produced. Save the selected record IDs, active predicates and time window, aggregation or mark unit, and relevant axes or encoding choices so the colleague can restore the analytical state.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains that annotation adds reasoning or interpretation, rather than changing the measured data.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains that the saved view supports reproduction of the displayed evidence.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Saves selected identities and inclusion rules such as filters or time window.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Saves relevant representation state such as aggregation, axes, or encoding choices.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t09-35",
+    "topic": "t09",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Filtered summaries require weighted denominators",
+    "relatedTopics": [
+      "t07",
+      "t02"
+    ],
+    "prompt": "The filter selects East and West. The summary currently reports '45% completion' by averaging their two displayed percentages. Compute the completion percentage among all selected participants, explain the difference, and specify a clearer summary label.",
+    "explanation": "An interaction can change which groups contribute to a summary. The aggregation must still match the intended unit; filtering does not justify averaging subgroup percentages when the target is a participant rate.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 16",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Synthetic completion data",
+      "columns": [
+        "Site",
+        "Completed participants",
+        "Eligible participants"
+      ],
+      "rows": [
+        [
+          "East",
+          2,
+          10
+        ],
+        [
+          "West",
+          56,
+          80
+        ],
+        [
+          "South",
+          18,
+          30
+        ]
+      ],
+      "note": "Synthetic data. Sites contain disjoint participants; the active selection includes East and West only."
+    },
+    "modelAnswer": "East has 2/10 = 20% completion and West has 56/80 = 70%. Among selected participants the rate is (2 + 56)/(10 + 80) = 58/90, approximately 64.4%. The 45% value weights the two sites equally instead of weighting participants. A clear label is '58 of 90 participants completed (64.4%) in selected sites East and West.'",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Combines the selected numerators to obtain 58 completions.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Combines selected denominators to obtain 90 participants and computes approximately 64.4%.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains that the 45% mean weights sites equally rather than participants.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Supplies a label identifying selected scope and the participant denominator.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t09-36",
+    "topic": "t09",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Filtering connectivity and preserving context",
+    "relatedTopics": [
+      "t10"
+    ],
+    "prompt": "The diagram shows every node and edge in an undirected network. A user filters out node B and every incident edge. The interface then announces 'A cannot reach D in the network.' Critique the claim and propose feedback and a recovery action that preserve analytical meaning.",
+    "explanation": "Removing records can remove relationships that support a conclusion. A filtered graph cannot establish absence of a path in the full graph without further checking.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 16",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W10, slide 21",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p20"
+      },
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Synthetic full network before filtering",
+      "nodes": [
+        {
+          "id": "A",
+          "label": "A",
+          "x": 10,
+          "y": 50
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "x": 35,
+          "y": 30
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "x": 65,
+          "y": 60
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "x": 90,
+          "y": 40
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "from": "B",
+          "to": "C"
+        },
+        {
+          "from": "C",
+          "to": "D"
+        }
+      ],
+      "directed": false,
+      "note": "Synthetic network. Each edge represents a direct connection; the diagram shows the state before the filter."
+    },
+    "modelAnswer": "In the full graph A can reach D through A-B-C-D. Removing B eliminates the displayed route from A, but this only establishes disconnection in the filtered subgraph. Label the result as applying to the active filter and show that B and its links are hidden, rather than changing the claim to the full graph. Offer clear-filter or a contextual view that restores the original route.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies A-B-C-D as a valid route in the full graph.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Limits the disconnection claim to the filtered subgraph.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Makes the excluded node or active filter and its effect visible.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Provides a recovery or context mechanism that reveals the full-graph route.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t09-37",
+    "topic": "t09",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Time-window feedback and comparison",
+    "relatedTopics": [
+      "t11"
+    ],
+    "prompt": "The two series use the same units and shared time axis. A user brushes days 2 through 4 inclusive, then says 'West exceeds East throughout the displayed study.' Check that statement against the selected window and the full study. Specify two interface features that would prevent scope confusion.",
+    "explanation": "A time brush changes the evidence under consideration. Correct interpretation requires distinguishing an observed pattern within the selected interval from a claim about the entire study.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p24"
+      },
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      },
+      {
+        "label": "SI 649 W10, slide 21",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p20"
+      }
+    ],
+    "stimulus": {
+      "kind": "lines",
+      "title": "Synthetic daily service counts",
+      "xLabel": "Day of study (days)",
+      "yLabel": "Completed services",
+      "series": [
+        {
+          "name": "East",
+          "values": [
+            {
+              "x": 1,
+              "y": 9
+            },
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 7
+            },
+            {
+              "x": 4,
+              "y": 6
+            },
+            {
+              "x": 5,
+              "y": 10
+            }
+          ]
+        },
+        {
+          "name": "West",
+          "values": [
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 8
+            },
+            {
+              "x": 3,
+              "y": 9
+            },
+            {
+              "x": 4,
+              "y": 7
+            },
+            {
+              "x": 5,
+              "y": 5
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic daily counts. The chart shows all five observed days before brushing."
+    },
+    "modelAnswer": "West exceeds East on days 2, 3, and 4: 8>6, 9>7, and 7>6. It does not exceed East throughout the full five-day study, since East is higher on days 1 and 5: 9>4 and 10>5. Show the exact active interval and a label limiting the claim to selected days. Retain an overview, saved unfiltered view, or clear reset so excluded days remain recoverable.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Correctly verifies West exceeds East at all three selected observations.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Uses days 1 or 5 to reject the statement for the full study.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Specifies explicit interval endpoints and scope labeling.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Provides a reference, overview, or recovery route to the full study.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t09-38",
+    "topic": "t09",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Accessible linked selection without color dependence",
+    "relatedTopics": [
+      "t08",
+      "t06"
+    ],
+    "prompt": "A dashboard coordinates a parallel-coordinates plot, scatterplot, and table. Its only input is axis brushing and its only selection feedback is a color change. Design an equivalent workflow for someone who cannot drag and cannot reliably distinguish that color change. Include how the views remain linked and how selection is cleared.",
+    "explanation": "Equivalent access needs both an input route and understandable output. Shared identity preserves the meaning of selection across different visual structures.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 25",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p24"
+      },
+      {
+        "label": "SI 649 W10, slide 17",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W10, slide 21",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p20"
+      }
+    ],
+    "modelAnswer": "Provide keyboard-operable numeric endpoints or categorical controls that express the same axis predicates, including their AND/OR logic. Communicate selected identities through a text list or table state and a non-color cue such as an outline, symbol, or label. Apply the resulting selection consistently across views through stable record IDs. Show the active criteria and provide a named clear-selection action that does not unexpectedly erase unrelated filters or sorts.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Provides non-drag controls expressing the original selection predicates.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Provides interpretable selection feedback independent of color.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Links the same selected records across views by stable identities.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Makes selection state and the scope of a clear action explicit.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t09-39",
+    "topic": "t09",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "Interaction-induced reversals and fair comparison",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A dashboard compares the two services in the table. Selecting only complex cases changes the displayed completion ranking. Compute each service's overall and complex-only rates, then design a comparison state that makes the reversal intelligible without suggesting the filter caused anyone's outcome.",
+    "explanation": "Interactive subgroup exploration can reveal patterns hidden by overall composition. The display must make the selected population and comparison reference visible so a reversal is interpreted as a change in the summary, not a change in outcomes.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      },
+      {
+        "label": "SI 649 W10, slide 16",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W10, slide 27",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p26"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Synthetic service completion records",
+      "columns": [
+        "Service",
+        "Case type",
+        "Completed",
+        "Eligible"
+      ],
+      "rows": [
+        [
+          "Alpha",
+          "Simple",
+          72,
+          80
+        ],
+        [
+          "Alpha",
+          "Complex",
+          2,
+          10
+        ],
+        [
+          "Beta",
+          "Simple",
+          8,
+          10
+        ],
+        [
+          "Beta",
+          "Complex",
+          24,
+          40
+        ]
+      ],
+      "note": "Synthetic disjoint groups. Each eligible case belongs to one service and one case type; all outcomes are observed."
+    },
+    "modelAnswer": "Overall, Alpha completes (72+2)/(80+10) = 74/90, about 82.2%; Beta completes (8+24)/(10+40) = 32/50 = 64%. Within complex cases, Alpha is 2/10 = 20% and Beta is 24/40 = 60%, so the displayed ranking reverses. Show the active case-type predicate and the changed denominators, keep comparable percentage scales, and preserve the overall reference or display the strata alongside it. The filter changes the population summarized; these descriptive rates do not establish a causal service effect.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes overall Alpha about 82.2% and Beta 64%.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Computes complex-only Alpha 20% and Beta 60% and identifies the reversal.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Designs visible scope/denominators plus a stable scale or reference comparison.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains the changed population and avoids interpreting filtering or the rates as causal evidence.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t09-40",
+    "topic": "t09",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "A coherent state model across heterogeneous views",
+    "relatedTopics": [
+      "t02",
+      "t03",
+      "t10"
+    ],
+    "prompt": "A museum dashboard combines a department hierarchy, a monthly-loan chart, and an object table. An object can appear in many loan records but belongs to exactly one department. A curator selects a department and a month, then wants a shortlist of distinct objects loaned in that month and a reproducible note. Specify the selection logic, the different units in the views, the feedback, and what is recorded.",
+    "explanation": "Coordinated views require compatible relationships and explicit units, not identical rows everywhere. A coherent state model links containment, time filtering, and deduplication while preserving a reproducible analytical result.",
+    "sources": [
+      {
+        "label": "SI 649 W10, slide 16",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W10, slide 17",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W10, slide 21",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p20"
+      },
+      {
+        "label": "SI 649 W10, slide 27",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p26"
+      },
+      {
+        "label": "SI 649 W11, slide 54",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p37"
+      }
+    ],
+    "modelAnswer": "Resolve the department selection to its object IDs, restrict loan records to the selected month and those object IDs, then derive the distinct object IDs from those matching loans for the shortlist. The hierarchy represents departments, the trend summarizes loan records, and the table represents distinct objects; repeat loans must not create duplicate shortlist entries. Show the department, month endpoints, loan count, distinct-object count, and selection state with a clear way to reset. Save those predicates and identities plus the aggregation or view settings and the curator's separate annotation so another reader can reproduce the evidence.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Defines membership as department-related objects intersected with objects in matching monthly loans, deduplicating objects.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Distinguishes department, loan-record, and distinct-object units.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Specifies visible scope and counts with a clear recovery action.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Records reproducible state and identities, keeping the annotation distinct from data.",
+        "weight": 1
+      }
+    ]
+  }
+]

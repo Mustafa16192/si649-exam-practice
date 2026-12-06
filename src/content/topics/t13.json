@@ -1,0 +1,2331 @@
+[
+  {
+    "id": "t13-01",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Exploration and communication",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "An analyst has found a reliable pattern and is preparing an article for residents. What distinguishes the communicative redesign from the earlier exploration?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It can discard any evidence that weakens the preferred conclusion.",
+        "explanation": "Material counterevidence remains relevant to an honest story."
+      },
+      {
+        "id": "b",
+        "text": "It selects a supported message and organizes evidence for the intended audience.",
+        "explanation": "Communication makes a particular finding understandable and inspectable."
+      },
+      {
+        "id": "c",
+        "text": "It must reproduce every control in the analyst's dashboard.",
+        "explanation": "Analytical controls need not all help the article's readers."
+      },
+      {
+        "id": "d",
+        "text": "It eliminates the need to understand the source data.",
+        "explanation": "The message still depends on source meaning and validity."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Communicative work often redesigns exploratory findings around an audience and a defensible message.",
+    "sources": [
+      {
+        "label": "W12, slide 6",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1154"
+      },
+      {
+        "label": "W12, slide 27",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1227"
+      }
+    ]
+  },
+  {
+    "id": "t13-02",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Evidence before headline",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A team wants a headline claiming a new policy improved service. Which starting practice best follows the narrative workflow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choose the headline and retain only rows that make it appear true.",
+        "explanation": "This selects evidence to fit a predetermined claim."
+      },
+      {
+        "id": "b",
+        "text": "Ask whether the headline sounds persuasive before inspecting the measures.",
+        "explanation": "Persuasiveness does not establish evidential support."
+      },
+      {
+        "id": "c",
+        "text": "Assume any upward line supports the policy claim.",
+        "explanation": "Direction alone supplies neither desirability nor causality."
+      },
+      {
+        "id": "d",
+        "text": "Examine provenance, definitions and patterns before deciding what claim the evidence supports.",
+        "explanation": "The desired message should be tested against the data."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Narrative design starts with inquiry and analysis, not an obligation to defend an untested explanation.",
+    "sources": [
+      {
+        "label": "W12, slide 9",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1186"
+      },
+      {
+        "label": "W12, slide 17",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      }
+    ]
+  },
+  {
+    "id": "t13-03",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Audience-specific analytical targets",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "A campus leader asks how total service use changed, while a planner asks which route added the most trips. What should the story designer recognize?",
+    "options": [
+      {
+        "id": "a",
+        "text": "These audiences require different targets: an overall summary versus a comparison of route changes.",
+        "explanation": "The same data can support distinct analytical questions."
+      },
+      {
+        "id": "b",
+        "text": "Both must receive a ranking of final route totals.",
+        "explanation": "Final totals do not directly answer either change question."
+      },
+      {
+        "id": "c",
+        "text": "A shared dataset guarantees identical communication needs.",
+        "explanation": "Audience and decision determine which comparisons matter."
+      },
+      {
+        "id": "d",
+        "text": "The audience matters only when choosing the font.",
+        "explanation": "Audience needs also determine measures, targets and context."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A communication goal still needs a clear action and target.",
+    "sources": [
+      {
+        "label": "W12, slide 12",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1869"
+      },
+      {
+        "label": "W12, slide 19",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1953"
+      }
+    ]
+  },
+  {
+    "id": "t13-04",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Observation versus interpretation",
+    "relatedTopics": [],
+    "prompt": "A validated table shows weekly bookings rising from 80 to 100. Which statement is directly an observation rather than an explanation or recommendation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Customers now trust the organization more.",
+        "explanation": "Trust was not measured."
+      },
+      {
+        "id": "b",
+        "text": "The increase will continue next year.",
+        "explanation": "A future trend is not observed in the supplied values."
+      },
+      {
+        "id": "c",
+        "text": "Recorded weekly bookings rose from 80 to 100.",
+        "explanation": "This restates the comparable measured values."
+      },
+      {
+        "id": "d",
+        "text": "The organization should open another branch.",
+        "explanation": "An operational recommendation requires additional evidence."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "An observation reports what the data show; explanations, forecasts and actions require further support.",
+    "sources": [
+      {
+        "label": "W12, slide 17",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      }
+    ]
+  },
+  {
+    "id": "t13-05",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Evidence for recommendations",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A route's boarding count increased. Which additional evidence is most directly relevant before recommending another vehicle?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whether the chart's title uses a larger font.",
+        "explanation": "Typography does not establish the operational need."
+      },
+      {
+        "id": "b",
+        "text": "Whether the percentage increase can be displayed without its baseline.",
+        "explanation": "Removing context would weaken the justification."
+      },
+      {
+        "id": "c",
+        "text": "Whether another analyst likes the same chart.",
+        "explanation": "Preference does not supply capacity or cost evidence."
+      },
+      {
+        "id": "d",
+        "text": "Capacity, crowding, service availability and operating cost.",
+        "explanation": "These address whether additional service is needed and feasible."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A growth observation is not an allocation rule. Recommendations need evidence tied to the proposed action.",
+    "sources": [
+      {
+        "label": "W12, slide 17",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      },
+      {
+        "label": "W12, slide 18",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1933"
+      }
+    ]
+  },
+  {
+    "id": "t13-06",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Purpose of annotations",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "What is a defensible role for an annotation in a communicative chart?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Direct attention to a relevant comparison and explain its context without overstating the evidence.",
+        "explanation": "Annotation can connect a visible feature to the story's reasoning."
+      },
+      {
+        "id": "b",
+        "text": "Replace a missing denominator with confident language.",
+        "explanation": "Text cannot create data needed for a measure."
+      },
+      {
+        "id": "c",
+        "text": "Make a causal explanation true by placing it beside a point.",
+        "explanation": "Location and confidence do not establish causality."
+      },
+      {
+        "id": "d",
+        "text": "Ensure readers never inspect observations that differ from the headline.",
+        "explanation": "Annotations should not suppress material evidence."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Titles and annotations focus attention, but their claims remain accountable to the data.",
+    "sources": [
+      {
+        "label": "W12, slide 8",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1181"
+      },
+      {
+        "label": "W12, slide 27",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1227"
+      }
+    ]
+  },
+  {
+    "id": "t13-07",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Author-driven and reader-driven control",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A story requires readers to move through a prescribed sequence before reaching its final conclusion. Which dimension does that most clearly emphasize?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Unrestricted reader selection of every possible path.",
+        "explanation": "A prescribed sequence constrains that freedom."
+      },
+      {
+        "id": "b",
+        "text": "Author guidance through ordering.",
+        "explanation": "The author controls the sequence in which the argument is encountered."
+      },
+      {
+        "id": "c",
+        "text": "Automatic neutrality of the narrative.",
+        "explanation": "Sequencing is an editorial decision."
+      },
+      {
+        "id": "d",
+        "text": "A guarantee of accurate inference.",
+        "explanation": "A prescribed order can convey either strong or weak reasoning."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The author/reader distinction concerns control and messaging, not an automatic quality ranking.",
+    "sources": [
+      {
+        "label": "W12, slide 53",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1407"
+      }
+    ]
+  },
+  {
+    "id": "t13-08",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "AI-generated claims as proposals",
+    "relatedTopics": [
+      "t01",
+      "t07"
+    ],
+    "prompt": "An AI assistant produces a polished chart and says its headline is verified. What should the author do before using it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Treat polished formatting as a substitute for checking values.",
+        "explanation": "Visual finish does not establish correctness."
+      },
+      {
+        "id": "b",
+        "text": "Accept the claim if the assistant repeats it confidently.",
+        "explanation": "Repetition does not add independent evidence."
+      },
+      {
+        "id": "c",
+        "text": "Inspect the actual data, transformations and output, and independently check the claim.",
+        "explanation": "A generated assertion is not evidence that verification occurred."
+      },
+      {
+        "id": "d",
+        "text": "Assume an AI-generated chart cannot contain any useful idea.",
+        "explanation": "It may be useful, but it must be evaluated."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Generated analysis should face the same data, task and representation checks as other analysis.",
+    "sources": [
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "W12, slide 61",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p32"
+      }
+    ]
+  },
+  {
+    "id": "t13-09",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Martini-glass structure",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A story begins with a mandatory guided introduction, then opens a dashboard where readers choose routes and dates. Which hybrid structure best describes that overall progression?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Interactive slideshow throughout.",
+        "explanation": "That structure retains successive stages with local interaction rather than opening one free exploration phase."
+      },
+      {
+        "id": "b",
+        "text": "Drill-down story with no guided opening.",
+        "explanation": "That omits the prescribed introduction described here."
+      },
+      {
+        "id": "c",
+        "text": "Martini glass.",
+        "explanation": "A guided opening leads into freer exploration."
+      },
+      {
+        "id": "d",
+        "text": "A genre called an annotated chart.",
+        "explanation": "A presentation genre does not name this control progression."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Hybrid structure describes the distribution of guidance and freedom over the reading experience.",
+    "sources": [
+      {
+        "label": "W12, slide 52",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p14"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Reader journey",
+      "nodes": [
+        {
+          "id": "intro",
+          "label": "Context",
+          "x": 10,
+          "y": 50
+        },
+        {
+          "id": "claim",
+          "label": "Evidence",
+          "x": 35,
+          "y": 50
+        },
+        {
+          "id": "choices",
+          "label": "Dashboard",
+          "x": 62,
+          "y": 50
+        },
+        {
+          "id": "routes",
+          "label": "Routes",
+          "x": 88,
+          "y": 20
+        },
+        {
+          "id": "dates",
+          "label": "Dates",
+          "x": 88,
+          "y": 80
+        }
+      ],
+      "edges": [
+        {
+          "from": "intro",
+          "to": "claim"
+        },
+        {
+          "from": "claim",
+          "to": "choices"
+        },
+        {
+          "from": "choices",
+          "to": "routes"
+        },
+        {
+          "from": "choices",
+          "to": "dates"
+        }
+      ],
+      "directed": true,
+      "note": "Original synthetic navigation diagram. The first two screens precede the dashboard."
+    }
+  },
+  {
+    "id": "t13-10",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Interactive slideshow",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "Readers proceed through three ordered stages: baseline, comparison and implications. Within each stage they can inspect local subsets without leaving that stage. Which structure is the closest fit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Interactive slideshow.",
+        "explanation": "It combines a constrained stage sequence with local interaction."
+      },
+      {
+        "id": "b",
+        "text": "Martini glass solely because some interaction exists.",
+        "explanation": "Interaction alone does not establish a guided-then-free phase change."
+      },
+      {
+        "id": "c",
+        "text": "Unstructured exploration with no author guidance.",
+        "explanation": "The ordered stages supply explicit guidance."
+      },
+      {
+        "id": "d",
+        "text": "A static poster solely because the story has multiple panels.",
+        "explanation": "A poster does not describe the stated interactive progression."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The location of reader freedom matters, not merely the presence of a control.",
+    "sources": [
+      {
+        "label": "W12, slide 52",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p14"
+      }
+    ]
+  },
+  {
+    "id": "t13-11",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Drill-down story tradeoff",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "An article lets readers choose their own neighborhood and then read its evidence within a common citywide theme. What tradeoff should the author address?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The choices guarantee that every reader sees every neighborhood.",
+        "explanation": "Choosing one instance may reduce coverage."
+      },
+      {
+        "id": "b",
+        "text": "Instance selection prevents a shared theme.",
+        "explanation": "Drill-down stories can organize many instances within one theme."
+      },
+      {
+        "id": "c",
+        "text": "Reader choice removes the author's responsibility for defaults.",
+        "explanation": "Available instances and defaults remain editorial choices."
+      },
+      {
+        "id": "d",
+        "text": "Personal relevance improves, but readers may miss context outside their chosen instance.",
+        "explanation": "A common overview or reference can preserve important comparisons."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A drill-down structure can make detail relevant while producing uneven exposure to the full story.",
+    "sources": [
+      {
+        "label": "W12, slide 52",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p14"
+      },
+      {
+        "label": "W12, slide 53",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1407"
+      }
+    ]
+  },
+  {
+    "id": "t13-12",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Genre versus hybrid structure",
+    "relatedTopics": [],
+    "prompt": "A magazine-style article has a guided introduction followed by exploratory views. How should its form and control structure be classified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Magazine style and martini glass are mutually exclusive genres.",
+        "explanation": "The terms do not classify the same dimension."
+      },
+      {
+        "id": "b",
+        "text": "Magazine style is a genre; martini glass describes the guidance-to-exploration structure.",
+        "explanation": "These describe different dimensions and can coexist."
+      },
+      {
+        "id": "c",
+        "text": "Every magazine-style article is necessarily a static slideshow.",
+        "explanation": "The genre does not uniquely determine control or interaction."
+      },
+      {
+        "id": "d",
+        "text": "It is reader-driven from the start because its ending is exploratory.",
+        "explanation": "The guided opening still establishes author control initially."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Presentation form and the organization of reader freedom are separate design choices.",
+    "sources": [
+      {
+        "label": "W12, slide 51",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1384"
+      },
+      {
+        "label": "W12, slide 52",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p14"
+      }
+    ]
+  },
+  {
+    "id": "t13-13",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Absolute and relative growth narratives",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "Using the table, which headline correctly distinguishes added volume from percentage growth?",
+    "options": [
+      {
+        "id": "a",
+        "text": "East adds more visits, while West has the larger percentage increase.",
+        "explanation": "East adds 30 (25%); West adds 20 (50%)."
+      },
+      {
+        "id": "b",
+        "text": "West adds more visits because it grows 50%.",
+        "explanation": "A larger relative increase need not be a larger count increase."
+      },
+      {
+        "id": "c",
+        "text": "East grows faster in percentage terms because it ends at 150.",
+        "explanation": "A larger endpoint is not a growth-rate comparison."
+      },
+      {
+        "id": "d",
+        "text": "Both grow by the same percentage because both increase.",
+        "explanation": "The starting values and changes differ."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The denominator determines relative growth. A story should specify which ranking it communicates.",
+    "sources": [
+      {
+        "label": "W12, slide 15",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1901"
+      },
+      {
+        "label": "W12, slide 16",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1913"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Visits in comparable weeks",
+      "columns": [
+        "Branch",
+        "Week 1",
+        "Week 4"
+      ],
+      "rows": [
+        [
+          "East",
+          120,
+          150
+        ],
+        [
+          "West",
+          40,
+          60
+        ]
+      ],
+      "note": "Synthetic visit counts; the same collection rule is used in both weeks."
+    }
+  },
+  {
+    "id": "t13-14",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Counts are not unique users",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "The bars show boarding events in the last week. Which sentence is supported without a rider-identity dataset?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Route B served exactly 240 different people.",
+        "explanation": "A person may board more than once."
+      },
+      {
+        "id": "b",
+        "text": "Route B has the greatest unmet demand.",
+        "explanation": "Boardings do not measure people unable to board."
+      },
+      {
+        "id": "c",
+        "text": "Route B recorded the most boardings.",
+        "explanation": "Its event count of 240 is the largest."
+      },
+      {
+        "id": "d",
+        "text": "Route B provides the best access for every resident.",
+        "explanation": "Access requires information beyond recorded boarding counts."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "An effective headline must respect the unit of analysis, even when the ranking itself is easy to read.",
+    "sources": [
+      {
+        "label": "W12, slide 11",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1862"
+      },
+      {
+        "label": "W12, slide 17",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      }
+    ],
+    "stimulus": {
+      "kind": "bars",
+      "title": "Weekly boarding events",
+      "xLabel": "Boardings (count)",
+      "yLabel": "Route",
+      "values": [
+        {
+          "label": "A",
+          "value": 160
+        },
+        {
+          "label": "B",
+          "value": 240
+        },
+        {
+          "label": "C",
+          "value": 90
+        }
+      ],
+      "baseline": 0,
+      "note": "Synthetic boarding-event totals for the same week."
+    }
+  },
+  {
+    "id": "t13-15",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Trend claims and exceptions",
+    "relatedTopics": [
+      "t11"
+    ],
+    "prompt": "Which headline describes the entire displayed period accurately?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use increases every week.",
+        "explanation": "Week 3 falls from 140 to 110."
+      },
+      {
+        "id": "b",
+        "text": "Use ends above its starting level, with a decline in week 3.",
+        "explanation": "The endpoint gain and the intervening exception are both visible."
+      },
+      {
+        "id": "c",
+        "text": "The week-3 decline proves the service failed.",
+        "explanation": "One decline does not establish the meaning or cause of failure."
+      },
+      {
+        "id": "d",
+        "text": "Use is unchanged because both increases and decreases occur.",
+        "explanation": "The final count of 160 exceeds the initial 100."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A concise message can preserve an exception that materially qualifies its wording.",
+    "sources": [
+      {
+        "label": "W12, slide 14",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1889"
+      },
+      {
+        "label": "W12, slide 61",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p32"
+      }
+    ],
+    "stimulus": {
+      "kind": "lines",
+      "title": "Weekly recorded use",
+      "xLabel": "Elapsed time (weeks)",
+      "yLabel": "Uses (count)",
+      "series": [
+        {
+          "name": "Use",
+          "values": [
+            {
+              "x": 1,
+              "y": 100
+            },
+            {
+              "x": 2,
+              "y": 140
+            },
+            {
+              "x": 3,
+              "y": 110
+            },
+            {
+              "x": 4,
+              "y": 160
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic complete weekly totals over four weeks."
+    }
+  },
+  {
+    "id": "t13-16",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Material counterevidence",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A draft story says 'Every district improved.' The editor proposes omitting C to simplify the display. What is the most defensible revision?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Omit C because two positive districts are enough to establish 'every'.",
+        "explanation": "A universal claim is contradicted by one negative district."
+      },
+      {
+        "id": "b",
+        "text": "Keep the headline because the combined change might be positive.",
+        "explanation": "A positive aggregate would not mean every district improved."
+      },
+      {
+        "id": "c",
+        "text": "Delete all comparisons because one district differs.",
+        "explanation": "Differences can be communicated honestly without abandoning the analysis."
+      },
+      {
+        "id": "d",
+        "text": "Retain C or otherwise disclose its decline, and narrow the claim to the districts that improved.",
+        "explanation": "C materially contradicts the universal headline."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Simplification should remove irrelevant detail, not evidence that changes the conclusion.",
+    "sources": [
+      {
+        "label": "W12, slide 27",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1227"
+      },
+      {
+        "label": "W12, slide 61",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p32"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Change in completion rate",
+      "columns": [
+        "District",
+        "Change (percentage points)"
+      ],
+      "rows": [
+        [
+          "A",
+          5
+        ],
+        [
+          "B",
+          3
+        ],
+        [
+          "C",
+          -2
+        ]
+      ],
+      "note": "Synthetic comparable district rates; positive values indicate increases."
+    }
+  },
+  {
+    "id": "t13-17",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Observed versus forecast values",
+    "relatedTopics": [
+      "t11",
+      "t07"
+    ],
+    "prompt": "The second series is a model forecast, not observed data. Which presentation is most defensible for a public story?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rename both series 'observed' to make one seamless story.",
+        "explanation": "That misrepresents predicted values as measurements."
+      },
+      {
+        "id": "b",
+        "text": "Claim the year-4 value is guaranteed because the forecast line is smooth.",
+        "explanation": "A line's appearance does not establish certainty."
+      },
+      {
+        "id": "c",
+        "text": "Hide the observed values so the model cannot be questioned.",
+        "explanation": "Observed context helps readers assess the forecast."
+      },
+      {
+        "id": "d",
+        "text": "Keep the observed/forecast distinction explicit and add the model's uncertainty and assumptions where supported.",
+        "explanation": "The named series distinguish evidence types, but a point forecast alone does not show uncertainty."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Forecasts require a clear distinction between recorded outcomes and modeled futures. Different line styles can distinguish the series, but they are not uncertainty intervals.",
+    "sources": [
+      {
+        "label": "W12, slide 8",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1181"
+      },
+      {
+        "label": "W12, slide 26",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1981"
+      }
+    ],
+    "stimulus": {
+      "kind": "lines",
+      "title": "Recorded values and model point estimates",
+      "xLabel": "Elapsed time (years)",
+      "yLabel": "Measure (units)",
+      "series": [
+        {
+          "name": "Observed",
+          "values": [
+            {
+              "x": 0,
+              "y": 20
+            },
+            {
+              "x": 1,
+              "y": 22
+            },
+            {
+              "x": 2,
+              "y": 21
+            }
+          ]
+        },
+        {
+          "name": "Forecast",
+          "values": [
+            {
+              "x": 2,
+              "y": 21
+            },
+            {
+              "x": 3,
+              "y": 24
+            },
+            {
+              "x": 4,
+              "y": 27
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic observations and illustrative model estimates. The shared endpoint connects the time periods."
+    }
+  },
+  {
+    "id": "t13-18",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Critiquing effect without guessing intent",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A hypothetical published chart reverses its numerical vertical axis, and readers interpret a rising count as a decline. The author's intent is unknown. Which critique is justified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Declare the author malicious solely from the reversal.",
+        "explanation": "The design choice alone does not prove intent."
+      },
+      {
+        "id": "b",
+        "text": "Explain how the axis direction encourages a mistaken trend reading and request context or clearer cues.",
+        "explanation": "The observable effect can be criticized without assigning motive."
+      },
+      {
+        "id": "c",
+        "text": "Dismiss the issue because numerical tick labels are present.",
+        "explanation": "Correct labels may coexist with a misleading immediate impression."
+      },
+      {
+        "id": "d",
+        "text": "Conclude that every reversed axis is prohibited for every task.",
+        "explanation": "Some contexts justify reversal with clear explanation; the criticism should address this task and effect."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Distinguish evidence of a perceptual problem from evidence about the designer's motives.",
+    "sources": [
+      {
+        "label": "W12, slide 39",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1318"
+      },
+      {
+        "label": "W12, slide 46",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1355"
+      },
+      {
+        "label": "W12, slide 47",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1360"
+      }
+    ]
+  },
+  {
+    "id": "t13-19",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Changing scale meaning across story panels",
+    "relatedTopics": [
+      "t06",
+      "t12"
+    ],
+    "prompt": "In two hypothetical maps, the darkest class means at least 50 cases per 1,000 in the first month but at least 100 in the second. A region is darkest in both. What can the reader conclude from the colors alone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The region's rate is identical in both months.",
+        "explanation": "The same visual class has different quantitative meanings."
+      },
+      {
+        "id": "b",
+        "text": "Its rate exactly doubled.",
+        "explanation": "The thresholds are lower bounds, not exact region values."
+      },
+      {
+        "id": "c",
+        "text": "Only that it meets each month's different threshold; unchanged color does not establish unchanged rate.",
+        "explanation": "The mapping from value to class changed."
+      },
+      {
+        "id": "d",
+        "text": "Its population must have doubled.",
+        "explanation": "The legend supplies no population counts."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "For temporal magnitude comparison, stable scales or explicit change views are needed; labels should disclose any varying classification.",
+    "sources": [
+      {
+        "label": "W12, slide 43",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1338"
+      },
+      {
+        "label": "W12, slide 44",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1345"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Legends used by two hypothetical maps",
+      "columns": [
+        "Panel",
+        "Darkest class starts at (cases per 1,000)"
+      ],
+      "rows": [
+        [
+          "Month 1",
+          50
+        ],
+        [
+          "Month 2",
+          100
+        ]
+      ],
+      "note": "Synthetic legend definitions for the hypothetical maps described in the prompt; no maps are rendered here."
+    }
+  },
+  {
+    "id": "t13-20",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Verifying AI-generated aggregation",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "An AI-generated caption says 'Four customers purchased.' Its only supplied source is the transaction log below. Which correction is supported?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Four transactions were recorded from three distinct customers.",
+        "explanation": "C1 appears in two transactions; transaction and customer counts differ."
+      },
+      {
+        "id": "b",
+        "text": "Four customers is verified because the table has four rows.",
+        "explanation": "Rows represent transactions, not necessarily unique people."
+      },
+      {
+        "id": "c",
+        "text": "Two customers purchased because C1 appears twice.",
+        "explanation": "Repetition does not erase C2 and C3."
+      },
+      {
+        "id": "d",
+        "text": "The source cannot support any count until the caption is regenerated.",
+        "explanation": "The table itself supports direct verification."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Inspecting source granularity and independently counting entities is more reliable than accepting a generated caption's unit.",
+    "sources": [
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "W12, slide 11",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1862"
+      },
+      {
+        "label": "W12, slide 61",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p32"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Source purchase log",
+      "columns": [
+        "Transaction",
+        "Customer"
+      ],
+      "rows": [
+        [
+          "T1",
+          "C1"
+        ],
+        [
+          "T2",
+          "C2"
+        ],
+        [
+          "T3",
+          "C1"
+        ],
+        [
+          "T4",
+          "C3"
+        ]
+      ],
+      "note": "Synthetic complete transaction records for the stated reporting period."
+    }
+  },
+  {
+    "id": "t13-21",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Selective time-window framing",
+    "relatedTopics": [
+      "t11",
+      "t07"
+    ],
+    "prompt": "A story shows only months 2 and 3 and headlines 'Service use is recovering to a new high.' How should the full series qualify that claim?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The final rise is false because the full-period change is negative.",
+        "explanation": "A local increase and an overall decline can coexist."
+      },
+      {
+        "id": "b",
+        "text": "There is a rebound from month 2 to 3, but month 3 remains below month 0, so 'new high' is unsupported.",
+        "explanation": "The local rise is real while the broader superlative is false."
+      },
+      {
+        "id": "c",
+        "text": "The month-3 value is a new high because it exceeds month 2.",
+        "explanation": "Exceeding one earlier point is not exceeding all displayed history."
+      },
+      {
+        "id": "d",
+        "text": "Removing month 0 would make the historical claim true.",
+        "explanation": "Changing displayed context does not change the underlying record."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A selected window can support a narrow change claim while obscuring the context needed for a broader one.",
+    "sources": [
+      {
+        "label": "W12, slide 8",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1181"
+      },
+      {
+        "label": "W12, slide 47",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1360"
+      },
+      {
+        "label": "W12, slide 61",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p32"
+      }
+    ],
+    "stimulus": {
+      "kind": "lines",
+      "title": "Full available service-use series",
+      "xLabel": "Elapsed time (months)",
+      "yLabel": "Uses (count)",
+      "series": [
+        {
+          "name": "Use",
+          "values": [
+            {
+              "x": 0,
+              "y": 180
+            },
+            {
+              "x": 1,
+              "y": 140
+            },
+            {
+              "x": 2,
+              "y": 100
+            },
+            {
+              "x": 3,
+              "y": 130
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic complete monthly series for the period discussed in the prompt."
+    }
+  },
+  {
+    "id": "t13-22",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Unequal time spacing and rates of change",
+    "relatedTopics": [
+      "t11"
+    ],
+    "prompt": "A hypothetical infographic places observations at year 0, year 1 and year 5 equally far apart, with values 10, 20 and 30. Which critique correctly separates the values from their interval-average rates of change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both value changes are +10, but the average rates are 10 and 2.5 units/year; equal spacing hides that distinction.",
+        "explanation": "The intervals span one and four years."
+      },
+      {
+        "id": "b",
+        "text": "The values must be wrong because their visual spacing is equal.",
+        "explanation": "The problem is the temporal representation, not necessarily the recorded values."
+      },
+      {
+        "id": "c",
+        "text": "Both rates are 10 units/year because both line segments rise by 10.",
+        "explanation": "The elapsed times differ."
+      },
+      {
+        "id": "d",
+        "text": "The second rate is four times the first because its interval is longer.",
+        "explanation": "The same increase spread over four years produces one quarter of the yearly rate."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "An interval-average rate depends on elapsed time, not merely the value difference between consecutive observations. It does not establish a constant rate within the unobserved interval.",
+    "sources": [
+      {
+        "label": "W12, slide 41",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1329"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Observations used in the hypothetical infographic",
+      "columns": [
+        "Elapsed time (years)",
+        "Value (units)"
+      ],
+      "rows": [
+        [
+          0,
+          10
+        ],
+        [
+          1,
+          20
+        ],
+        [
+          5,
+          30
+        ]
+      ],
+      "note": "Synthetic values. The equal-spacing flaw is described in the prompt, not implemented in this table."
+    }
+  },
+  {
+    "id": "t13-23",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Limits of retrospective case lessons",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "What is a defensible lesson from the lecture's retrospective Challenger visualization case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A better chart is proven to have guaranteed a different historical outcome.",
+        "explanation": "A retrospective critique does not establish that counterfactual."
+      },
+      {
+        "id": "b",
+        "text": "Once a visualization is clear, procedural review is unnecessary.",
+        "explanation": "Consequential decisions require more than visual clarity."
+      },
+      {
+        "id": "c",
+        "text": "Any table is always inferior to any chart.",
+        "explanation": "Representation quality depends on the task and evidence shown."
+      },
+      {
+        "id": "d",
+        "text": "Relevant observations and relationships should be made inspectable, while recognizing that the final decision also involved engineering and organizational processes.",
+        "explanation": "The case motivates evidence selection and communication without proving a single-chart counterfactual."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Use the case to reason about evidence and communication, not to claim that one graphic necessarily determines an institutional decision.",
+    "sources": [
+      {
+        "label": "W12, slide 31",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1249"
+      },
+      {
+        "label": "W12, slide 34",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1273"
+      },
+      {
+        "label": "W12, slide 47",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1360"
+      }
+    ]
+  },
+  {
+    "id": "t13-24",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Provenance versus plausible AI narrative",
+    "relatedTopics": [
+      "t01",
+      "t07"
+    ],
+    "prompt": "An AI draft reports a decline based on 'the uploaded dataset,' but the saved chart uses an older file with different dates. The old-file calculation is internally correct. What must happen before the new-period claim is used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the claim because the calculation is correct for some file.",
+        "explanation": "Source and period are part of the claim's meaning."
+      },
+      {
+        "id": "b",
+        "text": "Change the chart title to the new dates without recomputing.",
+        "explanation": "Relabeling does not update the underlying evidence."
+      },
+      {
+        "id": "c",
+        "text": "Identify the actual input and transformations, rerun against the intended period, and verify the resulting claim.",
+        "explanation": "Correct arithmetic on the wrong source does not answer the intended question."
+      },
+      {
+        "id": "d",
+        "text": "Ask the AI to assert greater confidence in the existing chart.",
+        "explanation": "Confidence does not reconcile mismatched provenance."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A claimed output and the artifact actually produced must be distinguished. Provenance connects the computation to the question.",
+    "sources": [
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "W12, slide 9",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1186"
+      },
+      {
+        "label": "W12, slide 61",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p32"
+      }
+    ]
+  },
+  {
+    "id": "t13-25",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Formal task taxonomy versus broad narrative labels",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "In Munzner's formal action taxonomy, an analyst discovers a pattern, derives a rate column, and presents the finding. Which classification is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Discover is produce, and both deriving and presenting are consume.",
+        "explanation": "This confuses W12's broad rhetorical contrast with the formal taxonomy."
+      },
+      {
+        "id": "b",
+        "text": "All three are produce because a person creates a story.",
+        "explanation": "The formal categories describe actions, not the project as one undifferentiated output."
+      },
+      {
+        "id": "c",
+        "text": "Discover and present are consume actions; deriving the rate is a produce action.",
+        "explanation": "Formal produce includes creating derived information, not every activity informally called exploratory."
+      },
+      {
+        "id": "d",
+        "text": "All three are consume because the source records already exist.",
+        "explanation": "Derivation creates new data from those records."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "The guide corrects the loose exploration/communication labels: use the formal meanings when the taxonomy is asked for.",
+    "sources": [
+      {
+        "label": "W4, slide 20",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_605"
+      },
+      {
+        "label": "W4, slide 25",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_561"
+      },
+      {
+        "label": "W12, slide 5",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1148"
+      }
+    ]
+  },
+  {
+    "id": "t13-26",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Percentage points and relative change in headlines",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A completion rate rises from 40% to 50% under the same population definition. Which headline and qualification are both correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Completion rose 10%, so exactly 10 more people completed.",
+        "explanation": "This confuses percentage points with relative change and invents a population size."
+      },
+      {
+        "id": "b",
+        "text": "Completion rose 25 percentage points, with no need to mention its starting rate.",
+        "explanation": "25% is the relative change, not the absolute rate difference."
+      },
+      {
+        "id": "c",
+        "text": "Completion doubled because its final rate is half of 100%.",
+        "explanation": "Doubling depends on the starting rate, not a comparison with 100%."
+      },
+      {
+        "id": "d",
+        "text": "Completion rose 10 percentage points, equivalent to a 25% relative increase; this alone does not show the number of additional completions.",
+        "explanation": "The relative change is (50-40)/40, and counts require denominators."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Narrative wording must distinguish an absolute difference in rates, relative growth and changes in counts.",
+    "sources": [
+      {
+        "label": "W12, slide 16",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1913"
+      },
+      {
+        "label": "W12, slide 17",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      },
+      {
+        "label": "W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      }
+    ]
+  },
+  {
+    "id": "t13-27",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Aggregate narrative versus subgroup evidence",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "The table uses the same outcome definition, but the mix of case categories changes. Which headline with qualification best fits all the evidence?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Overall success rose, although each category's success rate fell; the changing case mix matters.",
+        "explanation": "Overall rates are 40/100=40% and 60/100=60%; category I falls from 80% to 70%, and II from 30% to 20%. More cases shift into the higher-success category."
+      },
+      {
+        "id": "b",
+        "text": "Every category improved because the overall rate rose.",
+        "explanation": "An aggregate change does not establish each subgroup's direction."
+      },
+      {
+        "id": "c",
+        "text": "The overall success calculation is necessarily wrong when subgroup rates move differently.",
+        "explanation": "Different weights can create aggregate/subgroup reversals."
+      },
+      {
+        "id": "d",
+        "text": "The intervention caused improvement because the overall increase is large.",
+        "explanation": "Magnitude does not establish causality or remove case-mix effects."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Before, 16+24=40 successes out of 100; after, 56+4=60 out of 100. Both within-category rates fall, but the mix shifts from 20% to 80% category I. The aggregate improvement is real and does not imply within-category improvement or causation.",
+    "sources": [
+      {
+        "label": "W12, slide 17",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      },
+      {
+        "label": "W12, slide 61",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p32"
+      },
+      {
+        "label": "W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Outcome counts by period and category",
+      "columns": [
+        "Period",
+        "Category",
+        "Successes",
+        "Cases"
+      ],
+      "rows": [
+        [
+          "Before",
+          "I",
+          16,
+          20
+        ],
+        [
+          "Before",
+          "II",
+          24,
+          80
+        ],
+        [
+          "After",
+          "I",
+          56,
+          80
+        ],
+        [
+          "After",
+          "II",
+          4,
+          20
+        ]
+      ],
+      "note": "Synthetic complete counts. Categories are disjoint and use the same definitions in both periods."
+    }
+  },
+  {
+    "id": "t13-28",
+    "topic": "t13",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Narrative emphasis and suppressed decisions",
+    "relatedTopics": [
+      "t03",
+      "t07"
+    ],
+    "prompt": "A funding story highlights the region with the largest percentage growth. Another region added more users and has a longer waiting list. The stated decision is where extra capacity would reduce unmet need most. Which critique is strongest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The growth calculation must be false because another region has more added users.",
+        "explanation": "Absolute and relative rankings can differ legitimately."
+      },
+      {
+        "id": "b",
+        "text": "Percentage growth is relevant context but does not by itself rank capacity need; compare demand, existing capacity and waiting-list definitions before recommending allocation.",
+        "explanation": "The selected framing suppresses measures directly tied to the decision."
+      },
+      {
+        "id": "c",
+        "text": "The largest waiting-list total alone proves where every unit of funding should go.",
+        "explanation": "Costs, capacity response and comparable definitions also affect the decision."
+      },
+      {
+        "id": "d",
+        "text": "An open filter menu makes the chosen default irrelevant to readers' decisions.",
+        "explanation": "Defaults guide attention and remain editorial choices."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A mathematically correct spotlight can still privilege the wrong target for an action. Evaluate the question the narrative makes easy and the one it leaves unanswered.",
+    "sources": [
+      {
+        "label": "W12, slide 12",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1869"
+      },
+      {
+        "label": "W12, slide 17",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      },
+      {
+        "label": "W12, slide 52",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p14"
+      },
+      {
+        "label": "W12, slide 61",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p32"
+      }
+    ]
+  },
+  {
+    "id": "t13-29",
+    "topic": "t13",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Rewriting an unsupported causal headline",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A draft headline says, 'Our campaign caused bookings to soar.' The verified evidence is only that bookings rose from 50 to 60 in two comparable weeks. Rewrite the headline to match the evidence, give the numerical change, and name one piece of additional evidence needed to investigate the causal explanation.",
+    "modelAnswer": "Recorded bookings increased from 50 to 60 between the two weeks, a rise of 10 bookings or 20%. This is an observed change, not proof that the campaign caused it. To investigate causality, examine an appropriate comparison group or study design and potential alternative explanations such as seasonality or changes in service availability.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Provides a headline limited to the observed booking increase and period.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Calculates the increase as 10 bookings and/or 20% relative to 50.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Distinguishes the observed change from the campaign's causal effect.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Names a relevant comparison, study-design feature or alternative explanation to investigate.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A more restrained headline can still communicate a useful finding while preserving the distinction between observation and explanation.",
+    "sources": [
+      {
+        "label": "W12, slide 17",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      },
+      {
+        "label": "W12, slide 27",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1227"
+      }
+    ]
+  },
+  {
+    "id": "t13-30",
+    "topic": "t13",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Audience, message and annotation",
+    "relatedTopics": [
+      "t03",
+      "t04"
+    ],
+    "prompt": "The chart is for a library manager deciding which branch's queues to investigate. Write a supported message identifying the highest median wait and an annotation giving a relevant comparison. Explain their role and state one limit of the evidence.",
+    "modelAnswer": "Harbor has the longest median wait in the displayed period, at 12 minutes. An annotation could say, 'Harbor's median is 5 minutes above Hill's.' The message identifies the relevant extreme; the annotation makes one comparison explicit for the manager. Medians do not reveal the full wait distribution or explain the cause, so investigation needs additional detail such as staffing, workload and variability.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies Harbor as the highest median wait.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Provides a correct and relevant annotation, such as Harbor exceeding Hill by 5 minutes.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Connects the message/annotation to the manager's investigation task.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "States a valid limit concerning distribution, causality, measurement or operational evidence.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A communication element should have a clear job in the reader's reasoning, rather than merely repeating decorative text.",
+    "sources": [
+      {
+        "label": "W12, slide 6",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1154"
+      },
+      {
+        "label": "W12, slide 8",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1181"
+      },
+      {
+        "label": "W12, slide 12",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1869"
+      }
+    ],
+    "stimulus": {
+      "kind": "bars",
+      "title": "Median wait by branch",
+      "xLabel": "Median wait (minutes)",
+      "yLabel": "Branch",
+      "values": [
+        {
+          "label": "Harbor",
+          "value": 12
+        },
+        {
+          "label": "Hill",
+          "value": 7
+        },
+        {
+          "label": "Grove",
+          "value": 9
+        }
+      ],
+      "baseline": 0,
+      "note": "Synthetic branch medians for the same week and wait definition."
+    }
+  },
+  {
+    "id": "t13-31",
+    "topic": "t13",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "A sequence of reasoning",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "Design a four-stage story for residents asking whether weekend library use is changing. Specify the question or purpose of each stage. Explain how the ending could lead to a useful next question without claiming that a change alone justifies longer opening hours.",
+    "modelAnswer": "First establish context: which libraries, weeks, observation unit and opening schedules are covered. Second show the weekend-use pattern across comparable periods so readers can see what changed. Third compare relevant branches or weekdays and qualify the interpretation with exceptions, service changes and uncertainty. Fourth identify what is still needed for a decision, such as occupancy relative to capacity, unmet demand, staffing and cost. The sequence moves from a defined question through evidence to interpretation and a next question; it does not treat use growth as an automatic hours policy.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Establishes source/measure, population and time context in the opening.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Assigns a distinct evidence role to a view of weekend change.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Adds a meaningful comparison, exception or interpretive qualification.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Ends with decision-relevant missing evidence rather than an unsupported hours recommendation.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A coherent sequence gives each stage a reasoning purpose. Multiple charts are not a story merely because they share a topic.",
+    "sources": [
+      {
+        "label": "W12, slide 13",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1876"
+      },
+      {
+        "label": "W12, slide 17",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      },
+      {
+        "label": "W12, slide 20",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1960"
+      }
+    ]
+  },
+  {
+    "id": "t13-32",
+    "topic": "t13",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Selecting a hybrid structure for reader needs",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "New readers need a common explanation of a metric before exploring their own neighborhood. Propose a narrative structure, explain where author and reader control occur, and identify one navigation risk and a concrete mitigation.",
+    "modelAnswer": "A martini-glass structure fits: a short guided opening explains the metric and citywide context, followed by neighborhood exploration. The author controls the initial sequence; readers then select relevant instances or filters. A risk is losing the definition or comparison baseline after entering the exploration phase. Keep a concise definition, reference values and a clear return/reset control available. Another structure can be defended if it supplies the common explanation before the requested exploration.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Chooses and justifies a structure that provides shared grounding before exploration.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Locates the author's guidance and the reader's control explicitly.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Identifies a realistic navigation/context risk.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes a concrete mitigation matched to that risk.",
+        "weight": 1
+      }
+    ],
+    "explanation": "The structure should match what readers must understand together and what they need to investigate individually.",
+    "sources": [
+      {
+        "label": "W12, slide 52",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p14"
+      },
+      {
+        "label": "W12, slide 53",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1407"
+      }
+    ]
+  },
+  {
+    "id": "t13-33",
+    "topic": "t13",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Communicating forecasts responsibly",
+    "relatedTopics": [
+      "t11",
+      "t07"
+    ],
+    "prompt": "A story has six years of observations and a model projecting another four years. The model provides a point estimate and an uncertainty interval. Describe four communication decisions that help readers distinguish evidence from projection and avoid interpreting the predicted values as guaranteed.",
+    "modelAnswer": "Clearly label where the observed period ends and the forecast begins. Explain the modeled quantity, units, reference period and assumptions. Display the supplied uncertainty interval with an explicit meaning, rather than presenting the point estimate as certain. Use wording that identifies a forecast conditional on the model, and provide observed context or relevant model-validation evidence so readers can assess it. A change in line appearance can help, but text and labels should carry the distinction too.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Clearly separates and labels observed and forecast time periods.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "States relevant model/measure assumptions or definitions.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Displays and explains the supplied uncertainty interval rather than only a point estimate.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Uses conditional forecast wording or provides validation/context that prevents a certainty claim.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A future model output is a different kind of evidence from an observed value. Visual continuity should not erase that distinction.",
+    "sources": [
+      {
+        "label": "W12, slide 8",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1181"
+      },
+      {
+        "label": "W12, slide 26",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1981"
+      }
+    ]
+  },
+  {
+    "id": "t13-34",
+    "topic": "t13",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Checking an AI-produced artifact rather than an assertion",
+    "relatedTopics": [
+      "t01",
+      "t07"
+    ],
+    "prompt": "An AI assistant says it filtered out incomplete records and checked every total, but supplies only a chart image and a paragraph. Describe a concrete verification workflow before publishing the claim. Distinguish what can be inspected now from what must be obtained.",
+    "modelAnswer": "Inspect the visible labels, units, axes and headline now, but do not infer the filtering or arithmetic from the assistant's statement. Obtain the exact input version, row-inclusion rule, transformation steps or reproducible code, and the data behind the displayed totals. Recompute a small known example or selected total independently, including the treatment of missingness and the denominator. Compare that result with the actual image and wording; revise or withhold unsupported claims. A description of a completed check is not the same as evidence that the intended computation produced this artifact.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Separates visible chart checks from unverified claims about processing.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Requests the actual source/version and inclusion/transformation definitions.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Specifies an independent numerical or record-level check, including missingness or denominator handling.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Compares verified results with the produced artifact and revises/withholds unsupported claims.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Provenance and reproducibility connect a claim to the output actually produced. This is an application of course validation principles, not a new formal AI taxonomy.",
+    "sources": [
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "W12, slide 9",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1186"
+      },
+      {
+        "label": "W12, slide 61",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p32"
+      }
+    ]
+  },
+  {
+    "id": "t13-35",
+    "topic": "t13",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Conflicting volume and utilization stories",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "Two writers propose headlines: 'A is busiest' and 'B is under the most capacity pressure.' Use the table to explain how both can be supported under specific definitions. Then identify a limit that prevents these averages alone from settling an expansion decision.",
+    "modelAnswer": "A has the larger average daily volume, 300 visits versus 180. Relative to the stated daily capacities, A uses 300/600 = 50%, whereas B uses 180/200 = 90%; B therefore has higher average utilization under this definition. The headlines are compatible if 'busiest' means volume and 'capacity pressure' means this utilization ratio. Averages do not show peak crowding, denied visits, capacity-definition validity, staffing or expansion costs, so they do not determine the best expansion choice by themselves.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies A as higher in average volume.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Calculates utilization as 50% for A and 90% for B.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains that the headlines use different targets/denominators and states their meanings.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Identifies a decision-relevant limit such as peak load, unmet demand, capacity assumptions or costs.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Apparent narrative disagreement can come from different, legitimate measures. Make the denominator and decision explicit before treating one story as false.",
+    "sources": [
+      {
+        "label": "W12, slide 12",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1869"
+      },
+      {
+        "label": "W12, slide 17",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      },
+      {
+        "label": "W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Daily visits and defined daily capacity",
+      "columns": [
+        "Facility",
+        "Average visits/day",
+        "Stated capacity (visits/day)"
+      ],
+      "rows": [
+        [
+          "A",
+          300,
+          600
+        ],
+        [
+          "B",
+          180,
+          200
+        ]
+      ],
+      "note": "Synthetic comparable averages. The capacity measure is supplied for this exercise; its operational adequacy may require review."
+    }
+  },
+  {
+    "id": "t13-36",
+    "topic": "t13",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Preserving exceptions in a compact story",
+    "relatedTopics": [
+      "t06",
+      "t07"
+    ],
+    "prompt": "An editor proposes the headline 'Every branch's score increased each month.' Use the heatmap to assess the claim, write a defensible alternative, and explain how you would simplify the story without hiding a material exception. Keep the magnitudes interpretable in your redesign.",
+    "modelAnswer": "The proposed headline is false: B falls from 70 to 65 in month 2, then rises to 75. Every branch does finish above its month-1 score: A 60 to 70, B 70 to 75, C 50 to 65. A defensible headline is 'All branches end higher, with a mid-period dip at B.' Keep the shared scale and exact values or provide the underlying table, highlight the relevant changes with text, and retain B's dip rather than removing its row or month 2. Simplification can reduce decoration while preserving the exception.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies B's month-1-to-month-2 decrease as a counterexample.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Gives a correct alternative headline that avoids the unsupported universal month-to-month increase and preserves relevant counterevidence.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes a concrete simplification that retains relevant comparison evidence.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Maintains interpretable shared scale/labels or access to the underlying values.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A universal trend claim is stronger than an endpoint comparison. Clear storytelling can communicate both progress and an exception.",
+    "sources": [
+      {
+        "label": "W12, slide 14",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1889"
+      },
+      {
+        "label": "W12, slide 27",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1227"
+      },
+      {
+        "label": "W12, slide 61",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p32"
+      }
+    ],
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "Branch score by month",
+      "columns": [
+        "Month 1",
+        "Month 2",
+        "Month 3"
+      ],
+      "rowLabels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "values": [
+        [
+          60,
+          65,
+          70
+        ],
+        [
+          70,
+          65,
+          75
+        ],
+        [
+          50,
+          60,
+          65
+        ]
+      ],
+      "legendLabel": "Score (points)",
+      "note": "Synthetic comparable scores with one shared measurement definition."
+    }
+  },
+  {
+    "id": "t13-37",
+    "topic": "t13",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Inspectable evidence and essential interaction",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "An interactive article hides its headline's only supporting comparison in hover tooltips. On a touch device and in the printed version, that comparison is absent. Propose a redesign and a task-based check that preserves optional exploration while making the central argument inspectable.",
+    "modelAnswer": "Show the central comparison in the default view using direct labels, a brief caption or a compact supporting table. Keep hover or selection for optional detail, with a discoverable touch/keyboard alternative. Ensure the printed form includes the claim, relevant values, units and caveat. Test whether readers on each supported format can identify the compared quantities, explain the supported conclusion and recognize its limit without relying on hover. Optional exploration should deepen the evidence rather than be the only route to it.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Makes the central supporting comparison visible without hover.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Preserves optional detail with a usable alternative interaction route.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Specifies a printable/static presentation containing the needed evidence and context.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Tests comprehension of the claim and its limit across the relevant formats.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Medium and audience constrain narrative design. Evidence cannot support readers who cannot access the interaction that reveals it.",
+    "sources": [
+      {
+        "label": "W12, slide 6",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1154"
+      },
+      {
+        "label": "W12, slide 8",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1181"
+      },
+      {
+        "label": "W12, slide 20",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1960"
+      }
+    ]
+  },
+  {
+    "id": "t13-38",
+    "topic": "t13",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Separating manipulation, error and missing context",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A hypothetical story uses different map thresholds across years but does not mention the change. An editor asks you to accuse the author of deception. Write a substantive critique that identifies the communication problem, states what remains unknown, and proposes both a redesign and a follow-up inquiry.",
+    "modelAnswer": "The thresholds change the meaning of a shade, so readers may mistake stable colors for stable values. That is a substantive cross-year comparison problem. The display alone does not establish whether the choice was deliberate deception, a mistaken default or a justified choice whose rationale was omitted. Use shared boundaries for magnitude comparisons or a clearly labeled change view, while retaining readable dates, units and missingness. Ask for the scale specification and intended task to determine why the thresholds changed and whether the caption needs correction.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains the misleading same-color/different-value mechanism.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Distinguishes observed design effect from unknown motive/context.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes shared boundaries or another appropriately labeled comparison design.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Requests specific evidence about the scale choice and intended task.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A critique can be firm about an unsupported inference while remaining precise about what is and is not known about intent.",
+    "sources": [
+      {
+        "label": "W12, slide 43",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1338"
+      },
+      {
+        "label": "W12, slide 44",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1345"
+      },
+      {
+        "label": "W12, slide 46",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1355"
+      }
+    ]
+  },
+  {
+    "id": "t13-39",
+    "topic": "t13",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "Rising share during falling volume",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "One writer says service P is growing because its share of all visits rose; another says P is shrinking. Use the table to compute P's count change, relative count change and share in each period. Reconcile the statements, propose a two-part story, and identify one limit on an operational recommendation together with the additional evidence needed to address it.",
+    "modelAnswer": "P falls from 400 to 300 visits: a loss of 100 or 25%. Total visits fall from 1,000 to 600, so P's share rises from 400/1,000=40% to 300/600=50%, an increase of 10 percentage points. P grows only in share, while its visit volume shrinks. Start with the falling counts and total, then explain the changing composition: Q falls even more, from 600 to 300. A share chart alone would hide the shrinking whole. Neither counts nor shares alone explain the cause, unmet demand or the value of adding capacity. Before recommending added capacity, obtain evidence about peak crowding, unmet demand, and the cost and capacity of the proposed change.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes P's loss as 100 visits and 25% of its earlier count.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Computes P's shares as 40% and 50%, using totals 1,000 and 600.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Reconciles shrinking volume with rising share and proposes a story that shows both the changing whole and its composition.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Identifies an operational inference not settled by these descriptive values and the additional evidence needed.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A proportion can rise when its numerator falls if its denominator falls faster. The word 'growth' needs an explicit target, and a composition story should retain the size of the whole.",
+    "sources": [
+      {
+        "label": "W12, slide 13",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1876"
+      },
+      {
+        "label": "W12, slide 15",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1901"
+      },
+      {
+        "label": "W12, slide 16",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1913"
+      },
+      {
+        "label": "W12, slide 17",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Visits to the only two services",
+      "columns": [
+        "Service",
+        "Earlier period",
+        "Later period"
+      ],
+      "rows": [
+        [
+          "P",
+          400,
+          300
+        ],
+        [
+          "Q",
+          600,
+          300
+        ]
+      ],
+      "note": "Synthetic complete counts. Services are disjoint, periods have equal length, and definitions are stable."
+    }
+  },
+  {
+    "id": "t13-40",
+    "topic": "t13",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "Auditing an AI narrative against source evidence",
+    "relatedTopics": [
+      "t01",
+      "t02",
+      "t07"
+    ],
+    "prompt": "An AI-written report says, 'Waiting time fell 50% for every branch, proving the new staffing policy worked.' The source table is complete, but the generated chart contains only branch A. Audit the numerical, selection and causal claims. Write a defensible replacement statement and specify one artifact-level verification step before release.",
+    "modelAnswer": "A falls from 20 to 10 minutes, a 50% reduction; B rises from 10 to 12, a 20% increase. The phrase 'every branch' is false, and omitting B hides material counterevidence. The before/after observations do not isolate the staffing policy's causal effect. A replacement is: 'Median waiting time halved at A but rose at B over the stated periods; these observations alone do not identify the policy's effect.' Verify the actual chart's source version and filtering/grouping steps, regenerate both branches with comparable definitions and check its displayed values against the table. An overall median cannot be recovered by simply averaging these branch medians.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Calculates A's 50% fall and B's 20% rise and rejects the universal claim.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Identifies omission of B as material selection bias in the displayed story.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Separates before/after observation from causation and gives a defensible replacement statement.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Specifies a concrete source/filter/output verification step before release.",
+        "weight": 1
+      }
+    ],
+    "explanation": "The audit must examine both claims and the produced artifact. Correct arithmetic for a selected subset does not validate the selection or the causal conclusion.",
+    "sources": [
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "W12, slide 9",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1186"
+      },
+      {
+        "label": "W12, slide 17",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      },
+      {
+        "label": "W12, slide 61",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.p32"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Source median waiting times",
+      "columns": [
+        "Branch",
+        "Before (minutes)",
+        "After (minutes)"
+      ],
+      "rows": [
+        [
+          "A",
+          20,
+          10
+        ],
+        [
+          "B",
+          10,
+          12
+        ]
+      ],
+      "note": "Synthetic complete branch summaries. Periods and wait definitions are comparable; no control-group evidence is supplied."
+    }
+  }
+]

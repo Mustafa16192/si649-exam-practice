@@ -1,0 +1,2251 @@
+[
+  {
+    "id": "t06-01",
+    "topic": "t06",
+    "difficulty": "foundation",
+    "concept": "Hue, lightness, and saturation",
+    "relatedTopics": [],
+    "prompt": "A designer keeps a color family and its light-to-dark appearance approximately fixed while changing it from muted toward vivid. Which dimension is being varied?",
+    "explanation": "Hue, saturation, and lightness are related but distinct dimensions. Their numerical coordinates do not automatically provide equal perceived steps.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 8: HSL",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.h3d713b3d4eb7b7b3_2_185"
+      },
+      {
+        "label": "SI 649 W7, slide 12: three color dimensions",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p3"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hue.",
+        "explanation": "Hue identifies the color family, which the prompt says stays approximately fixed."
+      },
+      {
+        "id": "b",
+        "text": "Saturation.",
+        "explanation": "Saturation describes muted versus vivid appearance within the chosen color model."
+      },
+      {
+        "id": "c",
+        "text": "Lightness.",
+        "explanation": "Lightness describes the light-to-dark dimension, which is not the intended change here."
+      },
+      {
+        "id": "d",
+        "text": "Spatial position.",
+        "explanation": "The change concerns color appearance, not mark placement."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t06-02",
+    "topic": "t06",
+    "difficulty": "foundation",
+    "concept": "Additive and subtractive representations",
+    "relatedTopics": [],
+    "prompt": "Which pairing correctly characterizes the usual roles of RGB and CMYK?",
+    "explanation": "A representation that is convenient for an output device is not necessarily a good measure of perceived color difference.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 5: RGB",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.h3d713b3d4eb7b7b3_2_38"
+      },
+      {
+        "label": "SI 649 W7, slide 7: CMYK",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.h3d713b3d4eb7b7b3_2_13"
+      },
+      {
+        "label": "SI 649 W7, slide 11: color-space limitations",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p4"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "RGB is subtractive and print-oriented; CMYK is additive and display-oriented.",
+        "explanation": "This reverses their usual roles."
+      },
+      {
+        "id": "b",
+        "text": "Both are perceptually uniform representations independent of output devices.",
+        "explanation": "Neither model guarantees perceptual uniformity or device-independent appearance."
+      },
+      {
+        "id": "c",
+        "text": "CMYK is simply RGB with a fourth hue category.",
+        "explanation": "CMYK uses a different subtractive representation, not an extra categorical label."
+      },
+      {
+        "id": "d",
+        "text": "RGB is additive and display-oriented; CMYK is subtractive and print-oriented.",
+        "explanation": "RGB describes emitted-light components, while CMYK describes print-ink components."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t06-03",
+    "topic": "t06",
+    "difficulty": "foundation",
+    "concept": "HSL is not perceptually uniform",
+    "relatedTopics": [],
+    "prompt": "A palette uses equal numerical steps in HSL hue. What can be concluded about the perceived differences between adjacent colors?",
+    "explanation": "HSL is convenient for specifying colors, but its geometry is not a calibrated map of perceptual differences.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 8: HSL",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.h3d713b3d4eb7b7b3_2_185"
+      },
+      {
+        "label": "SI 649 W7, slide 11: inaccurate perceptual distances",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p4"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "They need not appear equally different.",
+        "explanation": "Numerically uniform HSL coordinates do not guarantee uniform perceived distances."
+      },
+      {
+        "id": "b",
+        "text": "They must appear equally different because HSL names perceptual dimensions.",
+        "explanation": "Intuitive coordinate names do not establish perceptual uniformity."
+      },
+      {
+        "id": "c",
+        "text": "They must form a clear low-to-high quantitative order.",
+        "explanation": "Hue variation alone does not provide a reliable magnitude order."
+      },
+      {
+        "id": "d",
+        "text": "They are guaranteed to remain equally distinguishable at any mark size.",
+        "explanation": "Size and viewing conditions still affect discriminability."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t06-04",
+    "topic": "t06",
+    "difficulty": "foundation",
+    "concept": "Correct CIELAB axis directions",
+    "relatedTopics": [],
+    "prompt": "Which CIELAB statement uses the corrected axis convention?",
+    "explanation": "The lecture's axis directions are corrected here using the W3C specification: negative a* is toward green and negative b* toward blue.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 10: CIELAB; axis signs corrected",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.h3d713b3d4eb7b7b3_2_50"
+      },
+      {
+        "label": "W3C CSS Color 4, section 9.1: corrected CIELAB axis directions",
+        "url": "https://www.w3.org/TR/css-color-4/#lab-colors"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Positive a* points toward green and positive b* toward blue.",
+        "explanation": "This repeats the sign reversal noted in the study guide."
+      },
+      {
+        "id": "b",
+        "text": "L* is hue, a* is saturation, and b* is opacity.",
+        "explanation": "These dimensions do not describe CIELAB."
+      },
+      {
+        "id": "c",
+        "text": "Positive a* points toward red and positive b* toward yellow; L* describes lightness.",
+        "explanation": "These are the standard directions; the course slide reverses the a* and b* labels."
+      },
+      {
+        "id": "d",
+        "text": "Both a* and b* measure independent amounts of lightness.",
+        "explanation": "The lightness dimension is L*, while a* and b* describe opponent color directions."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t06-05",
+    "topic": "t06",
+    "difficulty": "foundation",
+    "concept": "Categorical palette semantics",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "A plot colors observations by publishing format: audiobook, ebook, or print. No format is ranked. Which palette structure most directly matches this attribute?",
+    "explanation": "Palette structure communicates relationships among values. Unordered identities call for distinction rather than magnitude.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 15: categorical palettes",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p6"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "A light-to-dark ramp interpreted as low to high format.",
+        "explanation": "That imposes an order not present in the attribute."
+      },
+      {
+        "id": "b",
+        "text": "A diverging palette centered on ebook as a numerical zero.",
+        "explanation": "The format names do not define signed departures from a reference."
+      },
+      {
+        "id": "c",
+        "text": "Distinct categorical colors without an implied magnitude order.",
+        "explanation": "The colors identify unordered categories."
+      },
+      {
+        "id": "d",
+        "text": "A continuous rainbow interpreted as numerical distances between formats.",
+        "explanation": "There is no quantitative distance scale among these categories."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t06-06",
+    "topic": "t06",
+    "difficulty": "foundation",
+    "concept": "Sequential palette semantics",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "A heatmap shows the number of appointments per clinic, from zero to higher counts, with no meaningful central target. Which palette structure fits the task of locating larger counts?",
+    "explanation": "A sequential palette communicates ordered magnitude. A legend should identify the units and the direction of the mapping.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 16: sequential palettes",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p7"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "A sequential palette with an orderly lightness progression.",
+        "explanation": "A low-to-high quantitative attribute calls for a perceptible ordered progression."
+      },
+      {
+        "id": "b",
+        "text": "A diverging palette centered on the median solely because it lies in the middle.",
+        "explanation": "An arbitrary statistical midpoint does not itself define a meaningful two-sided comparison."
+      },
+      {
+        "id": "c",
+        "text": "Unrelated categorical hues assigned to each count.",
+        "explanation": "Those hues make ordered magnitude harder to read."
+      },
+      {
+        "id": "d",
+        "text": "Identical fills for all counts, with no values or other cues.",
+        "explanation": "That removes the quantity differences needed for the task."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t06-07",
+    "topic": "t06",
+    "difficulty": "foundation",
+    "concept": "Meaningful diverging reference",
+    "relatedTopics": [],
+    "prompt": "A process is designed to operate at a target temperature of 37°C. Readers need to see departures below and above that target. Where should a diverging palette's neutral reference be placed?",
+    "explanation": "Divergence communicates direction and distance from a meaningful reference. The legend must explain whether it shows raw temperature or deviation.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 17: diverging palettes",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W7, slide 26: semantic checks",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "At 0°C because every diverging palette must have literal zero in its raw-data domain.",
+        "explanation": "A meaningful reference need not be zero in the original units."
+      },
+      {
+        "id": "b",
+        "text": "At the midpoint of the current minimum and maximum regardless of the target.",
+        "explanation": "That can move neutrality away from the intended operating target."
+      },
+      {
+        "id": "c",
+        "text": "At whichever value has the most observations.",
+        "explanation": "Frequency does not define the specified reference."
+      },
+      {
+        "id": "d",
+        "text": "At 37°C, or at zero after explicitly converting values to deviations from 37°C.",
+        "explanation": "The reference represents the meaningful target."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t06-08",
+    "topic": "t06",
+    "difficulty": "foundation",
+    "concept": "Redundant category cues",
+    "relatedTopics": [
+      "t05"
+    ],
+    "prompt": "A chart's two statuses are distinguishable only by their hues, and some readers cannot reliably separate those hues. Which change most directly preserves status meaning for them?",
+    "explanation": "Color accessibility is helped by redundant encodings and testing on the actual background and medium. No hue pair alone guarantees access for every viewer.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 24: accessible color",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p13"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep hue as the only cue and make the legend larger.",
+        "explanation": "A larger legend does not necessarily make the marks' hues distinguishable."
+      },
+      {
+        "id": "b",
+        "text": "Add explicit labels or distinct shapes/line patterns as appropriate to the marks.",
+        "explanation": "A redundant non-hue cue makes the status recoverable when hue differences are unavailable."
+      },
+      {
+        "id": "c",
+        "text": "Increase saturation until every viewer is guaranteed to see the difference.",
+        "explanation": "Saturation does not guarantee universal color discrimination."
+      },
+      {
+        "id": "d",
+        "text": "Remove the legend so readers focus on the colors.",
+        "explanation": "That removes information needed to decode the existing mapping."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t06-09",
+    "topic": "t06",
+    "difficulty": "foundation",
+    "concept": "Palette selection by meaning",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "Choose and justify a palette structure for each field: library branch name; number of books checked out; and signed difference from each branch's monthly checkout target. Specify what the final legend must explain.",
+    "explanation": "Choose palette structure from the attribute's meaning and the intended comparison, rather than the visual variety of the available colors.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 15: categorical",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p6"
+      },
+      {
+        "label": "SI 649 W7, slide 16: sequential",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p7"
+      },
+      {
+        "label": "SI 649 W7, slide 17: diverging",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p8"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Use categorical colors for branch names because they identify unordered groups. Use a sequential progression for checkout counts because they run from lower to higher magnitude. Use a diverging scale for signed differences, centered at zero difference from each branch's target. Its legend should identify the units as books, explain the target-based difference, and state which direction means above or below target.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Chooses categorical colors for branch identity and explains the lack of order.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Chooses sequential colors for counts and explains magnitude order.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Chooses diverging colors centered on zero target difference.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Specifies units and the meaning of the reference and/or signs in the difference legend.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t06-10",
+    "topic": "t06",
+    "difficulty": "foundation",
+    "concept": "Color on the intended medium",
+    "relatedTopics": [],
+    "prompt": "A thin pale line is visible on the designer's laptop but disappears when projected in a bright room. Explain why a correctly chosen palette type is insufficient, and propose one practical visibility improvement and one check under the intended viewing conditions.",
+    "explanation": "Accessibility depends on rendering conditions as well as color choice. A chart should be checked at the size and distance at which it will be used.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 13: viewing conditions",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p5"
+      },
+      {
+        "label": "SI 649 W7, slide 20: contrast and detail",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p11"
+      },
+      {
+        "label": "SI 649 W7, slide 24: testing",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p13"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Palette semantics can be correct while mark-to-background contrast and line thickness are inadequate at the actual viewing distance. Increase the line's light-dark contrast and, where appropriate, its thickness; also test the chart on the intended projector in representative lighting and from the expected audience distance. Direct labels or a redundant pattern can help identification but do not replace enough contrast for the mark to be seen.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Distinguishes correct palette semantics from visibility or contrast.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Connects the failure to projection, ambient light, viewing distance, or thin marks.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes a concrete visibility improvement such as stronger contrast or a thicker line.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes testing at the intended medium and viewing conditions.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t06-11",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Stable category mappings",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "After a user filters one brand out of a dashboard, the remaining brands are reassigned colors according to their new sort order. The remaining values, numeric scales, and brand labels stay unchanged. Which task is most directly made harder by the color reassignment?",
+    "explanation": "Assign category colors by identity and retain that mapping across filters and rearrangements whenever cross-view tracking matters.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 15: consistent categories",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p6"
+      },
+      {
+        "label": "SI 649 W7, slide 26: mapping consistency",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W10, slide 5: visible state changes",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p4"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reading a labeled brand's numerical value from the unchanged quantitative axis.",
+        "explanation": "The brand label and value mapping remain available. Reassigned hue most directly disrupts identity tracking between states rather than this labeled within-view reading."
+      },
+      {
+        "id": "b",
+        "text": "Checking whether a displayed value exceeds a fixed threshold using the unchanged numerical scale.",
+        "explanation": "The threshold comparison still uses the same numerical mapping. The reassignment instead breaks the remembered association between hue and brand."
+      },
+      {
+        "id": "c",
+        "text": "Calculating the difference between two explicitly labeled values within the filtered view.",
+        "explanation": "Both values and their labels are unchanged; subtraction does not depend on remembering the prior brand-color mapping."
+      },
+      {
+        "id": "d",
+        "text": "Tracking the same brand across the unfiltered and filtered views.",
+        "explanation": "The same hue can now refer to a different identity, forcing readers to relearn the mapping."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t06-12",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Color-domain comparability",
+    "relatedTopics": [
+      "t08"
+    ],
+    "prompt": "Two heatmap panels use the same sequential palette but independently map their local minimum to the lightest fill and local maximum to the darkest. Using the table, what is the problem with comparing panels by darkness alone?",
+    "explanation": "Use a shared domain for absolute magnitude comparison, or explicitly label independent scaling and limit the comparison to local patterns.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 26: consistent domains",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W9, slide 18: shared versus free scales",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p11"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Panel color domains",
+      "columns": [
+        "Panel",
+        "Lightest-fill value",
+        "Darkest-fill value",
+        "Value halfway through numeric domain"
+      ],
+      "rows": [
+        [
+          "East",
+          0,
+          20,
+          10
+        ],
+        [
+          "West",
+          0,
+          200,
+          100
+        ]
+      ],
+      "note": "Synthetic count domains. The same palette is applied independently in each proposed panel."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both panels must use diverging colors because their maxima differ.",
+        "explanation": "Different maxima do not create a meaningful two-sided reference."
+      },
+      {
+        "id": "b",
+        "text": "The same relative darkness can encode very different raw counts in the two panels.",
+        "explanation": "A midpoint of 0-20 is 10, while a midpoint of 0-200 is 100."
+      },
+      {
+        "id": "c",
+        "text": "The darker panel necessarily has more categories.",
+        "explanation": "Palette intensity does not determine category count."
+      },
+      {
+        "id": "d",
+        "text": "The numerical counts become invalid when the color domains differ.",
+        "explanation": "The data may be correct even though the visual comparison is misleading."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t06-13",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Rainbow and artificial boundaries",
+    "relatedTopics": [],
+    "prompt": "The heatmap shows a smooth numerical progression. Suppose its sequential fill were replaced by a rainbow palette with uneven lightness and sharp hue transitions. What interpretation risk would that introduce?",
+    "explanation": "A reliable ordered palette should make the numerical progression easy to follow. Exact values can aid reading, but they do not erase a strong misleading visual boundary.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 18: rainbow and false boundaries",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p9"
+      }
+    ],
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "A regular measurement sequence",
+      "columns": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "rowLabels": [
+        "Measurement"
+      ],
+      "values": [
+        [
+          10,
+          20,
+          30,
+          40,
+          50,
+          60
+        ]
+      ],
+      "legendLabel": "Measured value (units)",
+      "note": "Synthetic values at six ordered positions. The question describes a hypothetical replacement of the displayed palette."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "The six values would become mathematically non-monotonic.",
+        "explanation": "Changing colors does not change the numerical ordering."
+      },
+      {
+        "id": "b",
+        "text": "A rainbow would guarantee that each 10-unit step looks equally large.",
+        "explanation": "Uneven perceptual steps are the problem, not a guaranteed benefit."
+      },
+      {
+        "id": "c",
+        "text": "A palette transition could look like a meaningful boundary even where the values change evenly.",
+        "explanation": "Perceptual discontinuities in a palette can imply discontinuities absent from the data."
+      },
+      {
+        "id": "d",
+        "text": "The exact cell labels would become incorrect by definition.",
+        "explanation": "Color choice does not automatically alter printed numbers."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t06-14",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Saturation and region size",
+    "relatedTopics": [
+      "t10"
+    ],
+    "prompt": "A treemap's largest region uses the same highly saturated color that looked restrained on a tiny legend swatch. It now overwhelms the page. Which response best follows the course guidance?",
+    "explanation": "Small marks and large regions impose different color demands. Preserve the data encoding while tuning emphasis for the actual layout.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 19: large regions",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W11, slide 8: treemap area and color",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.h6045ae6c6da71e30_0_62"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assess colors at their actual region sizes and consider a less saturated fill for large areas.",
+        "explanation": "Visual emphasis depends on the area occupied as well as the color specification."
+      },
+      {
+        "id": "b",
+        "text": "Assume a successful tiny swatch guarantees a successful large fill.",
+        "explanation": "The two viewing situations differ materially."
+      },
+      {
+        "id": "c",
+        "text": "Increase saturation further so all regions become equally quiet.",
+        "explanation": "Higher saturation does not make large colored areas less prominent."
+      },
+      {
+        "id": "d",
+        "text": "Remove the treemap's size encoding to prevent any large region.",
+        "explanation": "Area is carrying hierarchy magnitude; discarding it is not necessary to adjust color emphasis."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t06-15",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Mark size limits category color",
+    "relatedTopics": [
+      "t05",
+      "t08"
+    ],
+    "prompt": "In this scatterplot, area represents workload and group color represents service type. If the smallest marks are difficult to categorize at the final display size, which change best addresses that problem while preserving the workload mapping?",
+    "explanation": "The existence of a correct legend does not ensure that tiny marks can be matched to it. Extra identity cues or additional space may be needed.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 19: small marks",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W7, slide 24: redundant encoding",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p13"
+      },
+      {
+        "label": "SI 649 W9, slide 12: extra-channel limits",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p7"
+      }
+    ],
+    "stimulus": {
+      "kind": "scatter",
+      "title": "Service workload overview",
+      "xLabel": "Requests per hour",
+      "yLabel": "Mean handling time (minutes)",
+      "points": [
+        {
+          "x": 10,
+          "y": 5,
+          "label": "P",
+          "group": "Desk",
+          "size": 2
+        },
+        {
+          "x": 20,
+          "y": 9,
+          "label": "Q",
+          "group": "Remote",
+          "size": 3
+        },
+        {
+          "x": 40,
+          "y": 7,
+          "label": "R",
+          "group": "Desk",
+          "size": 35
+        },
+        {
+          "x": 50,
+          "y": 12,
+          "label": "S",
+          "group": "Remote",
+          "size": 45
+        }
+      ],
+      "note": "Synthetic service observations. Symbol area is proportional to workload; category identification is the task discussed."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add readable category labels or another redundant cue, and provide a larger view when needed.",
+        "explanation": "This supports category identification without silently changing the proportional-area values."
+      },
+      {
+        "id": "b",
+        "text": "Multiply the radius of each small point by its workload a second time.",
+        "explanation": "That would change the intended quantitative size mapping."
+      },
+      {
+        "id": "c",
+        "text": "Conclude that the workload values are missing.",
+        "explanation": "Small visible marks are not evidence of missing data."
+      },
+      {
+        "id": "d",
+        "text": "Use increasingly similar category hues to reduce the legend's visual variety.",
+        "explanation": "That would further reduce category discriminability."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t06-16",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Interpreting equal CIELAB lightness",
+    "relatedTopics": [],
+    "prompt": "The two candidate colors have equal L* but different a* and b*. Which statement is supported by these specifications?",
+    "explanation": "A color-space coordinate describes one dimension. It does not establish complete appearance, display gamut, or contrast against every background.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 10: CIELAB",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.h3d713b3d4eb7b7b3_2_50"
+      },
+      {
+        "label": "SI 649 W7, slide 11: perceptual limits",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W7, slide 21: context",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p12"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Candidate CIELAB coordinates",
+      "columns": [
+        "Candidate",
+        "L*",
+        "a*",
+        "b*"
+      ],
+      "rows": [
+        [
+          "P",
+          55,
+          25,
+          15
+        ],
+        [
+          "Q",
+          55,
+          -25,
+          -15
+        ]
+      ],
+      "note": "Synthetic color specifications, not rendered swatches. No exact screen color matching is required."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "They must be identical colors because L* is equal.",
+        "explanation": "The other coordinates also contribute to the color."
+      },
+      {
+        "id": "b",
+        "text": "Their RGB triples must also match.",
+        "explanation": "Different CIELAB colors do not imply equal RGB triples."
+      },
+      {
+        "id": "c",
+        "text": "They have the same specified CIELAB lightness coordinate but different chromatic coordinates.",
+        "explanation": "Equal L* does not mean the entire color specification is identical."
+      },
+      {
+        "id": "d",
+        "text": "They are guaranteed to look equally conspicuous on every background.",
+        "explanation": "Equal specified lightness does not guarantee equal contextual salience."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t06-17",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Missing data versus a meaningful midpoint",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "A map of signed change uses a neutral fill for zero. The designer proposes giving missing observations that same fill and omitting a separate legend entry. Why is this problematic?",
+    "explanation": "A visual encoding should preserve distinctions in the data. Use a separate labeled missing-data treatment so absence is not mistaken for a measured midpoint.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 12: expressiveness",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_0"
+      },
+      {
+        "label": "SI 649 W7, slide 17: neutral reference",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W7, slide 26: legends and semantics",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "A diverging palette cannot include a neutral color.",
+        "explanation": "A neutral reference is a normal feature of divergence."
+      },
+      {
+        "id": "b",
+        "text": "Readers could interpret unknown values as known zero change.",
+        "explanation": "Missingness and the meaningful midpoint represent different states."
+      },
+      {
+        "id": "c",
+        "text": "Missing observations must always be replaced by the mean.",
+        "explanation": "Imputation is a data decision and is not justified by the palette."
+      },
+      {
+        "id": "d",
+        "text": "A separate missing-data cue would create a numerical order among regions.",
+        "explanation": "A distinct labeled missing-data cue can clarify status without implying magnitude."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t06-18",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Reading a bivariate legend",
+    "relatedTopics": [
+      "t08"
+    ],
+    "prompt": "A proposed bivariate palette uses the codebook in the table. Which information must a complete legend make explicit?",
+    "explanation": "A bivariate palette needs a two-dimensional legend. Broad combinations may be useful, while exact readings still require additional support.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 22: bivariate matrix legend",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p16"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Proposed bivariate codebook",
+      "columns": [
+        "Delay class",
+        "Low workload",
+        "High workload"
+      ],
+      "rows": [
+        [
+          "Low delay",
+          "LL",
+          "HL"
+        ],
+        [
+          "High delay",
+          "LH",
+          "HH"
+        ]
+      ],
+      "note": "Synthetic palette codes stand for four colors. Codes are labels, not a one-dimensional numerical scale."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only one low-to-high sequence from LL to HH.",
+        "explanation": "A single sequence loses the distinction between low/high and high/low combinations."
+      },
+      {
+        "id": "b",
+        "text": "Only the number of colors in the palette.",
+        "explanation": "Color count alone does not explain the mapping."
+      },
+      {
+        "id": "c",
+        "text": "That every darker color is better overall.",
+        "explanation": "Two variables do not automatically define a single desirability ranking."
+      },
+      {
+        "id": "d",
+        "text": "Which direction represents each variable's increase and which combinations correspond to the cells.",
+        "explanation": "Both independent dimensions must be decoded to interpret a bivariate color."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t06-19",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Highlight versus data attribute",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "Clicking a record gives it an accent color while all other encodings remain unchanged. The accent means only 'currently selected.' How should that color be interpreted?",
+    "explanation": "A highlight has semantic meaning even when it is not a data variable. Make selection state clear and keep its appearance consistent across the dashboard.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 25: highlight semantics",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W10, slide 9: selection",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p8"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "As evidence that the record's numerical value increased.",
+        "explanation": "The selection does not change its value."
+      },
+      {
+        "id": "b",
+        "text": "As an interaction state directing attention, not a new measured attribute.",
+        "explanation": "Selection changes emphasis rather than the record's data values."
+      },
+      {
+        "id": "c",
+        "text": "As a new permanent category in the dataset.",
+        "explanation": "A temporary selected state need not be a category of the underlying data."
+      },
+      {
+        "id": "d",
+        "text": "As a color whose meaning does not need to be explained.",
+        "explanation": "Users still need to understand what the accent denotes."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t06-20",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Transparency and calibrated color",
+    "relatedTopics": [],
+    "prompt": "A scatterplot uses a continuous fill scale for a measured value and adds transparency to reduce overlap. A region where several marks overlap looks darker. What can safely be inferred from that darkness alone?",
+    "explanation": "Transparency can help reveal density, but it can also confound a calibrated color encoding. Separate density from value or provide a clearly explained design.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 25: transparency and background blending",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p15"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "It may result from compositing and overlap, so it cannot automatically be decoded as one higher measured value.",
+        "explanation": "The visible color is affected by more than the original value mapping."
+      },
+      {
+        "id": "b",
+        "text": "Every overlapping observation has a higher value than all isolated observations.",
+        "explanation": "Overlap alone does not establish the values of individual records."
+      },
+      {
+        "id": "c",
+        "text": "The number of overlapping observations can always be read exactly from the original value legend.",
+        "explanation": "That legend was calibrated for values, not arbitrary composite colors."
+      },
+      {
+        "id": "d",
+        "text": "Transparency makes foreground color independent of the background.",
+        "explanation": "Transparency explicitly combines foreground and background appearance."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t06-21",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Color conventions need explicit semantics",
+    "relatedTopics": [],
+    "prompt": "A chart displays 'actual wait minus target wait.' The value -8 minutes means the wait was eight minutes shorter than target. Which legend wording avoids treating the sign itself as a universal judgment?",
+    "explanation": "Conventional colors can imply evaluation. Explain what the sign and reference mean before attaching 'good' or 'bad' language.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 17: reference meaning",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W7, slide 25: semantic colors",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W7, slide 27: difference from target",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p17"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bad / normal / good solely because the values are negative / zero / positive.",
+        "explanation": "The sign of a quantity does not by itself determine desirability."
+      },
+      {
+        "id": "b",
+        "text": "Low category / medium category / high category, without units or a reference.",
+        "explanation": "That hides the signed difference and the target definition."
+      },
+      {
+        "id": "c",
+        "text": "Negative means missing; positive means observed.",
+        "explanation": "This confuses signed data with observation status."
+      },
+      {
+        "id": "d",
+        "text": "Below target / at target / above target, with units and the difference definition.",
+        "explanation": "It explains the data and leaves any desirability judgment explicit."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t06-22",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Accessible colors can have wrong semantics",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "A designer chooses a distinguishable categorical palette that performs well in color-vision simulations, then assigns its unrelated hues to a continuous rainfall amount. Is accessibility testing alone enough to justify the encoding?",
+    "explanation": "A palette can succeed at distinguishing colors while failing to communicate order. Check semantics, discrimination, and viewing conditions separately.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 16: ordered magnitude",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p7"
+      },
+      {
+        "label": "SI 649 W7, slide 24: accessibility",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p13"
+      },
+      {
+        "label": "SI 649 W7, slide 26: separate checks",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes. Any palette that passes a simulation is suitable for every attribute.",
+        "explanation": "Access does not guarantee an appropriate data relationship."
+      },
+      {
+        "id": "b",
+        "text": "No, because categorical palettes can never be accessible.",
+        "explanation": "Categorical palettes can be accessible when used for suitable tasks."
+      },
+      {
+        "id": "c",
+        "text": "No. The palette also needs a reliable ordered structure for continuous magnitude.",
+        "explanation": "Distinguishability and matching the data's semantics are different checks."
+      },
+      {
+        "id": "d",
+        "text": "Yes, if the colors are reassigned randomly each time.",
+        "explanation": "Random reassignment would additionally undermine consistency."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t06-23",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Color for overview and exact comparison",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "Readers need to compare small numerical differences among the three values shown on the common-scale bar chart. A designer proposes replacing it with three equal-sized tiles whose fills alone encode the values. Use the shown values or their differences to explain what would become harder, and suggest a design that retains compact color cues while supporting precise comparison.",
+    "explanation": "Color and position can play complementary roles. A compact representation still needs a reliable channel for the precision the task demands.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 13: accuracy",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_9"
+      },
+      {
+        "label": "SI 649 W7, slide 16: sequential color",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p7"
+      },
+      {
+        "label": "SI 649 W9, slide 12: position for precision",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p7"
+      }
+    ],
+    "stimulus": {
+      "kind": "bars",
+      "title": "Three processing scores",
+      "xLabel": "Score (units)",
+      "yLabel": "Process",
+      "values": [
+        {
+          "label": "A",
+          "value": 48
+        },
+        {
+          "label": "B",
+          "value": 50
+        },
+        {
+          "label": "C",
+          "value": 53
+        }
+      ],
+      "baseline": 0,
+      "domainMax": 60,
+      "note": "Synthetic scores. The proposed equal-sized color tiles are described in the prompt and are not shown."
+    },
+    "type": "written",
+    "modelAnswer": "The values are 48, 50, and 53 units; the highest is C, only 3 units above B and 5 above A. Color can support an overview of low versus high, but subtle fill differences are less suitable for precise comparisons than aligned positions. Retain the aligned bars or add explicit numerical labels beside compact color tiles. Use an ordered palette consistently if color remains, and do not expect fill alone to communicate the exact gaps.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Correctly identifies the close values or their differences to ground the critique.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains color's limited precision for fine quantitative comparisons.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Retains aligned position or exact labels for the main task.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Uses a consistent ordered palette for any remaining magnitude color cue.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t06-24",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Preserving line identity without hue",
+    "relatedTopics": [
+      "t11"
+    ],
+    "prompt": "In the chart, identify which series ends higher and calculate the endpoint difference. The figure will also be printed in grayscale. Explain which existing cues should be preserved and one additional check or improvement for that version.",
+    "explanation": "Redundant encodings preserve identity across media. A distinct pattern must still be visible at the final size.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 24: grayscale and redundant cues",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p13"
+      },
+      {
+        "label": "SI 649 W7, slide 20: fine detail",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p11"
+      }
+    ],
+    "stimulus": {
+      "kind": "lines",
+      "title": "Request rates over three hours",
+      "xLabel": "Elapsed time (hours)",
+      "yLabel": "Requests per hour",
+      "series": [
+        {
+          "name": "P",
+          "values": [
+            {
+              "x": 0,
+              "y": 5
+            },
+            {
+              "x": 1,
+              "y": 10
+            },
+            {
+              "x": 2,
+              "y": 9
+            }
+          ]
+        },
+        {
+          "name": "Q",
+          "values": [
+            {
+              "x": 0,
+              "y": 8
+            },
+            {
+              "x": 1,
+              "y": 7
+            },
+            {
+              "x": 2,
+              "y": 12
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic request rates. Series names and line patterns accompany the colors."
+    },
+    "type": "written",
+    "modelAnswer": "Series Q ends at 12 while P ends at 9, so Q is higher by 3 requests per hour. Preserve the named legend and the different line patterns, since they support identity when hue differences are unavailable. Check contrast, pattern visibility, and line thickness at the printed size. Direct endpoint labels can further reduce repeated legend matching, especially near crossings.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies Q as higher and gives the endpoint difference of 3 requests per hour.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains why hue alone is insufficient for grayscale reproduction.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Preserves named legend and line-pattern identity cues, or equivalent direct labels.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes a concrete printed-size contrast/readability check or useful direct labeling.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t06-25",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Designing a bivariate legend",
+    "relatedTopics": [
+      "t08"
+    ],
+    "prompt": "A proposed four-color palette crosses high/low volume with high/low delay. In the table, high means volume at least 100 requests and delay at least 10 minutes. Classify A and B, then describe the legend needed and one limitation for exact comparisons.",
+    "explanation": "Combining two variables in color can reveal combinations efficiently, but decoding and precision requirements increase. A legend must explain both dimensions.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 22: bivariate color",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W7, slide 26: legend checks",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Two service desks",
+      "columns": [
+        "Desk",
+        "Volume (requests)",
+        "Mean delay (minutes)"
+      ],
+      "rows": [
+        [
+          "A",
+          120,
+          6
+        ],
+        [
+          "B",
+          80,
+          14
+        ]
+      ],
+      "note": "Synthetic observations. The bivariate palette is a proposed design, not a rendered set of swatches."
+    },
+    "type": "written",
+    "modelAnswer": "A is high-volume/low-delay because 120 is at least 100 and 6 is below 10. B is low-volume/high-delay because 80 is below 100 and 14 is at least 10. The legend should be a two-dimensional matrix with volume and delay axes labeled, including thresholds and units, and a color for each combination. It communicates these bins, not the exact distances within them; numerical labels, details, or separate coordinated views are needed for exact comparisons.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Correctly classifies A as high-volume/low-delay and B as low-volume/high-delay.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Specifies a two-dimensional legend with both variable directions.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Includes the threshold definitions and units, including boundary treatment.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains the loss of exact values within bins and offers a suitable supplement.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t06-26",
+    "topic": "t06",
+    "difficulty": "intermediate",
+    "concept": "Choosing and validating a color space",
+    "relatedTopics": [],
+    "prompt": "A teammate argues that equal steps in HSL lightness must look equally spaced, while a switch to CIELAB would guarantee perfect uniformity and accessibility. Explain what is wrong with both claims and describe a reasonable validation approach.",
+    "explanation": "A color-space model is one design aid. It does not remove the need to check semantic mapping and the rendered visualization.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 11: color-space limitations",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W7, slide 24: accessible-color tests",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p13"
+      },
+      {
+        "label": "SI 649 W7, slide 26: checklist",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "HSL is convenient but not perceptually uniform, so equal coordinate steps need not create equal perceived differences. CIELAB is designed to approximate perception more closely, but it is not perfect and does not guarantee contrast, distinguishability, or accessibility on every display and background. Choose a palette appropriate to the data, inspect its lightness progression, and test actual mark sizes, backgrounds, grayscale/color-vision simulations, and intended viewing conditions.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Rejects the claim that equal HSL steps guarantee equal perceived steps.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Describes CIELAB as an approximation rather than a universal guarantee.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Separates perceptual uniformity from contrast/accessibility or semantic suitability.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes tests of actual marks, backgrounds, and intended viewers or media.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t06-27",
+    "topic": "t06",
+    "difficulty": "difficult",
+    "concept": "Data midpoint versus meaningful reference",
+    "relatedTopics": [],
+    "prompt": "A measurement ranges from 28 to 44, but departures from an operating target of 30 are the analytical focus. A proposed diverging scale places neutral at 36, the range midpoint. Which revision is most defensible?",
+    "explanation": "A palette can be numerically centered yet semantically wrong. Unequal data ranges do not justify silently moving the reference.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 17: meaningful reference",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W7, slide 26: semantic checks",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep 36 because a diverging midpoint must bisect the observed range.",
+        "explanation": "A numerical midpoint alone is not the semantic reference."
+      },
+      {
+        "id": "b",
+        "text": "Place neutral at 28 because the minimum is always the most meaningful baseline.",
+        "explanation": "That would hide the distinction between values below and above the target."
+      },
+      {
+        "id": "c",
+        "text": "Place the neutral reference at 30, label its meaning, and explicitly handle the unequal ranges on either side.",
+        "explanation": "The scale should represent departures from the stated target, even though it is not the range midpoint."
+      },
+      {
+        "id": "d",
+        "text": "Use a categorical hue for each measured number to avoid choosing a reference.",
+        "explanation": "That discards the ordered departure relationship needed by the task."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t06-28",
+    "topic": "t06",
+    "difficulty": "difficult",
+    "concept": "Equal departure magnitude across diverging arms",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A proposed diverging scale for signed deviations maps -5 to the strongest fill on one arm and +20 to the strongest fill on the other. The task is to compare absolute departure magnitudes using color strength. Which policy best supports that task?",
+    "explanation": "Independent stretching can expose variation within each arm, but it changes the meaning of equal color strength. If absolute departures are the task, use an explicit common magnitude scale.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 17: two-sided departures",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W7, slide 26: consistent domains",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the independent arm stretches and claim that equal strength always means equal absolute deviation.",
+        "explanation": "Here the endpoint magnitudes differ by a factor of four."
+      },
+      {
+        "id": "b",
+        "text": "Move the neutral point to +7.5 so the endpoints are equally distant from it.",
+        "explanation": "That replaces the meaningful zero-deviation reference with the range midpoint."
+      },
+      {
+        "id": "c",
+        "text": "Remove the sign labels so readers compare only saturation.",
+        "explanation": "That conceals the two-sided meaning and does not fix the unequal magnitudes."
+      },
+      {
+        "id": "d",
+        "text": "Use a common magnitude mapping on both arms, such as a shared -20 to +20 domain centered at zero, and retain exact values.",
+        "explanation": "Equal absolute deviations should receive comparable strength if that is what readers are asked to compare."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t06-29",
+    "topic": "t06",
+    "difficulty": "difficult",
+    "concept": "Interference within a color encoding",
+    "relatedTopics": [
+      "t05",
+      "t08"
+    ],
+    "prompt": "A chart uses six similar hues for department identity, then fades saturation almost to gray for records with low confidence. Readers cannot identify the departments of low-confidence records. What is the central design failure?",
+    "explanation": "A channel pair should be evaluated together. A separate confidence cue or coordinated view can preserve readable category identities.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 12: color dimensions",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p3"
+      },
+      {
+        "label": "SI 649 W7, slide 19: discriminability",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W6, slide 79: separability",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1316"
+      },
+      {
+        "label": "SI 649 W6, slide 83: interference",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1328"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Confidence cannot be represented in any visualization.",
+        "explanation": "The issue is the chosen combination, not the possibility of encoding confidence."
+      },
+      {
+        "id": "b",
+        "text": "The confidence encoding erodes the distinctions needed for the department encoding.",
+        "explanation": "Two meanings are placed on interacting color dimensions."
+      },
+      {
+        "id": "c",
+        "text": "Low-confidence records must belong to the same department.",
+        "explanation": "Similar appearances do not establish identical data categories."
+      },
+      {
+        "id": "d",
+        "text": "Changing the legend order would restore the lost differences in the marks.",
+        "explanation": "Legend order cannot recover hue information suppressed by the actual fills."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t06-30",
+    "topic": "t06",
+    "difficulty": "difficult",
+    "concept": "Outliers and sequential color resolution",
+    "relatedTopics": [
+      "t08"
+    ],
+    "prompt": "The heatmap uses a shared min-to-max sequential scale. Users can read the printed numbers, but they want to spot differences among A, B, and C quickly from fill. Why might that be difficult, and what is a defensible response?",
+    "explanation": "A global scale supports full-range comparison but may hide small differences visually. Supplementing it is safer than silently changing or deleting data.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 19: color limits",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W7, slide 26: domains and legends",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W9, slide 29: normalized heatmaps",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p12"
+      }
+    ],
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "Processing durations with one outlier",
+      "columns": [
+        "Duration"
+      ],
+      "rowLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "values": [
+        [
+          10
+        ],
+        [
+          11
+        ],
+        [
+          12
+        ],
+        [
+          200
+        ]
+      ],
+      "legendLabel": "Duration (minutes)",
+      "note": "Synthetic durations. All cells share one sequential color scale and show their exact values."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "D stretches the domain, compressing A/B/C into a small part of the color range; add a clearly labeled local-detail view or another precise channel.",
+        "explanation": "The outlier affects color resolution even though the exact values remain visible."
+      },
+      {
+        "id": "b",
+        "text": "A, B, and C have identical values, so the colors are required to match.",
+        "explanation": "Their values differ by one unit each."
+      },
+      {
+        "id": "c",
+        "text": "Delete D without disclosure to make the colors easier to distinguish.",
+        "explanation": "That would remove a real observation solely to improve appearance."
+      },
+      {
+        "id": "d",
+        "text": "Use an unlabeled logarithmic color transformation and keep calling it a linear scale.",
+        "explanation": "A transformation can be useful, but its meaning must be disclosed."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t06-31",
+    "topic": "t06",
+    "difficulty": "difficult",
+    "concept": "Normalized color does not mean shared units",
+    "relatedTopics": [
+      "t08"
+    ],
+    "prompt": "Each column of this heatmap was independently min-max normalized before coloring. A reader says that the two dark cells in row A show equal raw values and are both equally desirable. Which response is correct?",
+    "explanation": "A shared normalized color scale supports profile reading. It does not erase units or turn every high value into a favorable outcome.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 26: legend semantics",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W9, slide 29: per-column normalization",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p12"
+      }
+    ],
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "Independently normalized system profiles",
+      "columns": [
+        "Cost",
+        "Reliability"
+      ],
+      "rowLabels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "values": [
+        [
+          1,
+          1
+        ],
+        [
+          0.5,
+          0
+        ],
+        [
+          0,
+          0.5
+        ]
+      ],
+      "legendLabel": "Within-column normalized value (0 to 1)",
+      "note": "Synthetic profiles, min-max normalized independently by column. Raw cost and reliability have different units."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "A normalized value of 1 means one raw unit in every column.",
+        "explanation": "It means the observed maximum under the stated normalization."
+      },
+      {
+        "id": "b",
+        "text": "Any dark cell must be desirable because it is a maximum.",
+        "explanation": "High cost and high reliability need not have the same desirability."
+      },
+      {
+        "id": "c",
+        "text": "Equal normalized values imply that the original minima and maxima were equal.",
+        "explanation": "Independent ranges can map different raw values to the same normalized value."
+      },
+      {
+        "id": "d",
+        "text": "They show equal normalized positions within different attributes; neither raw equality nor desirability follows.",
+        "explanation": "The units and interpretation of each column remain different."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t06-32",
+    "topic": "t06",
+    "difficulty": "difficult",
+    "concept": "Unintended emphasis in a categorical palette",
+    "relatedTopics": [
+      "t13"
+    ],
+    "prompt": "A categorical palette has one very dark, vivid category and seven pale categories. All categories are equally relevant to the report, yet readers repeatedly focus on the dark one. Which critique is most appropriate?",
+    "explanation": "Consider category palettes with more balanced prominence, then reserve a distinct accent for any intentionally prioritized item and explain its role.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 15: category identities",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p6"
+      },
+      {
+        "label": "SI 649 W7, slide 25: selective emphasis",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W7, slide 26: semantics and perception",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W12, slide 6: communication priorities",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1154"
+      },
+      {
+        "label": "SI 649 W12, slide 27: trustworthy emphasis",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1227"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "The dark category must contain the largest numerical total.",
+        "explanation": "Salience is not evidence of a larger data value."
+      },
+      {
+        "id": "b",
+        "text": "The palette introduces unequal visual emphasis that is not justified by the stated task.",
+        "explanation": "Distinct category identity should not accidentally become a priority signal."
+      },
+      {
+        "id": "c",
+        "text": "Categorical colors are required to have exactly identical RGB components.",
+        "explanation": "That would make them identical rather than distinguishable categories."
+      },
+      {
+        "id": "d",
+        "text": "Unequal emphasis is harmless whenever a legend exists.",
+        "explanation": "A legend does not necessarily neutralize strong attentional cues."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t06-33",
+    "topic": "t06",
+    "difficulty": "difficult",
+    "concept": "Calculating independent and common color positions",
+    "relatedTopics": [
+      "t08"
+    ],
+    "prompt": "For this exercise, define a linear color-scale coordinate t = (x - minimum)/(maximum - minimum), before any perceptual effects. Calculate t for each panel using its own domain, then using a shared 0-200 domain. Explain what the two policies communicate.",
+    "explanation": "Normalization changes what equal colors mean. The coordinate t describes the mapping, not an exact psychophysical sensation.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 11: perceived distances",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W7, slide 26: domain consistency",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W9, slide 29: min-max scaling",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p12"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Two independently scaled panels",
+      "columns": [
+        "Panel",
+        "Value x",
+        "Local minimum",
+        "Local maximum"
+      ],
+      "rows": [
+        [
+          "North",
+          10,
+          0,
+          20
+        ],
+        [
+          "South",
+          100,
+          0,
+          200
+        ]
+      ],
+      "note": "Synthetic counts. The coordinate formula is supplied in the prompt; no color-space conversion is required."
+    },
+    "type": "written",
+    "modelAnswer": "With independent domains, North has t = 10/20 = 0.5 and South has t = 100/200 = 0.5. With the shared domain, North has t = 10/200 = 0.05 and South remains 0.5. Independent scaling gives equal relative positions within each local range; shared scaling preserves the tenfold raw-value difference in the common numerical mapping. Equal differences in t are not a guarantee of equal perceived color differences. The legend should state the domain policy.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes independent coordinates as 0.5 and 0.5.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Computes shared coordinates as 0.05 and 0.5.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Distinguishes local relative position from comparable raw magnitude.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Notes the domain/legend requirement or the distinction between numerical t and perceived color distance.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t06-34",
+    "topic": "t06",
+    "difficulty": "difficult",
+    "concept": "Many categories across interactive views",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A dashboard tracks 35 product categories across charts and filters. Thirty-five subtle hues are difficult to decode. A proposed fix assigns six new colors to whichever six categories are currently visible. Explain the tradeoff and propose a design that reduces decoding effort while preserving cross-view identity.",
+    "explanation": "Reducing visible complexity is useful only if readers can still tell what each mark represents. Stable labels and coordinated selection can supplement a limited palette.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 15: stable mappings",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p6"
+      },
+      {
+        "label": "SI 649 W7, slide 19: category limits",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W7, slide 25: highlight consistency",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W10, slide 11: search and labels",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p10"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Limiting simultaneous categories can reduce legend matching, but reassigning colors to different identities after filtering breaks continuity. Keep stable identity labels and a consistent mapping for any categories compared across views. Use search, direct labels, small multiples, or an explicitly selected subset to reduce the number shown at once. If categories are grouped into an 'other' bucket, label that aggregation and allow inspection. A stable selection accent can help track a chosen category without requiring 35 equally discriminable colors.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains the discriminability/legend burden of 35 subtle hues.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains the identity-tracking cost of reusing colors for different categories.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes labels, search, faceting, or a selected subset to reduce simultaneous decoding.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Preserves identity through stable mappings/labels and explicitly explains any aggregation or selected state.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t06-35",
+    "topic": "t06",
+    "difficulty": "difficult",
+    "concept": "Adaptive scales during interaction",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "Zooming into a heatmap automatically rescales the visible cells from their local minimum to maximum. A cell's data value stays fixed but its shade changes. Explain when this could help, when it could mislead, and how the interface should disclose the behavior.",
+    "explanation": "Adaptive scaling changes the representation's reference frame. Make that state visible so a useful local view does not silently undermine absolute comparisons.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 26: domains and legends",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W9, slide 18: shared versus free scales",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p11"
+      },
+      {
+        "label": "SI 649 W10, slide 5: visible feedback",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W10, slide 12: context while navigating",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p11"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Local rescaling can reveal subtle variation within the zoomed subset. It can mislead when users compare the cell's shade before and after zooming and infer a data change, or compare zoomed views as if they shared an absolute scale. Show the current domain and indicate that the scale is local, retain exact values, and offer a locked shared-scale option or a persistent overview for cross-state comparison.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains the benefit for local variation.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains how a fixed value can appear to change when the domain changes.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Requires an explicit current domain/local-scale indication and meaningful legend.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Provides exact values, a locked scale, or persistent overview to support cross-state comparison.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t06-36",
+    "topic": "t06",
+    "difficulty": "difficult",
+    "concept": "Two independent causes of color error",
+    "relatedTopics": [
+      "t05",
+      "t07"
+    ],
+    "prompt": "A dashboard has the following two issues: (1) equal-valued opaque cells with identical RGB fills appear different on different panel backgrounds; (2) overlapping translucent points appear darker than isolated points on the same background. Diagnose each mechanism and give a separate remedy for each.",
+    "explanation": "These failures can look similar but arise differently. Fixing backgrounds does not automatically remove overlap compositing, and removing transparency does not eliminate surround effects.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 21: context",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W7, slide 25: transparency",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W6, slide 27: active perception",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_72"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "In the first case, surrounding context affects perceived appearance even though the specified fills match; use consistent panel backgrounds or comparable framing and direct values. In the second, transparency compositing changes the visible color where marks overlap, so the observed darkness is not simply the original value-to-color mapping; separate density from value, use opaque marks where workable, or provide an explicitly calibrated aggregation with clear labels. A correct legend alone does not solve either mechanism.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Diagnoses contextual appearance for the opaque equal-fill cells.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Proposes consistent surrounds/framing or direct-value support for the cells.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Diagnoses compositing/overlap for translucent points.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes a distinct overlap remedy that preserves the meaning of value or density.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t06-37",
+    "topic": "t06",
+    "difficulty": "challenge",
+    "concept": "Recoverable decisions from bivariate bins",
+    "relatedTopics": [
+      "t03",
+      "t08"
+    ],
+    "prompt": "A proposed bivariate color map reports only the interval pair for each site. All measurements are integers and both interval endpoints are included. The rule selects delay greater than 12 minutes AND workload below 100 requests. Which conclusion is justified using only these bins?",
+    "explanation": "C satisfies both conditions throughout its intervals. A's workload passes, but its delay could be 10, 11, or 12 (fail) or 13 or 14 (pass). B's workload is never below 100, and D's delay is never greater than 12. A two-dimensional legend faithfully explains bins but cannot restore values lost within them.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 22: bivariate decoding",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W7, slide 26: semantics",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W9, slide 12: precision and extra channels",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p7"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "C definitely qualifies; A is uncertain; B and D cannot qualify.",
+        "explanation": "This evaluates both conditions across the full possible interval for each site."
+      },
+      {
+        "id": "b",
+        "text": "A and C definitely qualify; B and D cannot qualify.",
+        "explanation": "Some possible delays in A's 10-14 interval do not exceed 12."
+      },
+      {
+        "id": "c",
+        "text": "B and C definitely qualify; A is uncertain; D cannot qualify.",
+        "explanation": "B's workload begins at 100, but the rule requires strictly below 100."
+      },
+      {
+        "id": "d",
+        "text": "All four sites are uncertain because no exact values are shown.",
+        "explanation": "Intervals can establish a definite result when every possible value passes or every possible value fails a required condition."
+      }
+    ],
+    "correctOptionId": "a",
+    "stimulus": {
+      "kind": "table",
+      "title": "Bivariate interval classes",
+      "columns": [
+        "Site",
+        "Delay interval (minutes)",
+        "Workload interval (requests)"
+      ],
+      "rows": [
+        [
+          "A",
+          "10-14",
+          "80-99"
+        ],
+        [
+          "B",
+          "15-19",
+          "100-119"
+        ],
+        [
+          "C",
+          "15-19",
+          "80-99"
+        ],
+        [
+          "D",
+          "0-9",
+          "80-99"
+        ]
+      ],
+      "note": "Synthetic bin assignments. The proposed map exposes these interval pairs rather than exact values."
+    }
+  },
+  {
+    "id": "t06-38",
+    "topic": "t06",
+    "difficulty": "challenge",
+    "concept": "Numeric mapping, perceptual uniformity, and task fit",
+    "relatedTopics": [
+      "t05",
+      "t07"
+    ],
+    "prompt": "A palette audit reports: all cells use one numerical domain; neighboring values have equal RGB increments; and the legend correctly states the units. Which additional evidence is still needed before claiming that readers can accurately compare small color differences?",
+    "explanation": "Implementation correctness and perceptual effectiveness are separate claims. A common domain is necessary for certain comparisons but does not guarantee equal perceived steps.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 11: color-space limitations",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W7, slide 20: contrast",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p11"
+      },
+      {
+        "label": "SI 649 W7, slide 26: audience checks",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W8, slide 10: task-based evidence",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "No additional evidence, because equal RGB increments are perceptually uniform.",
+        "explanation": "RGB spacing is not a perceptual-uniformity guarantee."
+      },
+      {
+        "id": "b",
+        "text": "Evidence that an expanded RGB range contains many distinct numerical codes.",
+        "explanation": "A larger numerical color space does not establish the number of perceptually discriminable steps under the actual viewing conditions."
+      },
+      {
+        "id": "c",
+        "text": "Tests of perceptual discrimination and comparison under the intended mark sizes, backgrounds, and viewing conditions.",
+        "explanation": "A correct numerical mapping does not establish the accuracy of human judgments."
+      },
+      {
+        "id": "d",
+        "text": "Evidence that the palette uses a perceptually motivated color space, without testing the rendered marks.",
+        "explanation": "A color-space model can improve palette design, but it does not guarantee contrast, discrimination, or task performance for the rendered marks."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t06-39",
+    "topic": "t06",
+    "difficulty": "challenge",
+    "concept": "Separating counts, departures, and priority",
+    "relatedTopics": [
+      "t07",
+      "t09"
+    ],
+    "prompt": "A public dashboard must show total service requests, whether each office is above or below its own target, and one office selected by the reader. The designer proposes using a single vividness scale to mean all three. Explain the ambiguity and propose a coherent color and labeling policy. State how the target difference should be defined.",
+    "explanation": "A color policy should let a reader recover one unambiguous meaning from each cue. Useful salience must not masquerade as a measured value or a performance judgment.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 16: sequential",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p7"
+      },
+      {
+        "label": "SI 649 W7, slide 17: diverging",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W7, slide 25: highlight semantics",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W7, slide 26: consistent legends",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W10, slide 9: selection state",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p8"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "One vividness scale would be ambiguous: a vivid office could mean many requests, a large target departure, or selection. Show request totals using an ordered sequential scale in one view or a precise position encoding; show signed departures with a diverging palette centered at zero in a separate view or clearly separated encoding. Define departure as actual minus target with units, and explain whether the difference is absolute or relative. Use a labeled outline or another distinct selection treatment consistently across views, keeping selection separate from the measured scale.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies the ambiguity among magnitude, signed departure, and selection.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Assigns coherent sequential/position and diverging representations to totals and departures.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Defines the target difference and its units or absolute/relative basis explicitly.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Uses a separate clearly labeled selection cue consistently across views.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t06-40",
+    "topic": "t06",
+    "difficulty": "challenge",
+    "concept": "Color encodings for incompatible units and goals",
+    "relatedTopics": [
+      "t08",
+      "t07"
+    ],
+    "prompt": "The table mixes operating cost and reliability, and the targets are $100/hour and 98%. A proposed dashboard colors all raw numbers with one sequential scale and labels darker as 'better.' Design a defensible alternative for two tasks: comparing each metric across systems, and seeing whether each system meets each target. Use the data to illustrate one tradeoff.",
+    "explanation": "A multivariate palette cannot supply an unstated value judgment. Metric normalization, target definitions, and aggregation weights are analytic choices that must be explicit.",
+    "sources": [
+      {
+        "label": "SI 649 W7, slide 17: references",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W7, slide 24: redundant cues",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p13"
+      },
+      {
+        "label": "SI 649 W7, slide 26: semantics",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W9, slide 29: normalization does not mean better",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p12"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Synthetic system costs and reliability",
+      "columns": [
+        "System",
+        "Cost ($/hour)",
+        "Reliability (%)"
+      ],
+      "rows": [
+        [
+          "A",
+          120,
+          99
+        ],
+        [
+          "B",
+          90,
+          97
+        ],
+        [
+          "C",
+          100,
+          98
+        ]
+      ],
+      "note": "Synthetic values. The stated goals are cost at or below $100/hour and reliability at or above 98%."
+    },
+    "type": "written",
+    "modelAnswer": "For comparing raw metrics, use separate labeled scales or aligned views for cost in dollars/hour and reliability in percent; raw 120 dollars and 99% are not commensurate. Show target status separately or use explicitly defined deviations with appropriate legends. For A, cost is $20/hour above target and reliability is 1 percentage point above target; higher cost is unfavorable while higher reliability is favorable under the stated goals. B is $10/hour below target and 1 percentage point below target. C meets both exactly. Use redundant target-status labels and avoid treating equal darkness or independently normalized values as a common overall quality score.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Separates the raw metrics by units and rejects a common raw-number color scale for direct comparison.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Specifies a target/status or deviation encoding with clear references and direction of desirability.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Correctly computes the illustrated departures, including percentage points for reliability, or correctly contrasts A and B's tradeoffs.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Avoids an unsupported overall ranking and preserves target interpretation with labels or redundant cues.",
+        "weight": 1
+      }
+    ]
+  }
+]

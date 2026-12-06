@@ -1,0 +1,2336 @@
+[
+  {
+    "id": "t05-01",
+    "topic": "t05",
+    "difficulty": "foundation",
+    "concept": "Context-dependent appearance",
+    "relatedTopics": [
+      "t06"
+    ],
+    "prompt": "Two dashboard cells have identical RGB fills, but one is surrounded by a dark panel and the other by a light panel. A viewer reports that they look different. Which explanation is most defensible?",
+    "explanation": "Vision interprets marks in context. Standardizing surrounds and supplying direct values can improve comparison; verifying the stored mapping alone cannot ensure perceptual equality.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 27: active perception",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_72"
+      },
+      {
+        "label": "SI 649 W7, slide 21: surround effects",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p12"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "At least one cell must contain a different numerical data value.",
+        "explanation": "Appearance alone does not establish a difference in either the data or the RGB values."
+      },
+      {
+        "id": "b",
+        "text": "Perceived appearance depends on the surrounding context, even when the stored colors match.",
+        "explanation": "Identical physical values need not produce identical appearances under different surrounds."
+      },
+      {
+        "id": "c",
+        "text": "A correctly labeled legend prevents this perceptual effect.",
+        "explanation": "A legend explains the mapping but does not remove contextual processing."
+      },
+      {
+        "id": "d",
+        "text": "The viewer must be misreading the numerical labels.",
+        "explanation": "Context can change apparent lightness without any label-reading error."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t05-02",
+    "topic": "t05",
+    "difficulty": "foundation",
+    "concept": "Stages of visual processing",
+    "relatedTopics": [],
+    "prompt": "Which sequence matches the lecture's three-stage description of visual information processing?",
+    "explanation": "The model distinguishes early parallel extraction from later pattern perception and sequential reasoning. It is a teaching description, not a guarantee that every cognitive act has a fixed duration.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 42: three stages",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_192"
+      },
+      {
+        "label": "SI 649 W6, slide 43: early feature extraction",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_211"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sequential arithmetic, pattern perception, then parallel feature processing.",
+        "explanation": "This reverses the lecture's starting and ending stages."
+      },
+      {
+        "id": "b",
+        "text": "Pattern perception, permanent iconic storage, then color detection.",
+        "explanation": "The iconic store is transitory, and it is not a permanent-storage stage."
+      },
+      {
+        "id": "c",
+        "text": "Parallel feature processing, complete interpretation, then no further attention.",
+        "explanation": "Detecting features does not finish the reasoning required to interpret a visualization."
+      },
+      {
+        "id": "d",
+        "text": "Parallel feature processing, pattern perception, then sequential processing.",
+        "explanation": "The lecture proceeds from rapid feature extraction to pattern perception and more deliberate sequential processing."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t05-03",
+    "topic": "t05",
+    "difficulty": "foundation",
+    "concept": "Conjunction search",
+    "relatedTopics": [],
+    "prompt": "A target is a green triangle. The distractors are green squares and blue triangles. Why can locating the target require attentive search?",
+    "explanation": "A feature that distinguishes a target in one display may fail to isolate it in another. Conjunction search commonly increases the attentional burden, although not every feature combination behaves identically.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 74: conjunction search",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1190"
+      },
+      {
+        "label": "SI 649 W6, slide 76: most conjunctions",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_336"
+      },
+      {
+        "label": "SI 649 W6, slide 77: exceptions",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_374"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Neither its color nor its shape alone distinguishes it from all distractors.",
+        "explanation": "The target is defined by the combination of two features."
+      },
+      {
+        "id": "b",
+        "text": "Green cannot support rapid feature detection in any display.",
+        "explanation": "The issue is the distribution of features, not an absolute inability to detect green."
+      },
+      {
+        "id": "c",
+        "text": "Every triangle must be processed before any color is processed.",
+        "explanation": "Conjunction search does not require this specific processing order."
+      },
+      {
+        "id": "d",
+        "text": "The target has no visual feature in common with the distractors.",
+        "explanation": "It shares green with squares and triangle shape with blue triangles."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t05-04",
+    "topic": "t05",
+    "difficulty": "foundation",
+    "concept": "Discriminability",
+    "relatedTopics": [],
+    "prompt": "A legend assigns twelve line widths to twelve ordered levels. At the intended display size, adjacent widths look the same. Which channel criterion is failing most directly?",
+    "explanation": "The number of encoded levels must fit the usable resolution of the channel under the viewing conditions. Fewer meaningful levels or another channel may be needed.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 85: discriminability",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_31"
+      },
+      {
+        "label": "SI 649 W6, slide 96: resolution",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_12"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Data completeness.",
+        "explanation": "All levels may be present; the failure concerns their visual distinction."
+      },
+      {
+        "id": "b",
+        "text": "Task abstraction.",
+        "explanation": "The task can be correctly specified while the encoding remains unreadable."
+      },
+      {
+        "id": "c",
+        "text": "Discriminability.",
+        "explanation": "The levels are encoded differently but cannot reliably be told apart."
+      },
+      {
+        "id": "d",
+        "text": "Continuity.",
+        "explanation": "Continuity concerns following paths, not distinguishing nearby width values."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t05-05",
+    "topic": "t05",
+    "difficulty": "foundation",
+    "concept": "Perceptual accuracy",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "A reader must judge which of two measurements is slightly larger. Which representation generally gives the strongest perceptual support for that precise quantitative comparison?",
+    "explanation": "Channel rankings depend on task and conditions, but aligned position is a strong choice when small numerical differences matter.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 13: accuracy",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_9"
+      },
+      {
+        "label": "SI 649 W6, slide 17: perceptual ranking",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.g3fae215a692_1_128"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Two differently sized disks with no numerical scale.",
+        "explanation": "Area judgments are generally less precise than aligned position judgments."
+      },
+      {
+        "id": "b",
+        "text": "Two unrelated hues with a long continuous legend.",
+        "explanation": "Hue alone does not provide a reliable ordered magnitude scale."
+      },
+      {
+        "id": "c",
+        "text": "Two positions aligned to a common numerical scale.",
+        "explanation": "A common scale supports accurate relative position judgments."
+      },
+      {
+        "id": "d",
+        "text": "Two decorative three-dimensional volumes.",
+        "explanation": "Volume and perspective introduce additional judgment difficulties."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t05-06",
+    "topic": "t05",
+    "difficulty": "foundation",
+    "concept": "Stevens's power law",
+    "relatedTopics": [],
+    "prompt": "In the simplified model S = k I^n, the exponent for a channel is 0.7 and k remains fixed. What does the exponent imply about increases in physical intensity?",
+    "explanation": "For an intensity ratio r, the sensation ratio is r^0.7. The exponent is illustrative, not an exact promise about every person or display. This uses the corrected orientation of the formula.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 20: power law; printed equation corrected",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_62"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Perceived magnitude grows more slowly than physical intensity.",
+        "explanation": "An exponent between zero and one compresses proportional increases."
+      },
+      {
+        "id": "b",
+        "text": "Perceived magnitude decreases whenever physical intensity increases.",
+        "explanation": "A positive exponent remains increasing; compression is not reversal."
+      },
+      {
+        "id": "c",
+        "text": "Perceived magnitude always equals physical intensity.",
+        "explanation": "Proportional growth would require n = 1 in this simplified model."
+      },
+      {
+        "id": "d",
+        "text": "The just-noticeable difference is exactly 0.7 intensity units.",
+        "explanation": "The exponent describes magnitude response, not an absolute discrimination threshold."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t05-07",
+    "topic": "t05",
+    "difficulty": "foundation",
+    "concept": "Weber versus Stevens",
+    "relatedTopics": [],
+    "prompt": "Which question is most directly addressed by Weber's law rather than Stevens's power law?",
+    "explanation": "Weber's relationship is ΔI/I = k within a relevant range. Stevens's relationship models perceived magnitude. Neither formula is a universal constant for every visual channel.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 87: JND",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_0"
+      },
+      {
+        "label": "SI 649 W6, slide 93: Weber's law",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_578"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "How large does a stimulus feel as a function of its physical intensity?",
+        "explanation": "That is the magnitude-response question described by Stevens's law."
+      },
+      {
+        "id": "b",
+        "text": "What sensation ratio results from doubling physical area under a stated response exponent?",
+        "explanation": "That asks for a perceived-magnitude ratio under Stevens's model, not a just-noticeable change from a baseline."
+      },
+      {
+        "id": "c",
+        "text": "Does an exponent below one compress perceived magnitude ratios?",
+        "explanation": "Compression of perceived magnitude is an interpretation of Stevens's exponent, distinct from Weber's discrimination threshold."
+      },
+      {
+        "id": "d",
+        "text": "How large a change from a starting intensity is needed to become just noticeable?",
+        "explanation": "Weber's law relates a discrimination threshold to the starting intensity."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t05-08",
+    "topic": "t05",
+    "difficulty": "foundation",
+    "concept": "Similarity grouping",
+    "relatedTopics": [],
+    "prompt": "Points representing the same team use the same shape in several separate panels. Readers can pick out the team across panels even though the points are far apart. Which grouping cue is deliberately being used?",
+    "explanation": "Similarity can group items without placing them next to one another. Consistent category encodings help preserve that grouping across views.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 101: similarity",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_39"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Proximity.",
+        "explanation": "The marks are explicitly far apart, so proximity is not the designed cue."
+      },
+      {
+        "id": "b",
+        "text": "Similarity.",
+        "explanation": "Shared shape provides an identity cue across spatially separated marks."
+      },
+      {
+        "id": "c",
+        "text": "Enclosure.",
+        "explanation": "No common boundary around the team's marks is described."
+      },
+      {
+        "id": "d",
+        "text": "Connection.",
+        "explanation": "No explicit line connecting those marks is described."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t05-09",
+    "topic": "t05",
+    "difficulty": "foundation",
+    "concept": "Transient memory and external comparison",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A tool shows one candidate's details on hover and erases them when another candidate is hovered. Explain the memory burden and propose a change that supports comparing two candidates.",
+    "explanation": "Persistent comparison reduces reliance on memory while retaining the interaction's useful detail access.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 42: processing stages",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_192"
+      },
+      {
+        "label": "SI 649 W6, slide 43: transitory iconic store",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_211"
+      },
+      {
+        "label": "SI 649 W10, slide 10: persistent detail panel",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p9"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Readers must retain the first candidate's values while inspecting the second. The iconic store is brief and working memory is limited, so the interface makes comparison depend on remembering transient information. Allow two details to be pinned in a persistent comparison panel, with attribute labels and units aligned. Equivalent persistent side-by-side views also externalize the comparison.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies the need to remember the first candidate after its details disappear.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Relates the problem to brief iconic storage or limited working memory.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes a persistent representation of both candidates.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains how alignment, labels, or shared units support the comparison.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t05-10",
+    "topic": "t05",
+    "difficulty": "foundation",
+    "concept": "Accuracy and pop-out serve different tasks",
+    "relatedTopics": [
+      "t03",
+      "t04"
+    ],
+    "prompt": "A monitoring chart makes a flagged item easy to spot with a bright accent, but users cannot estimate its magnitude accurately. Explain why these results can coexist, and recommend how to support each task, preserving useful existing cues where appropriate.",
+    "explanation": "An effective design can combine channels with different strengths. Attention guidance and accurate numerical judgment should be assessed separately.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 13: accuracy",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_9"
+      },
+      {
+        "label": "SI 649 W6, slide 67: pop-out",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1177"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Locating a flagged item and judging its magnitude are different tasks. A distinctive accent can support pop-out without making the magnitude encoding precise. Retain a selective accent or a clear flag label for locating the item, and show magnitude using aligned position on a labeled scale or a direct numerical value for precise reading.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Distinguishes locating a target from judging its magnitude.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains that salience or pop-out does not guarantee quantitative accuracy.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Retains or proposes a suitable target-finding cue.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Adds aligned position or a direct value for magnitude reading.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t05-11",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Search-time evidence",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "The synthetic pilot chart summarizes correct target-detection trials. Which conclusion is best supported by these observations?",
+    "explanation": "A shallow search-time trend is consistent with efficient feature search. A steeper trend is consistent with greater search burden, but timings alone do not establish the exact perceptual mechanism or generalize beyond the tested conditions.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 69: feature search",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1184"
+      },
+      {
+        "label": "SI 649 W6, slide 74: conjunction search",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1190"
+      },
+      {
+        "label": "SI 649 W8, slide 10: task-based testing",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W8, slide 28: controlled comparisons",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W8, slide 30: accuracy and completion time",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p18"
+      }
+    ],
+    "stimulus": {
+      "kind": "lines",
+      "title": "Pilot target-detection times",
+      "xLabel": "Number of distractors",
+      "yLabel": "Mean response time (ms)",
+      "series": [
+        {
+          "name": "Task A",
+          "values": [
+            {
+              "x": 10,
+              "y": 230
+            },
+            {
+              "x": 30,
+              "y": 240
+            },
+            {
+              "x": 50,
+              "y": 250
+            }
+          ]
+        },
+        {
+          "name": "Task B",
+          "values": [
+            {
+              "x": 10,
+              "y": 310
+            },
+            {
+              "x": 30,
+              "y": 510
+            },
+            {
+              "x": 50,
+              "y": 710
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic teaching data. These summaries do not include error rates or variability."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Task A proves that search time is constant at every possible display density.",
+        "explanation": "Three observations cannot establish a universal law, and A is not exactly constant here."
+      },
+      {
+        "id": "b",
+        "text": "Task B must have more accurate responses than Task A.",
+        "explanation": "The chart contains time for correct trials, not comparative accuracy rates."
+      },
+      {
+        "id": "c",
+        "text": "Both tasks show the same sensitivity to distractor count.",
+        "explanation": "Their observed changes differ substantially."
+      },
+      {
+        "id": "d",
+        "text": "Task A shows a much smaller search-time increase with distractor count than Task B.",
+        "explanation": "A rises by 20 ms while B rises by 400 ms over the shown range."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t05-12",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Integral channels",
+    "relatedTopics": [
+      "t08"
+    ],
+    "prompt": "The table describes a proposed glyph: rectangle width encodes staff count and height encodes budget. Readers need to compare staff count independently of budget. What is the main perceptual risk?",
+    "explanation": "The glyphs have equal area despite different width and height. Separable channels or aligned position views better support independent comparisons of the attributes.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 27: separable and integral channels",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_0"
+      },
+      {
+        "label": "SI 649 W6, slide 80: integrality",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1322"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Proposed rectangle dimensions",
+      "columns": [
+        "Team",
+        "Width (display units)",
+        "Height (display units)"
+      ],
+      "rows": [
+        [
+          "P",
+          2,
+          6
+        ],
+        [
+          "Q",
+          3,
+          4
+        ],
+        [
+          "R",
+          6,
+          2
+        ]
+      ],
+      "note": "Synthetic glyph dimensions. Width and height use separate attribute mappings."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Width is incapable of showing any quantitative information.",
+        "explanation": "Width can encode quantity; the concern is its interaction with height."
+      },
+      {
+        "id": "b",
+        "text": "Width and height can fuse into area or overall shape, distracting from separate width judgments.",
+        "explanation": "The intended independent attributes use a channel pair with substantial interference."
+      },
+      {
+        "id": "c",
+        "text": "Equal areas prove that the underlying staff counts are equal.",
+        "explanation": "Different width-height combinations can produce the same area."
+      },
+      {
+        "id": "d",
+        "text": "Adding a third attribute to rectangle rotation guarantees independent reading.",
+        "explanation": "Another channel does not remove the original width-height interference."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t05-13",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Asymmetric channel interference",
+    "relatedTopics": [
+      "t06"
+    ],
+    "prompt": "A scatterplot uses size for volume and hue for category. Users can still tell small from large points, but they confuse categories among the smallest points. Which diagnosis fits?",
+    "explanation": "Separability is a continuum and depends on display conditions. A minimum readable size, an outline, labels, or a different category channel can help.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 83: asymmetric interference",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1328"
+      },
+      {
+        "label": "SI 649 W7, slide 19: small marks",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p10"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hue and size must always fail to the same degree.",
+        "explanation": "Interference need not be symmetric."
+      },
+      {
+        "id": "b",
+        "text": "The data categories have become ordinal.",
+        "explanation": "A perceptual problem does not change the attribute's data type."
+      },
+      {
+        "id": "c",
+        "text": "Small size can impair hue discrimination without erasing size differences.",
+        "explanation": "This is asymmetric interference between channels."
+      },
+      {
+        "id": "d",
+        "text": "The hue legend is necessarily numerically incorrect.",
+        "explanation": "The mapping may be correct even when marks are too small to distinguish."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t05-14",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Proximity as a grouping cue",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "In this layout study, all dots use the same style and positions are chosen only for layout. What relationship might the spatial arrangement suggest before a reader sees any category labels?",
+    "explanation": "Spatial proximity can communicate group membership even without color or boundaries. Designers should ensure that this implied structure is meaningful.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 99: proximity",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_45"
+      }
+    ],
+    "stimulus": {
+      "kind": "scatter",
+      "title": "Unlabeled grouping study",
+      "xLabel": "Horizontal layout coordinate (arbitrary units)",
+      "yLabel": "Vertical layout coordinate (arbitrary units)",
+      "points": [
+        {
+          "x": 10,
+          "y": 48,
+          "label": "A"
+        },
+        {
+          "x": 14,
+          "y": 55,
+          "label": "B"
+        },
+        {
+          "x": 17,
+          "y": 45,
+          "label": "C"
+        },
+        {
+          "x": 77,
+          "y": 49,
+          "label": "D"
+        },
+        {
+          "x": 82,
+          "y": 55,
+          "label": "E"
+        },
+        {
+          "x": 85,
+          "y": 45,
+          "label": "F"
+        }
+      ],
+      "note": "Synthetic layout. Positions do not represent measured attributes; every dot has the same category."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Two groups, one around A/B/C and one around D/E/F.",
+        "explanation": "Within-cluster distances are small compared with the gap between clusters."
+      },
+      {
+        "id": "b",
+        "text": "Three groups consisting of A/D, B/E, and C/F.",
+        "explanation": "Those cross-gap pairings are not supported by proximity."
+      },
+      {
+        "id": "c",
+        "text": "A temporal sequence from A to F.",
+        "explanation": "The layout has no time encoding."
+      },
+      {
+        "id": "d",
+        "text": "Explicit direct connections between all dots in each cluster.",
+        "explanation": "Proximity can suggest a group, but it does not establish graph edges."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t05-15",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Connection and layout proximity",
+    "relatedTopics": [
+      "t10"
+    ],
+    "prompt": "An edge in this synthetic network means a direct collaboration. A and B are visually close, but only A and C are connected. Which reading respects both the diagram and its stated semantics?",
+    "explanation": "Connection supplies an explicit relationship cue. Proximity may compete with that cue, so layouts and legends should avoid suggesting unsupported ties.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 105: connection",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_240"
+      },
+      {
+        "label": "SI 649 W11, slide 12: layout distance",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p11"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Collaboration layout",
+      "nodes": [
+        {
+          "id": "A",
+          "label": "A",
+          "x": 20,
+          "y": 45
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "x": 27,
+          "y": 60
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "x": 82,
+          "y": 45
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "C"
+        }
+      ],
+      "note": "Synthetic network. The edge means direct collaboration; coordinates are layout choices."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "A and C have a direct collaboration; A and B's closeness alone does not establish one.",
+        "explanation": "The edge carries the relationship, while screen proximity is only layout."
+      },
+      {
+        "id": "b",
+        "text": "A and B collaborate because they are the nearest pair.",
+        "explanation": "That confuses a proximity cue with an encoded edge."
+      },
+      {
+        "id": "c",
+        "text": "A and C cannot collaborate because they are far apart.",
+        "explanation": "A long edge still represents the stated direct relationship."
+      },
+      {
+        "id": "d",
+        "text": "A must collaborate with both B and C because it is in the same image.",
+        "explanation": "A shared image is not an edge definition."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t05-16",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Continuity and trajectory reading",
+    "relatedTopics": [
+      "t11"
+    ],
+    "prompt": "In the crossing trajectories, a reader tends to continue following a smooth path through the crossing. Which perceptual principle most directly explains that tendency?",
+    "explanation": "Continuity supports tracing, but it does not replace persistent identity cues such as direct labels when paths cross.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 107: continuity",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_205"
+      }
+    ],
+    "stimulus": {
+      "kind": "lines",
+      "title": "Crossing trajectories",
+      "xLabel": "Elapsed time (minutes)",
+      "yLabel": "Position (meters)",
+      "series": [
+        {
+          "name": "P",
+          "values": [
+            {
+              "x": 0,
+              "y": 2
+            },
+            {
+              "x": 1,
+              "y": 4
+            },
+            {
+              "x": 2,
+              "y": 6
+            },
+            {
+              "x": 3,
+              "y": 8
+            }
+          ]
+        },
+        {
+          "name": "Q",
+          "values": [
+            {
+              "x": 0,
+              "y": 8
+            },
+            {
+              "x": 1,
+              "y": 6
+            },
+            {
+              "x": 2,
+              "y": 4
+            },
+            {
+              "x": 3,
+              "y": 2
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic trajectories. P and Q identify the same entities throughout the interval."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Enclosure.",
+        "explanation": "There is no enclosing boundary defining either trajectory."
+      },
+      {
+        "id": "b",
+        "text": "Weber's law.",
+        "explanation": "A just-noticeable difference does not explain path continuation."
+      },
+      {
+        "id": "c",
+        "text": "Continuity.",
+        "explanation": "Smooth continuation helps a reader follow a path through an intersection."
+      },
+      {
+        "id": "d",
+        "text": "Categorical discriminability.",
+        "explanation": "Distinguishing categories can help, but the prompt specifically describes smooth path following."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t05-17",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Enclosure and implied relationships",
+    "relatedTopics": [],
+    "prompt": "A dashboard surrounds three unrelated metrics with one shaded rounded panel while placing a closely related fourth metric outside it. What is the clearest perceptual risk?",
+    "explanation": "Grouping cues should reinforce the intended conceptual organization. Boundaries can be useful, but conflicting boundaries increase the reader's interpretive work.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 103: enclosure",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_33"
+      },
+      {
+        "label": "SI 649 W6, slide 104: enclosure examples",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_224"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rounded panels always make numerical reading impossible.",
+        "explanation": "The issue is misleading grouping, not an unconditional ban on rounded panels."
+      },
+      {
+        "id": "b",
+        "text": "The boundary may imply a group that conflicts with the metrics' analytical relationship.",
+        "explanation": "Enclosure can strongly communicate membership independently of the data."
+      },
+      {
+        "id": "c",
+        "text": "Enclosure only matters when every metric has the same value.",
+        "explanation": "Grouping does not require equality of values."
+      },
+      {
+        "id": "d",
+        "text": "A title elsewhere automatically cancels all boundary cues.",
+        "explanation": "Text may clarify a design, but it does not automatically erase the grouping signal."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t05-18",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Conditional channel capacity",
+    "relatedTopics": [
+      "t06"
+    ],
+    "prompt": "A designer defends forty subtly different category colors by saying that every RGB code is distinct. Which response best applies discriminability?",
+    "explanation": "Check the actual display, mark size, background, and audience. A technically large color space is not evidence that a large category palette can be decoded efficiently.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 85: discriminability",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_31"
+      },
+      {
+        "label": "SI 649 W7, slide 19: color limits",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p10"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exactly seven colors are readable for every viewer at every size.",
+        "explanation": "The course guide treats such counts as cautions, not universal biological maxima."
+      },
+      {
+        "id": "b",
+        "text": "Switching the category names to numbers will make the hues more separable.",
+        "explanation": "Renaming categories does not alter their visual discriminability."
+      },
+      {
+        "id": "c",
+        "text": "A longer legend makes every subtle color difference visible.",
+        "explanation": "A legend cannot by itself overcome poorly distinguishable marks."
+      },
+      {
+        "id": "d",
+        "text": "Distinct codes do not guarantee distinct appearances; use fewer simultaneous categories, labels, or faceting as the task permits.",
+        "explanation": "Usable channel capacity depends on perception and context, not the number of representable codes."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t05-19",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Relative discrimination thresholds",
+    "relatedTopics": [],
+    "prompt": "Assume Weber's law applies here with k = 0.08, and treat a positive change at least as large as kI as meeting the illustrative threshold. Which rows meet it?",
+    "explanation": "The threshold is proportional to the baseline. This exercise uses a hypothetical constant and does not predict a guaranteed response for any individual.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 93: Weber's law",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_578"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Illustrative discrimination trials",
+      "columns": [
+        "Trial",
+        "Initial intensity I (arbitrary units)",
+        "Positive change ΔI (same units)"
+      ],
+      "rows": [
+        [
+          "A",
+          40,
+          4
+        ],
+        [
+          "B",
+          100,
+          6
+        ],
+        [
+          "C",
+          200,
+          20
+        ]
+      ],
+      "note": "Synthetic values and assumed Weber fraction; these are not measured human thresholds."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "A only.",
+        "explanation": "C also exceeds the assumed proportional threshold."
+      },
+      {
+        "id": "b",
+        "text": "A and C only.",
+        "explanation": "A has 4/40 = 0.10 and C has 20/200 = 0.10, while B has 6/100 = 0.06."
+      },
+      {
+        "id": "c",
+        "text": "B and C only.",
+        "explanation": "B has the smallest proportional change and falls below 0.08."
+      },
+      {
+        "id": "d",
+        "text": "All three rows.",
+        "explanation": "A larger absolute change is not sufficient when its starting intensity is also larger."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t05-20",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Magnitude compression calculation",
+    "relatedTopics": [],
+    "prompt": "Two marks have physical areas 25 and 100 square units. Under S = k I^0.7 with the same k, approximately how many times as large is the second mark's perceived magnitude?",
+    "explanation": "The scaling constant cancels in the ratio. The model predicts compressed perception of the fourfold area increase; it is an illustrative approximation.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 20: power-law exponent",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_62"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "2.64 times.",
+        "explanation": "The physical ratio is 100/25 = 4, and 4^0.7 is approximately 2.64."
+      },
+      {
+        "id": "b",
+        "text": "4 times.",
+        "explanation": "That treats the relationship as linear and ignores the exponent."
+      },
+      {
+        "id": "c",
+        "text": "16 times.",
+        "explanation": "That squares the physical area ratio instead of applying the stated response model."
+      },
+      {
+        "id": "d",
+        "text": "0.7 times.",
+        "explanation": "The exponent is not itself the ratio of perceived magnitudes."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t05-21",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Common alignment and relative judgments",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "The horizontal bars show two similar values on a common scale. Why would moving each bar to a different unmarked horizontal origin usually weaken this comparison?",
+    "explanation": "A common frame or baseline supports relative judgment. The perceptual benefit is distinct from merely preserving the correct stored values.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 17: perceptual ranking",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.g3fae215a692_1_128"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "stimulus": {
+      "kind": "bars",
+      "title": "Two measured lengths",
+      "xLabel": "Measured length (mm)",
+      "yLabel": "Sample",
+      "values": [
+        {
+          "label": "A",
+          "value": 72
+        },
+        {
+          "label": "B",
+          "value": 80
+        }
+      ],
+      "baseline": 0,
+      "domainMax": 100,
+      "note": "Synthetic measurements. The question compares this shared origin with a hypothetical unaligned display."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "It changes the underlying numerical difference from 8 to 16.",
+        "explanation": "Moving a mark does not change the underlying data."
+      },
+      {
+        "id": "b",
+        "text": "It converts quantitative values into category identities.",
+        "explanation": "The attribute remains quantitative even if the display is less effective."
+      },
+      {
+        "id": "c",
+        "text": "It makes the longer bar mathematically shorter.",
+        "explanation": "The lengths can remain unchanged while their comparison becomes harder."
+      },
+      {
+        "id": "d",
+        "text": "It removes the shared positional reference that makes the small difference easier to judge.",
+        "explanation": "Viewers would need to compare floating lengths rather than aligned endpoints."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t05-22",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Selective salience",
+    "relatedTopics": [
+      "t13"
+    ],
+    "prompt": "A report should draw attention to one unusually delayed shipment while keeping the full distribution visible. Which treatment best preserves a distinctive visual signal?",
+    "explanation": "A highlight's effectiveness depends on its surroundings. Reserve salient features for the task-relevant item and retain enough context to judge why it matters.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 67: pop-out",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1177"
+      },
+      {
+        "label": "SI 649 W7, slide 25: highlight semantics",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W12, slide 6: focusing attention for communication",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1154"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Give every shipment a different vivid accent of equal strength.",
+        "explanation": "Many competing accents reduce the target's distinctiveness."
+      },
+      {
+        "id": "b",
+        "text": "Hide every shipment except the delayed one.",
+        "explanation": "This removes the distribution needed for context."
+      },
+      {
+        "id": "c",
+        "text": "Use one accent for the shipment and quieter styling for the remaining marks.",
+        "explanation": "Selective contrast makes the intended target stand out against its context."
+      },
+      {
+        "id": "d",
+        "text": "Animate every shipment continuously.",
+        "explanation": "Competing motion can overwhelm attention instead of prioritizing the intended target."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t05-23",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Preserving identity across interaction",
+    "relatedTopics": [
+      "t09",
+      "t10"
+    ],
+    "prompt": "A network dashboard recomputes all node positions after every filter action. Users then struggle to relocate a node they were inspecting. Explain two perceptual costs and propose two complementary remedies.",
+    "explanation": "Visual stability and persistent state support different parts of the task: relocating the item and remembering what changed.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 42: processing and memory",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_192"
+      },
+      {
+        "label": "SI 649 W6, slide 67: target finding",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1177"
+      },
+      {
+        "label": "SI 649 W11, slide 12: stable node positions",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p11"
+      },
+      {
+        "label": "SI 649 W10, slide 9: persistent selection",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p8"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Moving all nodes destroys familiar spatial references and forces a new search. It also makes before-and-after comparison depend on memory of a transient arrangement. Preserve positions for surviving nodes where practical, and keep the selected node labeled or highlighted with a persistent detail panel or overview. A transition may help tracking, but should not be the only record of the previous state.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains that rearrangement breaks spatial references or requires repeated visual search.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains the memory burden of comparing transient layouts.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes stable positions or a persistent overview for orientation.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes persistent selection, labels, details, or a comparable external record.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t05-24",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Weber thresholds and design interpretation",
+    "relatedTopics": [],
+    "prompt": "Use the assumed Weber fraction k = 0.06 to calculate the threshold ΔI at each starting intensity in the table. Explain why adding 9 units to every mark would not give an equally detectable change, and state one limitation of this calculation.",
+    "explanation": "Equal absolute increments do not imply equal proportional differences. A threshold model is useful for reasoning, but it is not a substitute for testing the intended display.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 87: just-noticeable difference",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_0"
+      },
+      {
+        "label": "SI 649 W6, slide 93: Weber's law",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_578"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Starting intensities",
+      "columns": [
+        "Mark",
+        "I (arbitrary intensity units)"
+      ],
+      "rows": [
+        [
+          "Low",
+          50
+        ],
+        [
+          "Middle",
+          150
+        ],
+        [
+          "High",
+          300
+        ]
+      ],
+      "note": "Synthetic intensities. Assume k = 0.06 and that a change at least kI meets the illustrative threshold."
+    },
+    "type": "written",
+    "modelAnswer": "The thresholds are 3, 9, and 18 units for starting intensities 50, 150, and 300. A 9-unit increase is 18%, 6%, and 3%, respectively: it exceeds the first threshold, meets the second, and falls below the third under the stated threshold convention. The fraction is assumed for teaching; real performance depends on the channel, observer, and viewing conditions and need not obey the model over every range.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Calculates thresholds of 3, 9, and 18 units correctly.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Explains the differing detectability of a 9-unit change using relative changes or threshold comparisons.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "States that the hypothetical fraction or operating range limits real-world generalization.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t05-25",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Perceptual grouping and attribute semantics",
+    "relatedTopics": [
+      "t02",
+      "t04"
+    ],
+    "prompt": "A hospital dashboard uses nearly identical gray fills for six department names and large, medium, and small icons to indicate three urgency levels. Readers mainly need to locate high urgency cases, then identify their departments. Critique the two encodings and propose a task-aware revision.",
+    "explanation": "Channel choice must satisfy attribute semantics, perceptual capacity, and task priority together. Alternative designs earn credit if they address all three.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 11: expressiveness and effectiveness",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h60069b3f64b7903c_0_26"
+      },
+      {
+        "label": "SI 649 W6, slide 83: size interference",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1328"
+      },
+      {
+        "label": "SI 649 W7, slide 24: redundant cues",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p13"
+      },
+      {
+        "label": "SI 649 W7, slide 25: selective highlights",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p15"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "The gray department fills may be difficult to discriminate and suggest an order that the names do not have. Icon size can convey urgency order, but very small icons may obscure category cues or labels. Use readable marks with distinct department cues or direct labels, while reserving a salient, redundantly labeled treatment for high urgency. Keep urgency order explicit and ensure the urgent subset is easy to find without losing department identity.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies department names as unordered and diagnoses the gray-fill distinction or implied-order problem.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Recognizes size's ordered meaning and a small-mark readability risk.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes a clear selective cue for high urgency with a label or other redundant cue.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Preserves readable department identity through distinct categories, labels, or grouping.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t05-26",
+    "topic": "t05",
+    "difficulty": "intermediate",
+    "concept": "Five channel criteria in diagnosis",
+    "relatedTopics": [],
+    "prompt": "A chart's symbols are easy to find and distinguish, but readers consistently overestimate the largest symbol's value. Identify the criterion most directly implicated. Then distinguish that criterion from separability and grouping using this case.",
+    "explanation": "Accuracy, discriminability, separability, pop-out, and grouping are distinct diagnostic questions. A design can succeed on some and fail on another.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 13: accuracy",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_9"
+      },
+      {
+        "label": "SI 649 W6, slide 79: separability",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1316"
+      },
+      {
+        "label": "SI 649 W6, slide 85: discriminability",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_31"
+      },
+      {
+        "label": "SI 649 W6, slide 101: grouping",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_39"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Accuracy is most directly implicated because readers' magnitude judgments deviate from the actual values. Discriminability and target finding may still be good. Separability asks whether an encoded property can be read independently of another property, such as whether hue remains readable across symbol sizes. Grouping asks which symbols appear to belong together, such as those sharing a shape or an enclosure; neither criterion alone establishes accurate magnitude estimates.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies accuracy and links it to deviation from true magnitude.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Recognizes that successful distinction or target finding does not guarantee accurate estimates.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Defines separability with an independent-reading example.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Defines grouping with a membership cue example.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t05-27",
+    "topic": "t05",
+    "difficulty": "difficult",
+    "concept": "Spatial channels are not independent resources",
+    "relatedTopics": [
+      "t08"
+    ],
+    "prompt": "A scatterplot already uses x for age and y for income. A designer proposes encoding membership in a third, unrelated group solely by moving same-group points close together while preserving every x and y value exactly. What is the problem?",
+    "explanation": "A visual channel can be constrained by other channels. Use hue, labels, faceting, or a different view for the unrelated grouping instead of claiming independent control of proximity.",
+    "sources": [
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      },
+      {
+        "label": "SI 649 W9, slide 12: additional channels",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p7"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "A scatterplot cannot encode more than two attributes under any circumstances.",
+        "explanation": "Other channels or coordinated views can convey additional attributes."
+      },
+      {
+        "id": "b",
+        "text": "Age and income must be converted to categories before they can share a chart.",
+        "explanation": "Quantitative attributes can already use position."
+      },
+      {
+        "id": "c",
+        "text": "Proximity is already determined by the two position encodings, so it cannot be reassigned independently.",
+        "explanation": "A point's x and y coordinates jointly constrain its distances to other points."
+      },
+      {
+        "id": "d",
+        "text": "Keeping x and y fixed guarantees that arbitrary groups will be spatially compact.",
+        "explanation": "Unrelated groups need not cluster in the existing coordinates."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t05-28",
+    "topic": "t05",
+    "difficulty": "difficult",
+    "concept": "Geometry and perceived area",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "A designer doubles a circular symbol's radius and says its physical area and perceived magnitude both doubled. Assume S = k A^0.7, with A the physical area and fixed k. Which correction follows?",
+    "explanation": "Separate the data-to-geometry mapping from the geometry-to-perception model. A radius multiplier is not an area multiplier.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 18: quantity estimation",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_51"
+      },
+      {
+        "label": "SI 649 W6, slide 20: corrected power law",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_62"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Physical area doubles, while perceived magnitude grows by about 1.62.",
+        "explanation": "This would follow from doubling area, not doubling radius."
+      },
+      {
+        "id": "b",
+        "text": "Physical area quadruples, and the model requires perceived magnitude to quadruple.",
+        "explanation": "That ignores the sublinear exponent."
+      },
+      {
+        "id": "c",
+        "text": "Physical area grows by about 2.64, while perceived magnitude quadruples.",
+        "explanation": "This reverses the geometric and perceptual quantities."
+      },
+      {
+        "id": "d",
+        "text": "Physical area quadruples, while the model predicts a perceived magnitude ratio of about 2.64.",
+        "explanation": "Area is proportional to radius squared, then the sensation ratio is 4^0.7."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t05-29",
+    "topic": "t05",
+    "difficulty": "difficult",
+    "concept": "Limits of conjunction generalizations",
+    "relatedTopics": [],
+    "prompt": "A reviewer says, 'Every target defined by two features must always be found serially.' Which response best reflects the course material?",
+    "explanation": "Use conjunction search as a design caution rather than a universal theorem. Performance depends on the feature combination and the target's contrast with distractors.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 76: most conjunctions",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_336"
+      },
+      {
+        "label": "SI 649 W6, slide 77: exceptions",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_374"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "The statement is correct because two features always take exactly twice as long as one.",
+        "explanation": "Neither an absolute serial rule nor an exact doubling follows."
+      },
+      {
+        "id": "b",
+        "text": "Many conjunctions demand more attentive search, but some feature combinations can support efficient detection.",
+        "explanation": "The lecture explicitly notes exceptions such as some spatial and motion combinations."
+      },
+      {
+        "id": "c",
+        "text": "The statement is false because combining any two salient features guarantees pop-out.",
+        "explanation": "Salience of individual features does not guarantee salience of their conjunction."
+      },
+      {
+        "id": "d",
+        "text": "Only hue can ever support efficient detection.",
+        "explanation": "Shape, orientation, motion, and other features can also support rapid detection under suitable conditions."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t05-30",
+    "topic": "t05",
+    "difficulty": "difficult",
+    "concept": "Speed and accuracy are separate outcomes",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "In the synthetic pilot, participants answer the same magnitude-comparison task with two designs. Which interpretation avoids confusing speed with accuracy?",
+    "explanation": "Perceptual effectiveness can involve more than one outcome. A pilot summary without variability also cannot establish the reliability or size of a population effect.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 13: accuracy",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_9"
+      },
+      {
+        "label": "SI 649 W8, slide 10: task-based evidence",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W8, slide 28: controlled comparisons",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W8, slide 30: accuracy and completion time",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p18"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Magnitude-comparison pilot",
+      "columns": [
+        "Design",
+        "Mean completion time (seconds)",
+        "Correct responses (%)"
+      ],
+      "rows": [
+        [
+          "P",
+          4,
+          68
+        ],
+        [
+          "Q",
+          7,
+          94
+        ]
+      ],
+      "note": "Synthetic results for equal sets of comparison tasks. Participant counts and variability are not provided."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Design P is faster on average but less accurate in this sample; the preferred design depends on the task's error cost.",
+        "explanation": "The summaries show a tradeoff rather than a single unconditional winner."
+      },
+      {
+        "id": "b",
+        "text": "Design P is more accurate because it has the lower mean completion time.",
+        "explanation": "Completion time is not an accuracy measure."
+      },
+      {
+        "id": "c",
+        "text": "Design Q is better for every possible visualization task.",
+        "explanation": "The observed task and summary do not establish universal superiority."
+      },
+      {
+        "id": "d",
+        "text": "Both designs are equally effective because their scores are numerical.",
+        "explanation": "Different measures capture different aspects of performance."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t05-31",
+    "topic": "t05",
+    "difficulty": "difficult",
+    "concept": "When integral channels can fit a task",
+    "relatedTopics": [
+      "t04",
+      "t08"
+    ],
+    "prompt": "A glyph's width and height are intentionally combined to depict one of three overall shapes: narrow, round, or wide. Users only need to recognize these shape categories. Is integrality necessarily a defect here?",
+    "explanation": "Integrality is a problem when readers must independently recover components. It can be appropriate when the intended information is the combined appearance.",
+    "sources": [
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      },
+      {
+        "label": "SI 649 W9, slide 30: glyphs",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p13"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes. Every use of two geometric dimensions violates expressiveness.",
+        "explanation": "Geometric dimensions can jointly form one intended symbol or category."
+      },
+      {
+        "id": "b",
+        "text": "No, because width and height become fully separable when categories are named.",
+        "explanation": "Naming categories does not change the channels' perceptual interaction."
+      },
+      {
+        "id": "c",
+        "text": "Yes, unless the glyph also shows exact width and height numerically.",
+        "explanation": "Exact component values are not required by the stated category-recognition task."
+      },
+      {
+        "id": "d",
+        "text": "No. A holistic shape can fit a task that asks for a combined category rather than separate width and height values.",
+        "explanation": "The encoding's intended unit of meaning matches the fused percept."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t05-32",
+    "topic": "t05",
+    "difficulty": "difficult",
+    "concept": "Isolating a perceptual design change",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "To test whether a single distinctive accent speeds target finding, a designer compares an accented 20-item view with an unaccented 200-item view. What most directly weakens the causal interpretation?",
+    "explanation": "Compare matched displays that vary the intended factor and account for order or practice effects. Record both time and errors so faster guesses are not mistaken for improvement.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 69: distractor count",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1184"
+      },
+      {
+        "label": "SI 649 W6, slide 74: search burden",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1190"
+      },
+      {
+        "label": "SI 649 W8, slide 10: encoding tests",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W8, slide 28: controlled comparisons",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W8, slide 30: accuracy and completion time",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p18"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Response time can never be measured for a visual search task.",
+        "explanation": "Search time is a relevant outcome when the task and timing are defined."
+      },
+      {
+        "id": "b",
+        "text": "Accent use and item count change together, so the result cannot isolate the accent's contribution.",
+        "explanation": "Display density can itself change the search burden."
+      },
+      {
+        "id": "c",
+        "text": "The study must use animation to test a perceptual hypothesis.",
+        "explanation": "Animation is not required and would add another design change."
+      },
+      {
+        "id": "d",
+        "text": "Testing people is unnecessary because the RGB values can be inspected.",
+        "explanation": "Correct implementation does not establish perceptual performance."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t05-33",
+    "topic": "t05",
+    "difficulty": "difficult",
+    "concept": "Competing grouping cues in a network",
+    "relatedTopics": [
+      "t10"
+    ],
+    "prompt": "The network uses layout proximity and explicit edges. Identify one plausible but unsupported grouping inference, state the direct relationships the data actually specify, and propose a layout or annotation change that clarifies the difference.",
+    "explanation": "Perceptual cues can disagree. A useful critique identifies the mechanism and repairs the presentation while preserving the data.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 99: proximity",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_45"
+      },
+      {
+        "label": "SI 649 W6, slide 105: connection",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_240"
+      },
+      {
+        "label": "SI 649 W11, slide 12: arbitrary layout distance",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p11"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Two close pairs with cross-pair links",
+      "nodes": [
+        {
+          "id": "A",
+          "label": "A",
+          "x": 18,
+          "y": 42
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "x": 23,
+          "y": 58
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "x": 78,
+          "y": 42
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "x": 83,
+          "y": 58
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "C"
+        },
+        {
+          "from": "B",
+          "to": "D"
+        }
+      ],
+      "note": "Synthetic network. Edges denote direct collaboration; node coordinates are arbitrary layout positions."
+    },
+    "type": "written",
+    "modelAnswer": "The close pairs A/B and C/D may look like collaboration groups, but closeness is not the edge definition. The diagram specifies only direct links A-C and B-D. Move connected pairs nearer if layout freedom permits, or clearly label the edge meaning and explain that layout proximity is arbitrary. Preserve the two actual edges; do not add A-B or C-D merely to agree with the visual clusters.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies a proximity-based inference such as an A/B or C/D relationship.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Correctly identifies A-C and B-D as the only specified direct links.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes a layout or annotation change that separates layout from edge meaning.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Preserves the graph data rather than inventing or removing relationships to fit the appearance.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t05-34",
+    "topic": "t05",
+    "difficulty": "difficult",
+    "concept": "Auditing apparent inequality",
+    "relatedTopics": [
+      "t06",
+      "t07"
+    ],
+    "prompt": "Two marks have the same encoded value and RGB fill, yet viewers judge one as darker. They sit on different backgrounds. A developer proposes changing the underlying data value until the marks look equal. Explain why that is inappropriate and give a better two-part response.",
+    "explanation": "Data correctness and perceptual comparability are different requirements. Address the presentation without falsifying the measurements.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 27: active perception",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_72"
+      },
+      {
+        "label": "SI 649 W7, slide 21: context",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W7, slide 26: design checks",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W8, slide 10: appropriate evidence",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Changing the data would break fidelity to the recorded values in order to compensate for a contextual perception effect. First, verify the data-to-color mapping and compare the marks with consistent surrounding backgrounds or shared framing. Second, supply direct values or an aligned-position comparison when equality matters, and test the revised display under the intended viewing conditions. A legend alone does not eliminate the surround effect.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Rejects altering correct data to compensate for appearance.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Identifies background context as a plausible cause despite equal RGB values.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes a contextual fix such as consistent surrounds or shared framing while preserving the correct data-to-color mapping.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Adds a direct comparison aid and/or a viewing-condition check with a clear purpose.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t05-35",
+    "topic": "t05",
+    "difficulty": "difficult",
+    "concept": "Simultaneous versus transient time comparison",
+    "relatedTopics": [
+      "t09",
+      "t11"
+    ],
+    "prompt": "A proposed animation would replace the chart below with a single frame per day, showing only that day's values before advancing. Users must compare both series' peaks and their timing. Explain what the existing chart lets them read, why the animation could make that task harder, and one way to preserve useful animation while reducing the problem.",
+    "explanation": "Animation may help show change, but a temporal comparison task often benefits from a stable external record of previous states.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 42: processing stages",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_192"
+      },
+      {
+        "label": "SI 649 W6, slide 43: transient store",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_211"
+      },
+      {
+        "label": "SI 649 W9, slide 15: small multiples",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W10, slide 10: persistent detail",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p9"
+      }
+    ],
+    "stimulus": {
+      "kind": "lines",
+      "title": "Two series over five days",
+      "xLabel": "Day after study start",
+      "yLabel": "Measured score (units)",
+      "series": [
+        {
+          "name": "P",
+          "values": [
+            {
+              "x": 1,
+              "y": 3
+            },
+            {
+              "x": 2,
+              "y": 9
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 4
+            },
+            {
+              "x": 5,
+              "y": 3
+            }
+          ]
+        },
+        {
+          "name": "Q",
+          "values": [
+            {
+              "x": 1,
+              "y": 2
+            },
+            {
+              "x": 2,
+              "y": 3
+            },
+            {
+              "x": 3,
+              "y": 5
+            },
+            {
+              "x": 4,
+              "y": 8
+            },
+            {
+              "x": 5,
+              "y": 4
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic measurements. Day numbering begins at 1; all scores use the same units."
+    },
+    "type": "written",
+    "modelAnswer": "P peaks at 9 on day 2 and Q peaks at 8 on day 4, so P's peak is one unit higher and two days earlier. The current chart externalizes both trajectories on a common scale. Single-day replacement frames require remembering previous values and peak times while tracking the current frame. Keep a persistent trajectory or small-multiple overview beside the animation, or allow paused frames to be pinned for comparison.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Correctly identifies both peaks and days, or states that P's peak is one unit higher and two days earlier than Q's.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains the common-scale simultaneous comparison available in the current chart.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains the memory cost of replacing rather than retaining previous frames.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes persistent context, pinned frames, or an equivalent memory-reducing design.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t05-36",
+    "topic": "t05",
+    "difficulty": "difficult",
+    "concept": "Inverting a power-law model",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "Under the illustrative model S = k A^0.7, what physical area ratio would make one symbol's perceived magnitude twice another's? Show the calculation. Explain why applying that ratio to data values in an ordinary proportional-area chart without disclosure could be misleading.",
+    "explanation": "A psychophysical response model is not automatic permission to alter geometric data mappings. Separating model assumptions from encoding semantics prevents a plausible calculation from becoming a misleading chart.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 20: corrected power law",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_62"
+      },
+      {
+        "label": "SI 649 W6, slide 12: expressiveness",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_0"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "With fixed k, 2 = (A2/A1)^0.7, so A2/A1 = 2^(1/0.7), approximately 2.69. This is larger than the ratio 2 required for a proportional-area encoding of a doubled data value. Silently substituting the perceptual-compensation ratio would make the physical areas cease to be proportional to the data. The exponent is an empirical approximation, so the transformation also does not guarantee a doubled sensation for every viewer. Prefer clear proportional encoding with labels or aligned position for precise comparison.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Sets up the ratio equation with fixed k and solves using exponent 1/0.7.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Obtains approximately 2.69 for the physical area ratio.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains that this changes a standard proportional-area data mapping and requires disclosure.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "States the model's limited universality or offers a precise comparison alternative.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t05-37",
+    "topic": "t05",
+    "difficulty": "challenge",
+    "concept": "Combining discrimination and magnitude models",
+    "relatedTopics": [],
+    "prompt": "A hypothetical display starts at intensity 100 and adds levels, each exactly 10% above the previous level, until the next would exceed 160. Count the starting value as a level. Also assume S = k I^0.7 with fixed k. Which pair gives the number of levels and the approximate perceived ratio of the last included level to the first?",
+    "explanation": "The included intensities are 100, 110, 121, 133.1, and 146.41; 161.051 exceeds the limit. Thus five levels fit. The predicted sensation ratio is (146.41/100)^0.7 = 1.1^2.8, approximately 1.31. Relative discrimination spacing and perceived magnitude are different models.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 93: Weber's law",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_578"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      },
+      {
+        "label": "SI 649 W6, slide 20: corrected power law",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_62"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Five levels; perceived ratio about 1.31.",
+        "explanation": "Five multiplicatively spaced levels fit, and applying the 0.7 exponent compresses the endpoint intensity ratio."
+      },
+      {
+        "id": "b",
+        "text": "Five levels; perceived ratio about 1.46.",
+        "explanation": "The level count is right, but 1.4641 is the physical ratio before applying the perceptual exponent."
+      },
+      {
+        "id": "c",
+        "text": "Seven levels; perceived ratio about 1.39.",
+        "explanation": "Seven assumes fixed increments of 10. The stated increments grow with the current intensity."
+      },
+      {
+        "id": "d",
+        "text": "Six levels; perceived ratio about 1.40.",
+        "explanation": "The sixth level is 161.051 and exceeds 160, so it must be excluded."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t05-38",
+    "topic": "t05",
+    "difficulty": "challenge",
+    "concept": "Combining perceptual constraints",
+    "relatedTopics": [
+      "t04",
+      "t06"
+    ],
+    "prompt": "A compact dashboard must let readers compare small numerical differences and locate any flagged record. Some readers cannot reliably distinguish the category hues. Which design most directly satisfies both tasks without depending on hue alone?",
+    "explanation": "Combining strengths is more defensible than expecting one salient channel to support precision, identity, and access simultaneously. The proposed flag shape is a design recommendation, not a feature required from this question's renderer.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 13: accuracy",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_9"
+      },
+      {
+        "label": "SI 649 W6, slide 83: size interference",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1328"
+      },
+      {
+        "label": "SI 649 W7, slide 24: redundant cues",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p13"
+      },
+      {
+        "label": "SI 649 W7, slide 25: selective highlights",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p15"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "A continuous hue ramp for exact values and a second hue ramp for flags inside the same tiny mark.",
+        "explanation": "Two interfering hue meanings and tiny marks make decoding harder."
+      },
+      {
+        "id": "b",
+        "text": "Proportional areas for exact differences, with flag meaning only in a red-green legend.",
+        "explanation": "Area is less precise and hue-only flag decoding remains inaccessible to some readers."
+      },
+      {
+        "id": "c",
+        "text": "Aligned positions for values, plus a distinct labeled or shaped flag with sufficient contrast and readable mark size.",
+        "explanation": "It separates precise magnitude reading from target finding and adds a non-hue cue."
+      },
+      {
+        "id": "d",
+        "text": "A vivid animation on every record, with numbers available only while each mark flashes.",
+        "explanation": "Competing motion weakens selective attention and transient values increase memory demands."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t05-39",
+    "topic": "t05",
+    "difficulty": "challenge",
+    "concept": "Integrated perception critique",
+    "relatedTopics": [
+      "t08",
+      "t09"
+    ],
+    "prompt": "An analyst must find overdue projects and compare their budgets. A proposed dashboard represents budget by rectangle width, staff by rectangle height, and department by one of thirty similar hues. Overdue status is revealed only in a disappearing tooltip. Give three mechanism-based changes and explain how each supports the analyst's tasks.",
+    "explanation": "A complete critique links each design feature to an intended task and a perceptual mechanism. Several different layouts can earn full credit if they address all three bottlenecks.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 80: integrality",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1322"
+      },
+      {
+        "label": "SI 649 W6, slide 85: discriminability",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_31"
+      },
+      {
+        "label": "SI 649 W7, slide 19: category count",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W10, slide 11: tooltips require locating the target",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p10"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Use a common-scale position or bar length for budget so comparison is not entangled with rectangle height and apparent area; put staff in a separate view or clearly labeled secondary field. Make overdue status visible persistently with a selective, redundantly labeled highlight or a filter with visible state, because tooltips cannot guide a search for an unknown overdue item. Reduce the department decoding burden with labels, grouping, or small multiples instead of thirty subtle hues. Retain department and staff details where useful without letting them obscure the main comparison.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Diagnoses width-height fusion and proposes a more separable, precise budget comparison.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains why hidden transient status cannot efficiently guide target search.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes a persistent visible overdue cue or explicit filter state.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Diagnoses the many-hue discriminability problem and proposes labels, grouping, or faceting.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t05-40",
+    "topic": "t05",
+    "difficulty": "challenge",
+    "concept": "Testing search efficiency without overclaiming",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "The table contains synthetic pilot means for correct trials. Calculate the endpoint search-time slope for each design in ms per added distractor. Then propose a follow-up comparison that could test whether the cue in Design A makes search more efficient, and name one conclusion the pilot cannot support.",
+    "explanation": "Response-time trends offer evidence about search burden, but mechanism and generalizability need controlled comparisons. The endpoint slope is descriptive and does not assert a full response model.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 69: feature search",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1184"
+      },
+      {
+        "label": "SI 649 W6, slide 74: conjunction search",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1190"
+      },
+      {
+        "label": "SI 649 W8, slide 10: task-based evidence",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W8, slide 28: controlled comparisons",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W8, slide 30: accuracy and completion time",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p18"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Synthetic search pilot",
+      "columns": [
+        "Distractors",
+        "Design A mean time (ms)",
+        "Design B mean time (ms)"
+      ],
+      "rows": [
+        [
+          20,
+          250,
+          360
+        ],
+        [
+          50,
+          260,
+          540
+        ],
+        [
+          80,
+          270,
+          720
+        ]
+      ],
+      "note": "Synthetic correct-trial means. Accuracy rates, trial counts, and variability are not supplied."
+    },
+    "type": "written",
+    "modelAnswer": "Design A's endpoint slope is (270 - 250)/(80 - 20) = 1/3, about 0.33 ms per distractor. Design B's is (720 - 360)/60 = 6 ms per distractor. A follow-up should use the same tasks, item counts, target locations, and readable mark sizes while varying the cue, counterbalance order, and measure both time and errors with enough repeated trials to assess variability. The pilot is consistent with lower search burden for A, but does not prove a universal pop-out mechanism or constant search time at all densities.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Calculates both endpoint slopes correctly, including units.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Specifies a matched comparison that isolates cue use while controlling task and display differences.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Includes error measurement plus replication/variability or order/practice control.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Limits the inference rather than claiming universal pop-out or generalizing to all densities.",
+        "weight": 1
+      }
+    ]
+  }
+]

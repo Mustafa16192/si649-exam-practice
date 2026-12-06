@@ -1,0 +1,2160 @@
+[
+  {
+    "id": "t08-01",
+    "topic": "t08",
+    "difficulty": "foundation",
+    "concept": "Record count and dimensionality are distinct",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "Dataset A has 200,000 records with 3 attributes. Dataset B has 80 records with 50 attributes. Which comparison correctly separates the two representation challenges?",
+    "explanation": "Use n for records and p for attributes. Overplotting can arise with large n, while many possible relationships arise with large p.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 8",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p3"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "A is more likely to create dense marks; B creates many more attribute-comparison choices",
+        "explanation": "Large record count and large attribute count stress different parts of a visualization."
+      },
+      {
+        "id": "b",
+        "text": "A has more dimensions because it contains more records",
+        "explanation": "Dimensions refer to attributes here, not record count."
+      },
+      {
+        "id": "c",
+        "text": "B must be drawn in a 50-dimensional physical space",
+        "explanation": "High-dimensional data can be represented with multiple views, encodings or reduction."
+      },
+      {
+        "id": "d",
+        "text": "Both datasets have the same problem because only total cell count matters",
+        "explanation": "Record density and attribute relationships remain distinct even if tables have similar overall sizes."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t08-02",
+    "topic": "t08",
+    "difficulty": "foundation",
+    "concept": "Reading the unit of a multivariate scatterplot",
+    "relatedTopics": [
+      "t02",
+      "t04"
+    ],
+    "prompt": "In the displayed chart, each point corresponds to a single synthetic car listing. What can its horizontal and vertical positions tell you directly?",
+    "explanation": "A dataset may contain many attributes while a particular view exposes only a subset. Read the axis mappings rather than assuming every property is visible.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 9",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W9, slide 11",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p6"
+      }
+    ],
+    "stimulus": {
+      "kind": "scatter",
+      "title": "Four car listings",
+      "xLabel": "Weight (kg)",
+      "yLabel": "Fuel economy (MPG)",
+      "points": [
+        {
+          "x": 1000,
+          "y": 42,
+          "label": "J"
+        },
+        {
+          "x": 1250,
+          "y": 36,
+          "label": "K"
+        },
+        {
+          "x": 1500,
+          "y": 29,
+          "label": "L"
+        },
+        {
+          "x": 1800,
+          "y": 24,
+          "label": "M"
+        }
+      ],
+      "note": "Synthetic data. Each point represents one listing; MPG means miles per gallon."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its price and age",
+        "explanation": "Neither price nor age is encoded on these axes."
+      },
+      {
+        "id": "b",
+        "text": "Its weight and fuel economy",
+        "explanation": "The axes retain those original quantitative measurements."
+      },
+      {
+        "id": "c",
+        "text": "Its overall quality score and manufacturer",
+        "explanation": "The chart has no such score or category encoding."
+      },
+      {
+        "id": "d",
+        "text": "The average profile of every car in the dataset",
+        "explanation": "Each point is one record, not a group summary."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t08-03",
+    "topic": "t08",
+    "difficulty": "foundation",
+    "concept": "Meaning of per-attribute min-max normalization",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A heatmap scales each attribute independently using (x - minimum)/(maximum - minimum). An item's value is 1 in the weight column. What does this mean, assuming that column has nonzero range?",
+    "explanation": "Per-column normalization preserves relative position within each column's domain, not raw equality or a universal quality score.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 29",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p12"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "The item weighs one kilogram",
+        "explanation": "The value is dimensionless after normalization, not a raw measurement."
+      },
+      {
+        "id": "b",
+        "text": "The item has the best weight for every decision",
+        "explanation": "High weight has no automatic desirability meaning."
+      },
+      {
+        "id": "c",
+        "text": "The item has the highest observed weight in that normalization domain",
+        "explanation": "The maximum maps to one under this transformation."
+      },
+      {
+        "id": "d",
+        "text": "Its weight equals every attribute value that also maps to one",
+        "explanation": "Different columns can have different units and raw maxima."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t08-04",
+    "topic": "t08",
+    "difficulty": "foundation",
+    "concept": "Derived axes in PCA",
+    "relatedTopics": [],
+    "prompt": "A plot labels its axes PC1 and PC2. Which description is correct for a principal-component representation?",
+    "explanation": "A projection changes how records are positioned. Its derived axes do not retain the direct units and interpretation of a raw-variable scatterplot.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 41",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p20"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "PC1 must be the first original variable and PC2 the second",
+        "explanation": "Component axes combine variables rather than merely relabeling the first columns."
+      },
+      {
+        "id": "b",
+        "text": "Each point represents a variable rather than a record in every PCA plot",
+        "explanation": "In a score plot, each point can still represent a record; the stated axes do not force variable points."
+      },
+      {
+        "id": "c",
+        "text": "The axes give the probability that each record belongs to a class",
+        "explanation": "PCA coordinates are not automatically class probabilities."
+      },
+      {
+        "id": "d",
+        "text": "The axes are weighted linear combinations of the input attributes",
+        "explanation": "PCA changes the coordinate system; interpreting it requires knowing preprocessing and component weights."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t08-05",
+    "topic": "t08",
+    "difficulty": "foundation",
+    "concept": "Parallel-coordinate marks",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "In a standard parallel-coordinate view of a car table, what does one polyline represent?",
+    "explanation": "Follow a line across the axes to read one multivariate profile. Connections do not imply that the attributes form a time sequence.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 35",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p15"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "One car's values across the attribute axes",
+        "explanation": "The connected positions trace one record through multiple attributes."
+      },
+      {
+        "id": "b",
+        "text": "The mean of every car on every axis",
+        "explanation": "A polyline can encode a summary if explicitly designed so, but standard record-level parallel coordinates use one line per record."
+      },
+      {
+        "id": "c",
+        "text": "One attribute plotted against elapsed time",
+        "explanation": "The axes represent attributes, so the horizontal sequence is not inherently time."
+      },
+      {
+        "id": "d",
+        "text": "One pairwise correlation coefficient",
+        "explanation": "A line describes a record's profile; a correlation summarizes relationships across records."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t08-06",
+    "topic": "t08",
+    "difficulty": "foundation",
+    "concept": "Small multiples and comparability",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A designer makes one fuel-economy-versus-weight panel per vehicle category. The main task is to compare the same numeric values across categories. Which convention most directly supports that task?",
+    "explanation": "Repeated structure helps when the mapping also remains consistent. Independent scales may support local patterns, but they change the comparison task.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 15",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W9, slide 18",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p11"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use a different axis direction in every panel",
+        "explanation": "This forces the reader to relearn the mapping and can reverse apparent patterns."
+      },
+      {
+        "id": "b",
+        "text": "Use consistent scales, encodings, legends and panel order",
+        "explanation": "Shared conventions make equal positions and appearances comparable across panels."
+      },
+      {
+        "id": "c",
+        "text": "Normalize each panel secretly to fill its available space",
+        "explanation": "Undisclosed independent scales undermine direct cross-panel value comparison."
+      },
+      {
+        "id": "d",
+        "text": "Remove all category labels so the panels look more alike",
+        "explanation": "Readers need to know which category each panel represents."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t08-07",
+    "topic": "t08",
+    "difficulty": "foundation",
+    "concept": "Glyphs and unequal perceptual salience",
+    "relatedTopics": [
+      "t05"
+    ],
+    "prompt": "Why can a Chernoff-face display be risky when the task is to compare several numerical attributes precisely?",
+    "explanation": "Glyphs can compactly show profiles, but the mappings and their perceptual differences matter. Apparent facial similarity is not a guaranteed quantitative similarity metric.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 30",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p13"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "It cannot encode more than one attribute",
+        "explanation": "A glyph specifically uses multiple visual parts to encode several attributes."
+      },
+      {
+        "id": "b",
+        "text": "Every facial feature is perceived with exactly the same precision",
+        "explanation": "Different features have unequal perceptual salience and precision."
+      },
+      {
+        "id": "c",
+        "text": "Different facial features can dominate attention, and exact numerical comparisons are difficult",
+        "explanation": "Compact encoding does not guarantee equal weighting or accurate reading of each feature."
+      },
+      {
+        "id": "d",
+        "text": "Faces necessarily preserve every distance in the original data",
+        "explanation": "Glyph appearance is not a calibrated distance-preserving projection."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t08-08",
+    "topic": "t08",
+    "difficulty": "foundation",
+    "concept": "Record reduction versus feature selection",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "A team keeps only weight and fuel economy from a table that originally contained twelve attributes, retaining all rows. Which operation has it performed?",
+    "explanation": "Reducing records, selecting original attributes and projecting into new axes change different aspects of a dataset.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 39",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p18"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sampling records",
+        "explanation": "No records were removed."
+      },
+      {
+        "id": "b",
+        "text": "Aggregation over groups",
+        "explanation": "No rows were combined into summaries."
+      },
+      {
+        "id": "c",
+        "text": "Projection onto derived components",
+        "explanation": "The retained axes are original attributes, not combinations of several attributes."
+      },
+      {
+        "id": "d",
+        "text": "Feature selection",
+        "explanation": "The team selected a subset of the original attributes while retaining the records."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t08-09",
+    "topic": "t08",
+    "difficulty": "foundation",
+    "concept": "Choosing a view from a multivariate task",
+    "relatedTopics": [
+      "t03",
+      "t04"
+    ],
+    "prompt": "A table has price, mileage, age, fuel economy and manufacturer for each car. Recommend a starting view for (1) judging the price-mileage relationship and (2) comparing profiles across all four quantitative attributes. Explain each choice and one limitation of each.",
+    "explanation": "One table can support several questions. Use strong channels for the primary relationship and make the information omitted or transformed by the chosen view explicit.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 10",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p5"
+      },
+      {
+        "label": "SI 649 W9, slide 11",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p6"
+      },
+      {
+        "label": "SI 649 W9, slide 29",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W9, slide 35",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W9, slide 45",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p25"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "For the price-mileage relationship, use a scatterplot with those two variables on position axes; the other attributes are not directly shown unless added carefully. For multivariate profiles, use a heatmap or parallel-coordinate view with explicit units/scaling. A heatmap is imprecise for exact values and needs a clear normalization legend; parallel coordinates can become cluttered and depend on axis order. The choices follow the different tasks rather than simply the number of columns.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Chooses a scatterplot or relevant SPLOM cell with price and mileage on position axes for the pairwise task.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "States a limitation of that pairwise view, such as omitted attributes or density.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Chooses a defensible multi-attribute profile view and explains how it supports comparison.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "States a representation-specific limitation and identifies the need for clear scaling or mappings.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t08-10",
+    "topic": "t08",
+    "difficulty": "foundation",
+    "concept": "Normalization does not imply raw equality",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "For each attribute, apply min-max scaling to Listing R using the supplied minimum and maximum. Explain whether equal normalized results mean equal raw magnitudes or equal desirability for a buyer.",
+    "explanation": "A transformation changes the comparison being made. Per-column min-max values are comparable as relative positions, with the original units and task still needed for interpretation.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 29",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p12"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Normalization domains and one listing",
+      "columns": [
+        "Attribute",
+        "Minimum",
+        "Listing R",
+        "Maximum"
+      ],
+      "rows": [
+        [
+          "Price ($)",
+          10000,
+          15000,
+          20000
+        ],
+        [
+          "Fuel economy (MPG)",
+          20,
+          30,
+          40
+        ]
+      ],
+      "note": "Synthetic data. The listed extrema define the normalization domain for each attribute."
+    },
+    "type": "written",
+    "modelAnswer": "Price: (15000-10000)/(20000-10000) = 0.5. Fuel economy: (30-20)/(40-20) = 0.5. These equal normalized values locate R halfway between each column's minimum and maximum. They do not make dollars equal to MPG, nor do they imply equal desirability; higher fuel economy and higher price can have different meanings for a buyer.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Calculates normalized price as 0.5 using the stated price range.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Calculates normalized fuel economy as 0.5 using the stated MPG range.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains equality as the same relative position within separate attribute domains, not equal raw magnitude.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Separates normalized height from desirability using the attribute meanings.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t08-11",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "Growth of pairwise comparisons",
+    "relatedTopics": [],
+    "prompt": "A dataset contains 8 numerical attributes. How many unique unordered attribute pairs must a SPLOM cover, excluding each attribute paired with itself?",
+    "explanation": "A full matrix may contain mirrored cells and diagonal distributions. The number of unique unordered pairs is p(p-1)/2.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 13",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W9, slide 14",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p9"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "28",
+        "explanation": "Each of 8 attributes pairs with 7 others, and dividing by 2 removes reverse-order duplicates: 8×7/2 = 28."
+      },
+      {
+        "id": "b",
+        "text": "8",
+        "explanation": "That counts attributes rather than pairs."
+      },
+      {
+        "id": "c",
+        "text": "56",
+        "explanation": "This counts both A-B and B-A as different pairs."
+      },
+      {
+        "id": "d",
+        "text": "64",
+        "explanation": "This counts every cell of an 8×8 matrix, including repeated pairs and the diagonal."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t08-12",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "Reading multivariate threshold conjunctions",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A screening rule selects a row only if normalized MPG is at least 0.7, normalized weight is at most 0.4, and normalized price is at most 0.5. Which listing passes all three conditions?",
+    "explanation": "A conjunctive constraint requires every condition to hold. Read the exact cell values and the inclusive boundary wording.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 29",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W9, slide 46",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p26"
+      },
+      {
+        "label": "SI 649 W10, slide 18",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p17"
+      }
+    ],
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "Normalized listing profiles",
+      "columns": [
+        "MPG",
+        "Weight",
+        "Price"
+      ],
+      "rowLabels": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "values": [
+        [
+          0.8,
+          0.2,
+          0.7
+        ],
+        [
+          0.7,
+          0.4,
+          0.5
+        ],
+        [
+          0.6,
+          0.1,
+          0.4
+        ],
+        [
+          0.9,
+          0.6,
+          0.3
+        ]
+      ],
+      "legendLabel": "Per-attribute normalized value",
+      "note": "Synthetic normalized data. All four listings use the same fixed normalization domain within each attribute."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "P",
+        "explanation": "P meets the MPG and weight conditions but has normalized price 0.7, above the 0.5 limit."
+      },
+      {
+        "id": "b",
+        "text": "Q",
+        "explanation": "Q is exactly on all three inclusive boundaries and meets every condition."
+      },
+      {
+        "id": "c",
+        "text": "R",
+        "explanation": "R meets weight and price limits but has MPG 0.6, below 0.7."
+      },
+      {
+        "id": "d",
+        "text": "S",
+        "explanation": "S meets MPG and price limits but has weight 0.6, above 0.4."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t08-13",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "Radar shape is not an invariant score",
+    "relatedTopics": [],
+    "prompt": "A designer reorders the axes of a hypothetical radar chart without changing any values or scales. Its polygon changes shape and area. Which interpretation is defensible?",
+    "explanation": "Radar geometry depends on the arrangement and scaling of attributes. An overall score needs a separately justified definition.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 33",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p14"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "The item's underlying performance must have changed",
+        "explanation": "Only the arrangement changed; the original values stayed fixed."
+      },
+      {
+        "id": "b",
+        "text": "The larger new area proves that the item is better overall",
+        "explanation": "Radar area is affected by axis adjacency and is not an automatic quality score."
+      },
+      {
+        "id": "c",
+        "text": "Axis order affects the geometry, so area and shape need task-specific interpretation",
+        "explanation": "The display's geometry can change without any change in the data."
+      },
+      {
+        "id": "d",
+        "text": "Reordering axes is mathematically impossible in a radar chart",
+        "explanation": "The designer can reorder them; the question is what that does to interpretation."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t08-14",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "Prioritizing channels for multivariate data",
+    "relatedTopics": [
+      "t04",
+      "t05",
+      "t06"
+    ],
+    "prompt": "The primary task is to compare two quantitative attributes precisely, while keeping a small number of manufacturer categories visible and showing a third quantity approximately. Which mapping best matches the lecture's channel guidance?",
+    "explanation": "Encoding more attributes is possible but increases decoding effort. Allocate precision according to task importance and explain the additional mappings.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 12",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p7"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Manufacturer on x-position, both primary quantities on hue, and the third quantity hidden",
+        "explanation": "This removes the direct two-position quantitative comparison."
+      },
+      {
+        "id": "b",
+        "text": "All quantities on different nominal hues, with no legend",
+        "explanation": "Nominal hues do not provide precise magnitude readings, and the missing legend blocks interpretation."
+      },
+      {
+        "id": "c",
+        "text": "Both primary quantities on circle area, with x and y left arbitrary",
+        "explanation": "One area channel cannot independently provide a precise comparison of both quantities."
+      },
+      {
+        "id": "d",
+        "text": "Primary quantities on x and y, manufacturer by categorical hue, and the third quantity by area with a clear legend",
+        "explanation": "The strongest channels serve the primary pair, while weaker channels carry supporting information."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t08-15",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "Parallel-coordinate adjacency",
+    "relatedTopics": [],
+    "prompt": "A parallel-coordinate chart orders axes as price, age, mileage, fuel economy. An analyst wants to inspect crossings that directly compare price with mileage. What is the most relevant arrangement change?",
+    "explanation": "Axis order determines which pairwise relationships appear in directly connected segments. It does not change the underlying records.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 37",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p16"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Place price and mileage next to each other while retaining explicit scales",
+        "explanation": "Direct crossing patterns occur between adjacent axes, so adjacency exposes this pair."
+      },
+      {
+        "id": "b",
+        "text": "Alphabetize listing IDs in a separate legend",
+        "explanation": "Legend order does not change which attribute axes are adjacent."
+      },
+      {
+        "id": "c",
+        "text": "Delete the mileage axis so price is easier to see",
+        "explanation": "Removing mileage prevents a direct comparison of the desired pair."
+      },
+      {
+        "id": "d",
+        "text": "Interpret price-to-age crossings as if they were price-to-mileage crossings",
+        "explanation": "Those crossings concern different attributes and cannot be relabeled by interpretation."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t08-16",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "Axis reversal changes slope interpretation",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "In a hypothetical parallel-coordinate chart, price and mileage axes initially increase upward. The designer reverses only the mileage axis, so its larger values are now lower. Which statement remains correct?",
+    "explanation": "Do not read a parallel-coordinate slope as a data relationship without checking axis direction and scale. Reversing one mapping changes the picture rather than the measurements.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 37",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p16"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "The underlying price-mileage association necessarily changes sign",
+        "explanation": "Changing a display mapping does not change the data."
+      },
+      {
+        "id": "b",
+        "text": "The crossing and slope pattern changes visually, so it must be read using the new axis direction",
+        "explanation": "Axis direction is part of the encoding and affects the appearance of each segment."
+      },
+      {
+        "id": "c",
+        "text": "Every rising segment still means high price paired with high mileage",
+        "explanation": "The reversed axis changes what upper and lower positions mean."
+      },
+      {
+        "id": "d",
+        "text": "Reversal makes price and mileage share the same units",
+        "explanation": "Orientation does not change units."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t08-17",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "Inclusive and strict multivariate boundaries",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A buyer requires price ≤ $9,000, mileage < 80,000 miles, and age ≤ 8 years. Which listing in the table qualifies?",
+    "explanation": "All three requirements must hold. Inclusive price and age boundaries differ from the strict mileage boundary.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 46",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p26"
+      },
+      {
+        "label": "SI 649 W10, slide 8",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p7"
+      },
+      {
+        "label": "SI 649 W10, slide 18",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p17"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Boundary cases for a buyer",
+      "columns": [
+        "Listing",
+        "Price ($)",
+        "Mileage (miles)",
+        "Age (years)"
+      ],
+      "rows": [
+        [
+          "U",
+          9000,
+          80000,
+          8
+        ],
+        [
+          "V",
+          9001,
+          79000,
+          7
+        ],
+        [
+          "W",
+          9000,
+          79999,
+          8
+        ],
+        [
+          "X",
+          8500,
+          75000,
+          9
+        ]
+      ],
+      "note": "Synthetic listings with complete measurements. The prompt defines the buyer's constraints."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "U",
+        "explanation": "U's mileage equals 80,000, which fails the strict less-than condition."
+      },
+      {
+        "id": "b",
+        "text": "V",
+        "explanation": "V's price exceeds the inclusive $9,000 limit."
+      },
+      {
+        "id": "c",
+        "text": "W",
+        "explanation": "W meets the price and age boundaries exactly and has mileage below 80,000."
+      },
+      {
+        "id": "d",
+        "text": "X",
+        "explanation": "X's age is 9 years, above the 8-year limit."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t08-18",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "Designing under tooltip-only interaction",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A design brief allows only tooltips. Buyers must recognize which cars satisfy price, mileage and age limits directly from the initial view. Which proposal meets this constraint?",
+    "explanation": "Interaction constraints are design requirements. Essential comparisons must remain visible when interaction cannot reveal or select them.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 46",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p26"
+      },
+      {
+        "label": "SI 649 W9, slide 47",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.h7a42f33f40651c3d_1_1910"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Show only price and mileage, with age available solely on hover",
+        "explanation": "Age is essential to qualification and would remain hidden until inspection."
+      },
+      {
+        "id": "b",
+        "text": "Require a brush to combine the three conditions",
+        "explanation": "Brushing is outside the permitted interaction set."
+      },
+      {
+        "id": "c",
+        "text": "Start with no records and require three filter sliders",
+        "explanation": "The permitted interaction is only tooltips, so this cannot be the required path."
+      },
+      {
+        "id": "d",
+        "text": "Show all three required attributes and visibly distinguish qualifying records, using tooltips for supporting details",
+        "explanation": "This makes qualification and key tradeoffs readable without an unavailable interaction."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t08-19",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "Explained variance is not predictive accuracy",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "The chart reports the share of input variance captured by three principal components. Which statement correctly interprets keeping PC1 and PC2?",
+    "explanation": "PCA components summarize variation in the input representation. Retained variance must be interpreted relative to preprocessing and the actual task.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 41",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p20"
+      }
+    ],
+    "stimulus": {
+      "kind": "bars",
+      "title": "Variance captured by principal components",
+      "xLabel": "Explained variance (%)",
+      "yLabel": "Component",
+      "values": [
+        {
+          "label": "PC1",
+          "value": 65
+        },
+        {
+          "label": "PC2",
+          "value": 22
+        },
+        {
+          "label": "PC3",
+          "value": 13
+        }
+      ],
+      "baseline": 0,
+      "domainMax": 100,
+      "note": "Synthetic PCA summary. Percentages refer to the same preprocessed input dataset."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "They capture 87% of the input variance under the chosen preprocessing, without implying 87% classification accuracy",
+        "explanation": "65% + 22% = 87%; explained variance is a variance summary rather than a predictive metric."
+      },
+      {
+        "id": "b",
+        "text": "They classify records correctly 87% of the time",
+        "explanation": "No classification outcomes or model evaluation are provided."
+      },
+      {
+        "id": "c",
+        "text": "They capture 65% because component percentages cannot be added",
+        "explanation": "Distinct principal components account for separate variance contributions that can be summed."
+      },
+      {
+        "id": "d",
+        "text": "They prove the first two original attributes cause 87% of the outcome",
+        "explanation": "Components are derived axes; explained variance is not causal importance."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t08-20",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "MDS and the definition of distance",
+    "relatedTopics": [],
+    "prompt": "A team uses multidimensional scaling on a dissimilarity matrix. Which question is essential when interpreting the resulting map?",
+    "explanation": "MDS represents selected dissimilarities approximately in a low-dimensional space. A useful interpretation requires inspecting both the meaning and preservation of those distances.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 40",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p19"
+      },
+      {
+        "label": "SI 649 W9, slide 42",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p22"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Which original variable must be the horizontal axis?",
+        "explanation": "MDS axes generally are derived layout coordinates rather than named original attributes."
+      },
+      {
+        "id": "b",
+        "text": "What do the chosen dissimilarities mean, and how well does the layout approximate them?",
+        "explanation": "The interpretation depends on the input distance definition and any layout distortion."
+      },
+      {
+        "id": "c",
+        "text": "Which large gap proves that one group causes another?",
+        "explanation": "Spatial separation in a projection does not establish causation."
+      },
+      {
+        "id": "d",
+        "text": "How many category colors can force the map to be exact?",
+        "explanation": "Color choices do not eliminate distance distortion."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t08-21",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "Local clues in a t-SNE projection",
+    "relatedTopics": [],
+    "prompt": "This is a synthetic illustration of a t-SNE layout. Which follow-up is most defensible?",
+    "explanation": "A t-SNE arrangement is an exploration aid. Local neighborhoods can motivate investigation, while island spacing and separation need caution.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 44",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p23"
+      },
+      {
+        "label": "SI 649 W9, slide 45",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p25"
+      }
+    ],
+    "stimulus": {
+      "kind": "scatter",
+      "title": "Illustrative neighborhood layout",
+      "xLabel": "Derived coordinate 1 (arbitrary units)",
+      "yLabel": "Derived coordinate 2 (arbitrary units)",
+      "points": [
+        {
+          "x": 0,
+          "y": 0,
+          "label": "A"
+        },
+        {
+          "x": 0.3,
+          "y": 0.4,
+          "label": "B"
+        },
+        {
+          "x": 0.6,
+          "y": 0.1,
+          "label": "C"
+        },
+        {
+          "x": 5,
+          "y": 3,
+          "label": "D"
+        },
+        {
+          "x": 5.2,
+          "y": 3.4,
+          "label": "E"
+        },
+        {
+          "x": 5.7,
+          "y": 3.1,
+          "label": "F"
+        }
+      ],
+      "note": "Synthetic illustration. Both derived coordinates use arbitrary units."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Report that the right island is exactly five times as different from the left island as any within-island pair",
+        "explanation": "t-SNE coordinates do not generally calibrate global separation this way."
+      },
+      {
+        "id": "b",
+        "text": "Name the horizontal axis 'price' because price was an input attribute",
+        "explanation": "The displayed axis is derived, not automatically an original attribute."
+      },
+      {
+        "id": "c",
+        "text": "Inspect original attributes of nearby records and check whether the neighborhood pattern is stable under reasonable analysis choices",
+        "explanation": "The layout offers local exploratory clues that need interpretation and robustness checks."
+      },
+      {
+        "id": "d",
+        "text": "Conclude that the two islands are proven natural classes",
+        "explanation": "Visible islands alone do not validate a class definition."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t08-22",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "Outliers and normalization contrast",
+    "relatedTopics": [
+      "t06",
+      "t07"
+    ],
+    "prompt": "Values 10, 20, 30 and 1,000 are min-max scaled within a heatmap column. Why may differences among the first three values be hard to see by color?",
+    "explanation": "Outliers can consume most of a min-max range. A different disclosed transformation or a supporting numerical view may better serve fine comparisons.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 29",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W9, slide 40",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p19"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Min-max scaling gives all four records equal spacing regardless of their values",
+        "explanation": "The transformation preserves relative numeric distances within the range; it does not rank-space records."
+      },
+      {
+        "id": "b",
+        "text": "The formula ignores the maximum and uses only the minimum",
+        "explanation": "Both extrema determine the denominator."
+      },
+      {
+        "id": "c",
+        "text": "The three small values must all become exactly zero",
+        "explanation": "Only the minimum becomes zero; 20 and 30 remain positive."
+      },
+      {
+        "id": "d",
+        "text": "The extreme maximum makes the 10-to-30 range occupy only about 0.0202 of the normalized scale",
+        "explanation": "The normalized values are 0, 10/990 and 20/990, so their color differences can be compressed."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t08-23",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "Independent scales in small multiples",
+    "relatedTopics": [
+      "t07",
+      "t11"
+    ],
+    "prompt": "A set of hypothetical small multiples shows one sensor's temperature history per panel. Every panel auto-scales vertically to its own minimum and maximum. A caption claims that equally high peaks mean equal peak temperatures. Evaluate the claim and describe a design for (a) absolute-temperature comparison and (b) local pattern inspection.",
+    "explanation": "Small multiples repeat a chart structure, but cross-panel quantitative comparability depends on shared mappings. Free scales serve a different task.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 15",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W9, slide 18",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p11"
+      },
+      {
+        "label": "SI 649 W8, slide 19",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p11"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "The claim is unsupported because equal screen positions can map to different temperatures under independent scales. For absolute comparison, use shared temperature limits, units, time axes and consistent encoding. For local pattern inspection, independent scales can be useful if clearly labeled and disclosed; readers should compare shape within panels rather than heights as absolute values. Direct peak labels can preserve context.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains why equal peak height need not represent equal temperature under independent scales.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Proposes shared quantitative scales and units for absolute comparisons.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains a legitimate purpose for independent scales, such as inspecting local variation.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Requires clear scale disclosure and avoids interpreting free-scale height as a common magnitude.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t08-24",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "A static multivariate screening design",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A buyer must identify cars with price ≤ $9,000, mileage < 80,000 and age ≤ 8 years, then compare the qualifying cars' tradeoffs. Only tooltips are allowed. Describe a concrete view with all required mappings, visible qualification, a zero-match state, and one limitation with a mitigation or a reason to accept that tradeoff.",
+    "explanation": "A multivariate design must meet the task and the available interaction constraints together. A visible match state prevents missing data, empty results and unavailable filters from becoming confused.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 35",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W9, slide 37",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W9, slide 46",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p26"
+      },
+      {
+        "label": "SI 649 W9, slide 47",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.h7a42f33f40651c3d_1_1910"
+      },
+      {
+        "label": "SI 649 W10, slide 24",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p23"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Use a parallel-coordinate view with labeled price, mileage and age axes in their original units and explicit threshold boundaries. Compute the conjunction with its strict mileage boundary, and visibly emphasize qualifying polylines while retaining other profiles as context. State the match count, including '0 listings meet all criteria' when none pass. Tooltips provide listing details, not essential qualification information. Clutter and tracing across axes remain limitations; a clearly labeled qualifying-record table can support exact comparison. Other designs earn credit if all three attributes and qualification are directly visible.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Specifies a coherent view and visible mappings for price, mileage and age with units.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Shows qualification directly using all three correctly interpreted thresholds without relying on forbidden controls.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Defines an explicit zero-match state and reserves tooltips for supporting details.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains one representation-specific limitation and a reasonable mitigation or tradeoff.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t08-25",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "Units can change nearest-neighbor judgments",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "Using only price and MPG, compare candidates A and B with reference R. Compute Euclidean distances first with price in dollars, then with price divided by 1,000 and MPG unchanged. Which candidate is closer in each representation, and what does the reversal teach?",
+    "explanation": "Projection and distance-based views inherit their definition of similarity from preprocessing. A harmless-looking unit conversion can materially change a raw Euclidean distance.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 40",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p19"
+      },
+      {
+        "label": "SI 649 W9, slide 42",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p22"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Two-attribute comparison",
+      "columns": [
+        "Listing",
+        "Price ($)",
+        "Fuel economy (MPG)"
+      ],
+      "rows": [
+        [
+          "R",
+          10000,
+          30
+        ],
+        [
+          "A",
+          11000,
+          30
+        ],
+        [
+          "B",
+          10000,
+          20
+        ]
+      ],
+      "note": "Synthetic data. The task explicitly defines two different coordinate representations."
+    },
+    "type": "written",
+    "modelAnswer": "In dollars, A differs from R by (1000,0), so distance is 1000; B differs by (0,-10), so distance is 10. B is closer. With price in thousands of dollars, A's difference is (1,0), distance 1; B's remains (0,-10), distance 10. A is now closer. Similarity depends on units and scaling; neither unit choice automatically supplies the buyer's intended tradeoff. Choose and disclose scaling and distance according to the task.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes dollar-based distances as A=1000 and B=10 and identifies B as closer.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Computes rescaled distances as A=1 and B=10 and identifies A as closer.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains that changing units changes the implicit weighting and reverses the proximity ranking.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Calls for a justified, disclosed scaling/distance definition rather than claiming one arbitrary representation is inherently correct.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t08-26",
+    "topic": "t08",
+    "difficulty": "intermediate",
+    "concept": "Scores and component weights",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "For this exercise, a derived component score is PC1 = 0.8 × w - 0.6 × e, where w and e are already centered, scaled weight and fuel-economy coordinates. Compute the two scores. Explain what the coefficients and resulting point coordinates mean, and why a larger score does not mean a better car.",
+    "explanation": "A component's weights describe how inputs contribute; scores position records on the derived axis. Interpretation depends on the transformation and the task, not just the sign of a score.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 40",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p19"
+      },
+      {
+        "label": "SI 649 W9, slide 41",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p20"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Transformed input coordinates",
+      "columns": [
+        "Record",
+        "w: scaled weight",
+        "e: scaled fuel economy"
+      ],
+      "rows": [
+        [
+          "F",
+          0.5,
+          1
+        ],
+        [
+          "G",
+          1,
+          0.25
+        ]
+      ],
+      "note": "Synthetic transformed records and an illustrative component formula; no model was fitted to these two rows."
+    },
+    "type": "written",
+    "modelAnswer": "For F, 0.8×0.5 - 0.6×1 = -0.2. For G, 0.8×1 - 0.6×0.25 = 0.65. The coefficients specify contributions of the two transformed attributes to this axis; the scores locate records on it. Here increasing weight raises the score and increasing fuel economy lowers it, all else equal. That direction captures a mathematical combination, not an agreed desirability objective.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes F's score as -0.2.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Computes G's score as 0.65.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Distinguishes component coefficients/weights from record scores and interprets the signs under the stated formula.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains why a larger component score is not an automatic quality ranking.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t08-27",
+    "topic": "t08",
+    "difficulty": "difficult",
+    "concept": "Constant attributes under min-max scaling",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "Every car in a dataset has the same recorded age of 4 years. What is a defensible treatment of that attribute in a min-max normalized heatmap?",
+    "explanation": "A constant attribute contains no between-record variation but can still supply meaningful context. Distinguish constant values from missing data.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 29",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W9, slide 40",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p19"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Identify it as constant and use a disclosed convention or separate annotation",
+        "explanation": "Its maximum equals its minimum, so the usual formula is undefined and requires an explicit treatment."
+      },
+      {
+        "id": "b",
+        "text": "Apply the formula unchanged and describe 0/0 as zero without explanation",
+        "explanation": "The expression is undefined; a displayed zero would be a chosen convention, not the formula's result."
+      },
+      {
+        "id": "c",
+        "text": "Assign different normalized values according to row order",
+        "explanation": "This invents variation not present in the age attribute."
+      },
+      {
+        "id": "d",
+        "text": "Treat all age values as missing because no car has a maximum",
+        "explanation": "The values are observed and do have a maximum; their range is simply zero."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t08-28",
+    "topic": "t08",
+    "difficulty": "difficult",
+    "concept": "Retained variance versus exact constraint preservation",
+    "relatedTopics": [
+      "t03",
+      "t09"
+    ],
+    "prompt": "A two-component PCA plot retains 96% of the input variance. A user needs to enforce a strict price ceiling on every record. Which approach is justified?",
+    "explanation": "A projection can preserve much variation while losing details that matter for a specific task. Verify exact constraints in the original variables.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 41",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p20"
+      },
+      {
+        "label": "SI 649 W9, slide 45",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p25"
+      },
+      {
+        "label": "SI 649 W9, slide 46",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p26"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assume that 96% retained variance guarantees every price threshold will be correct in the plot",
+        "explanation": "Overall variance retention does not guarantee exact preservation of a particular attribute threshold."
+      },
+      {
+        "id": "b",
+        "text": "Apply the price test to the original price attribute and show the resulting qualification explicitly",
+        "explanation": "Original values directly determine the threshold; the projection can remain a supporting overview."
+      },
+      {
+        "id": "c",
+        "text": "Read price as the PC1 value because PC1 explains the most variance",
+        "explanation": "PC1 is a combination of transformed attributes, not automatically price."
+      },
+      {
+        "id": "d",
+        "text": "Permit every record on the left half of the plot regardless of the component weights",
+        "explanation": "A left-half rule is not generally equivalent to the original price constraint."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t08-29",
+    "topic": "t08",
+    "difficulty": "difficult",
+    "concept": "Changing the direction of normalization",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "Two records have temperatures [10,20] and [30,40] from the same two sensors, both measured in °C. A designer normalizes within each record, using that row's own minimum and maximum, and gets [0,1] for both. Which limitation matters for comparing absolute temperatures between records?",
+    "explanation": "Normalization direction is a design decision. Per-row relative profiles answer a different question from raw values compared on one shared quantitative scale.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 18",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p11"
+      },
+      {
+        "label": "SI 649 W9, slide 29",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W9, slide 40",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p19"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "The transformed rows prove that the raw temperatures are identical",
+        "explanation": "Distinct raw levels can collapse to the same row-relative pattern."
+      },
+      {
+        "id": "b",
+        "text": "Row-wise scaling always preserves temperature differences in degrees",
+        "explanation": "It removes each row's offset and range rather than retaining a common degree scale."
+      },
+      {
+        "id": "c",
+        "text": "The display retains a within-row ordering but loses the between-record level difference",
+        "explanation": "Equal normalized patterns do not imply equal absolute measurements; a common scale is needed for that task."
+      },
+      {
+        "id": "d",
+        "text": "The second record must contain missing values because it has the same normalized pattern",
+        "explanation": "The repeated normalized profile follows from the transformation, not missing data."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t08-30",
+    "topic": "t08",
+    "difficulty": "difficult",
+    "concept": "Nominal attributes in parallel coordinates",
+    "relatedTopics": [
+      "t02",
+      "t04"
+    ],
+    "prompt": "A hypothetical parallel-coordinate axis encodes manufacturer as A=1, B=2 and C=3 with equal spacing. A caption says A and C are twice as dissimilar as A and B because the axis distance is twice as large. What is the strongest critique?",
+    "explanation": "Categorical attributes need mappings that avoid implying unsupported numeric relationships. Coding labels as numbers does not make them quantitative measurements.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 37",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W9, slide 40",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p19"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Manufacturer categories cannot appear in any multivariate view",
+        "explanation": "Categories can be shown with suitable mappings; the problem is the unsupported metric interpretation."
+      },
+      {
+        "id": "b",
+        "text": "Changing A, B and C to different colors would prove the claimed distance",
+        "explanation": "Colors identify categories but do not establish numerical dissimilarities."
+      },
+      {
+        "id": "c",
+        "text": "Every encoded numeric label automatically becomes a valid interval-scale measurement",
+        "explanation": "Assigned codes do not create quantitative distances."
+      },
+      {
+        "id": "d",
+        "text": "The category codes do not justify numeric distances between manufacturers",
+        "explanation": "The spacing is a layout choice unless a defensible distance model is supplied."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t08-31",
+    "topic": "t08",
+    "difficulty": "difficult",
+    "concept": "Sampling and rare records",
+    "relatedTopics": [
+      "t02",
+      "t03"
+    ],
+    "prompt": "A very dense scatterplot is replaced by a random sample of records. The user must identify every listing that violates a safety threshold. Which limitation most directly matters?",
+    "explanation": "A simplification should preserve what the task requires. Sampling can provide an overview, but complete exception detection requires checking all relevant records.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 39",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W9, slide 45",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p25"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sampling may omit rare violations, so an exhaustive threshold check should still use the full data",
+        "explanation": "Reducing density by dropping records can conflict with an all-record detection task."
+      },
+      {
+        "id": "b",
+        "text": "Sampling necessarily changes the definition of every attribute",
+        "explanation": "It changes which rows appear, not necessarily their variable definitions."
+      },
+      {
+        "id": "c",
+        "text": "A random sample is guaranteed to include every extreme record",
+        "explanation": "Randomness does not guarantee inclusion of each rare or extreme item."
+      },
+      {
+        "id": "d",
+        "text": "The sampled plot contains more original dimensions than the full plot",
+        "explanation": "Record sampling does not add attributes."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t08-32",
+    "topic": "t08",
+    "difficulty": "difficult",
+    "concept": "Missing-value preprocessing and represented population",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "A projection drops every listing with missing fuel economy. Missingness is concentrated among older vehicles. What must the team consider when describing the projected groups?",
+    "explanation": "Preprocessing choices affect both geometry and coverage. Report what was lost and examine whether omitted records are relevant to the interpretation.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 39",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W9, slide 40",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p19"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "The projection now proves that older vehicles are absent from the marketplace",
+        "explanation": "They may have been removed by preprocessing rather than absent from the source data."
+      },
+      {
+        "id": "b",
+        "text": "The displayed population has changed, so conclusions may underrepresent older vehicles",
+        "explanation": "The deletion rule affects which records can contribute to the visible structure."
+      },
+      {
+        "id": "c",
+        "text": "Dropping rows only changes axis labels and cannot change group composition",
+        "explanation": "Rows are records, so deletion can alter the represented population."
+      },
+      {
+        "id": "d",
+        "text": "Any remaining grouping is automatically more valid because there are fewer points",
+        "explanation": "Less clutter does not establish that the retained data represent the original population."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t08-33",
+    "topic": "t08",
+    "difficulty": "difficult",
+    "concept": "Separating dimensionality from overplotting",
+    "relatedTopics": [
+      "t03",
+      "t09"
+    ],
+    "prompt": "A full SPLOM displays 20 quantitative attributes for 60,000 records. Users cannot read the individual panels. Calculate the number of unique unordered pairs, then propose separate responses to too many attributes and too many overlapping records. Explain one cost of your simplification.",
+    "explanation": "Large n and large p require different remedies. A single change such as shrinking points does not resolve the growing number of relationships.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 8",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p3"
+      },
+      {
+        "label": "SI 649 W9, slide 14",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p9"
+      },
+      {
+        "label": "SI 649 W9, slide 39",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W9, slide 45",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p25"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "There are 20×19/2 = 190 unique pairs, before mirrored cells and diagonal panels. For attribute overload, select task-relevant variables or expose selected pairs on demand. For record density, use aggregation, density summaries or a task-appropriate sample with access to detailed records. Feature selection can hide omitted relationships; sampling can omit rare records; aggregation can hide individual cases. Choose the compromise according to the user's task.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Calculates 190 unique unordered pairs using 20×19/2.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Addresses attribute overload with relevant variable selection or a focused view strategy.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Separately addresses record density with a defensible sampling, aggregation or detail strategy.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains a concrete information loss and ties it to the intended task.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t08-34",
+    "topic": "t08",
+    "difficulty": "difficult",
+    "concept": "Testing a compact glyph representation",
+    "relatedTopics": [
+      "t05",
+      "t07"
+    ],
+    "prompt": "A team uses facial glyphs to show five equally important standardized attributes and claims users can compare each attribute equally accurately. Design a focused evaluation of that claim and explain why a legend alone does not establish it.",
+    "explanation": "Numerical standardization does not equalize perceptual channels. Evaluation can reveal whether the compact representation serves the required comparisons.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 30",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p13"
+      },
+      {
+        "label": "SI 649 W8, slide 28",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W8, slide 30",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p18"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Ask intended users to perform equivalent attribute-comparison tasks across each of the five feature mappings, with known answers and comparable value differences. Record accuracy and time by attribute rather than only one overall average, and inspect misread features. Vary task order or mappings appropriately to reduce learning confounds. A legend states what each feature means, but facial features differ in salience and precision, so it cannot guarantee equal performance.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies unequal feature salience/precision as a risk despite equal statistical standardization.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Proposes comparable, checkable tasks for each attribute rather than just preference questions.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Defines performance evidence by attribute, such as accuracy and time, with a fairness control.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains that a mapping legend enables decoding but does not establish equal perceptual effectiveness.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t08-35",
+    "topic": "t08",
+    "difficulty": "difficult",
+    "concept": "Interpreting disagreement between projections",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "PCA and t-SNE views of the same table look different: PCA shows a broad continuum, while t-SNE shows several islands. A colleague says one algorithm must be wrong and each t-SNE island must be a real class. Give a more defensible interpretation and an investigation plan.",
+    "explanation": "Reduction methods need not preserve the same structures. Interpret a layout through its objective, input representation and the evidence needed for the user's claim.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 40",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p19"
+      },
+      {
+        "label": "SI 649 W9, slide 41",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p20"
+      },
+      {
+        "label": "SI 649 W9, slide 44",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p23"
+      },
+      {
+        "label": "SI 649 W9, slide 45",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p25"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "The methods emphasize different properties: PCA summarizes linear variance, while t-SNE emphasizes local neighborhoods. Different appearances do not alone prove an implementation error or establish real classes. Check that inputs, scaling, missing-value treatment and record sets are understood; inspect original attributes of nearby records and test sensitivity to reasonable analysis choices. If classes matter, compare against independent domain evidence or existing labels rather than treating islands as proof.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Contrasts PCA's linear variance objective with t-SNE's local-neighborhood emphasis.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Rejects both automatic algorithm-failure and proven-class conclusions from appearance alone.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes checking preprocessing/record coverage and inspecting original attributes.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes stability or external-domain checks appropriate to the intended class interpretation.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t08-36",
+    "topic": "t08",
+    "difficulty": "difficult",
+    "concept": "Multivariate tradeoffs without an invented total score",
+    "relatedTopics": [
+      "t03",
+      "t07"
+    ],
+    "prompt": "For this question, a listing dominates another if it is no worse on all three attributes and strictly better on at least one. Lower normalized price and age are preferred; higher normalized MPG is preferred. Identify the listings not dominated by any other, and explain why the data alone do not pick a unique best listing.",
+    "explanation": "Multivariate profiles expose tradeoffs. A normalized value is not an automatic utility score, especially when preferred directions differ across attributes.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 29",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W9, slide 45",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p25"
+      },
+      {
+        "label": "SI 649 W9, slide 46",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p26"
+      }
+    ],
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "Normalized car profiles",
+      "columns": [
+        "Price",
+        "Age",
+        "MPG"
+      ],
+      "rowLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "values": [
+        [
+          0.2,
+          0.8,
+          0.5
+        ],
+        [
+          0.4,
+          0.4,
+          0.7
+        ],
+        [
+          0.6,
+          0.6,
+          0.6
+        ],
+        [
+          0.3,
+          0.3,
+          0.8
+        ]
+      ],
+      "legendLabel": "Per-attribute normalized value",
+      "note": "Synthetic profiles. All listings share each attribute's fixed normalization domain. The prompt supplies preferences and the comparison rule."
+    },
+    "type": "written",
+    "modelAnswer": "A and D are not dominated. D dominates B because 0.3<0.4 for price, 0.3<0.4 for age and 0.8>0.7 for MPG. D also dominates C with lower price and age and higher MPG. A is cheaper than D, while D is younger and has better MPG, so neither dominates the other. Selecting one requires the buyer's preferences or a justified tradeoff rule; summing all normalized numbers would ignore direction and weighting.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies exactly A and D as not dominated.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Demonstrates that B and C are dominated using valid comparisons and the specified attribute directions; for example, D dominates B and either D or B dominates C.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains the price-versus-age/MPG tradeoff between A and D.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains why preferences or a justified weighting rule are needed for a unique choice.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t08-37",
+    "topic": "t08",
+    "difficulty": "challenge",
+    "concept": "Recognizing impossible exact distance preservation",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "An MDS input requests dissimilarities d(A,B)=1, d(B,C)=1 and d(A,C)=3. Distances in any Euclidean layout must satisfy d(A,C) ≤ d(A,B)+d(B,C). What follows?",
+    "explanation": "The supplied inequality gives a concrete reason that approximation can be necessary. MDS interpretation requires both a meaningful dissimilarity definition and an examination of distortion.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 40",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p19"
+      },
+      {
+        "label": "SI 649 W9, slide 42",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p22"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "A third display dimension guarantees exact preservation",
+        "explanation": "The stated inequality applies in every Euclidean dimension, so another dimension cannot fix this contradiction."
+      },
+      {
+        "id": "b",
+        "text": "Rotating the axes will make all three distances exact",
+        "explanation": "Rotation preserves distances and cannot repair the violated inequality."
+      },
+      {
+        "id": "c",
+        "text": "No Euclidean layout can preserve all three exactly; inspect approximation error and whether the dissimilarities suit the task",
+        "explanation": "The requested 3 exceeds 1+1, so some distortion is unavoidable under the stated geometry."
+      },
+      {
+        "id": "d",
+        "text": "The algorithm should relabel 3 as 2 without telling the viewer",
+        "explanation": "Silently changing an input dissimilarity hides the mismatch instead of explaining it."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t08-38",
+    "topic": "t08",
+    "difficulty": "challenge",
+    "concept": "Pairwise views can miss higher-order dependence",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "Each row in the table occurs equally often. Within each value of any one variable, the other individual variables are evenly split between 0 and 1. Yet C is determined exactly by the combination of A and B. What does this demonstrate about inspecting pairwise plots alone?",
+    "explanation": "The table provides a concrete higher-order rule: C=1 when A and B differ. A pairwise view can be useful without being a complete account of multivariate structure.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 14",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p9"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Equally frequent binary records",
+      "columns": [
+        "A",
+        "B",
+        "C"
+      ],
+      "rows": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "note": "Synthetic data. Each of the four records has the same frequency."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "If no pairwise association is visible, the variables must be jointly independent",
+        "explanation": "The complete A-B combination determines C, contradicting joint independence."
+      },
+      {
+        "id": "b",
+        "text": "A larger SPLOM guarantees that every higher-order relationship becomes visible as a single pairwise trend",
+        "explanation": "More pairwise panels do not change the fact that the relationship needs a combination of variables."
+      },
+      {
+        "id": "c",
+        "text": "The dataset contains no information because its values are binary",
+        "explanation": "Binary variables can encode exact dependencies."
+      },
+      {
+        "id": "d",
+        "text": "Pairwise summaries do not guarantee discovery of a dependence involving a combination of attributes",
+        "explanation": "Here C indicates whether A and B differ, a rule that is invisible to each two-variable marginal association."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t08-39",
+    "topic": "t08",
+    "difficulty": "challenge",
+    "concept": "Choosing a reduction while preserving a rare-event task",
+    "relatedTopics": [
+      "t02",
+      "t03",
+      "t09"
+    ],
+    "prompt": "An analyst must find every record exceeding a threshold on any of 25 original attributes, then explore how those unusual records resemble one another. A team offers three options: a 10% sample, five selected attributes, or a two-dimensional projection of all 25. Explain why none alone guarantees the detection task and propose a defensible workflow.",
+    "explanation": "Different simplifications lose different information. Separate an exact rule-checking task from a similarity-exploration task so the overview cannot silently define who is eligible for inspection.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 39",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W9, slide 40",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p19"
+      },
+      {
+        "label": "SI 649 W9, slide 45",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p25"
+      },
+      {
+        "label": "SI 649 W9, slide 46",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p26"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "A 10% sample can omit qualifying records. Selecting five attributes can omit violations on the other twenty. A projection combines attributes and need not preserve each original threshold, even if it captures much variance or shows clear neighborhoods. Compute all 25 threshold tests on the complete original data, retain a labeled list of every match and the conditions each violates, then explore those records using an appropriately scaled profile view or projection. Keep original values available and disclose the reduction's limits.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains sampling's risk of omitting records needed for exhaustive detection.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains feature selection's risk of omitting threshold variables.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains why projected coordinates do not guarantee preservation of original attribute thresholds.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes full-data, original-attribute detection followed by a clearly interpreted exploratory view with access to original values.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t08-40",
+    "topic": "t08",
+    "difficulty": "challenge",
+    "concept": "An integrated multivariate view and validation plan",
+    "relatedTopics": [
+      "t07",
+      "t09"
+    ],
+    "prompt": "A housing analyst has many listings with price, floor area, commute time and energy use. They need both exact budget/commute screening and exploratory comparison of similar profiles. Propose a coordinated two-view design, justify preprocessing for similarity, and specify a check that could expose a misleading interpretation.",
+    "explanation": "Exact eligibility and exploratory similarity require different guarantees. A coordinated design can preserve both when mappings, preprocessing and limitations are explicit.",
+    "sources": [
+      {
+        "label": "SI 649 W9, slide 40",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p19"
+      },
+      {
+        "label": "SI 649 W9, slide 42",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p22"
+      },
+      {
+        "label": "SI 649 W9, slide 45",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p25"
+      },
+      {
+        "label": "SI 649 W10, slide 19",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W8, slide 29",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p17"
+      },
+      {
+        "label": "SI 649 W10, slide 17",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p16"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Use a labeled original-attribute view, such as a table or parallel coordinates, to apply exact price and commute predicates and show match counts and values. Coordinate selected listing IDs with a profile heatmap or projection for exploratory similarity. Define scaling, missing-value treatment and distance so, for example, dollar differences do not dominate solely because of units; explain the resulting meaning of proximity. Test whether users can correctly identify boundary cases and explain a selected neighborhood using original attributes. Do not equate projection proximity with identical values, causal similarity or verified classes.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Defines an original-attribute view with exact screening predicates and visible results.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Defines a coordinated exploratory profile/projection view and preserves record identity across views.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Justifies at least one preprocessing/distance choice and states what similarity means after it.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes a concrete correctness or interpretation test and identifies an unsupported projection inference it could reveal.",
+        "weight": 1
+      }
+    ]
+  }
+]

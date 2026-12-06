@@ -1,0 +1,2287 @@
+[
+  {
+    "id": "t04-01",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Mark versus channel",
+    "relatedTopics": [],
+    "prompt": "A scatterplot draws one small circle per observation. Circle area does not vary. Which statement correctly identifies a mark and a channel?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Each circle is a point mark; its horizontal position can be a channel",
+        "explanation": "A visible circle can instantiate a point mark, while position varies to encode data."
+      },
+      {
+        "id": "b",
+        "text": "Horizontal position is the mark; the observation is the channel",
+        "explanation": "This reverses graphical objects and their varying properties."
+      },
+      {
+        "id": "c",
+        "text": "Every visible circle must be classified as an area mark",
+        "explanation": "A point mark has a visible footprint; that alone does not make it a region-encoding area mark."
+      },
+      {
+        "id": "d",
+        "text": "The chart title is the quantitative channel",
+        "explanation": "A title supplies context, not the spatial mapping of observation values."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Marks are graphical primitives; channels are their data-varying properties. Visible size does not alone determine mark classification.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 14",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3f76c961cf3_2_259"
+      },
+      {
+        "label": "SI 649 W5, slide 18",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3f78e0ee39c_0_468"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, chapters 3 and 5",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ]
+  },
+  {
+    "id": "t04-02",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Independent position channels",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "In this plot, each point is one store, x-position shows floor area, y-position shows daily sales, point area shows employee count, and hue shows region. Which description counts the channels correctly?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One position channel and three shape channels",
+        "explanation": "Horizontal and vertical position are separate channels; size and hue are not shape."
+      },
+      {
+        "id": "b",
+        "text": "Two position channels, one area channel, and one hue channel",
+        "explanation": "Each mapping varies a distinct graphical property."
+      },
+      {
+        "id": "c",
+        "text": "Four marks and no channels per store",
+        "explanation": "The store is represented by one point mark with several data mappings."
+      },
+      {
+        "id": "d",
+        "text": "One area channel because all attributes belong to the same circle",
+        "explanation": "A single mark can carry multiple channels."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A bubble scatterplot can encode multiple attributes on each point. Attribute types and the meaning of each channel still need to be explicit.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 14",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3f76c961cf3_2_259"
+      },
+      {
+        "label": "SI 649 W5, slide 27",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_0"
+      },
+      {
+        "label": "SI 649 W5, slide 35",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3f78e0ee39c_0_497"
+      }
+    ],
+    "stimulus": {
+      "kind": "scatter",
+      "title": "Store attributes",
+      "xLabel": "Floor area (m²)",
+      "yLabel": "Daily sales ($)",
+      "points": [
+        {
+          "x": 100,
+          "y": 2000,
+          "label": "A",
+          "group": "North",
+          "size": 10
+        },
+        {
+          "x": 160,
+          "y": 2600,
+          "label": "B",
+          "group": "South",
+          "size": 20
+        },
+        {
+          "x": 220,
+          "y": 3500,
+          "label": "C",
+          "group": "North",
+          "size": 30
+        }
+      ],
+      "note": "Synthetic data. Each point represents a store; point area encodes employee count (A: 10, B: 20, C: 30), and hue identifies region."
+    }
+  },
+  {
+    "id": "t04-03",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Visualization idiom",
+    "relatedTopics": [],
+    "prompt": "Which item is a visualization idiom rather than an individual mark, a channel, or an implementation tool?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Horizontal position",
+        "explanation": "Position is a channel."
+      },
+      {
+        "id": "b",
+        "text": "A point",
+        "explanation": "A point is a graphical mark."
+      },
+      {
+        "id": "c",
+        "text": "A scatterplot",
+        "explanation": "A scatterplot is a recognizable arrangement of marks and channels."
+      },
+      {
+        "id": "d",
+        "text": "A charting library",
+        "explanation": "A library implements representations; it is not itself a visual idiom."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "An idiom combines design choices into a recognizable representation. The software used to draw it is a separate implementation decision.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 8",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3f7430a5211_0_69"
+      },
+      {
+        "label": "SI 649 W5, slide 14",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3f76c961cf3_2_259"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, chapters 3 and 5",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ]
+  },
+  {
+    "id": "t04-04",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Expressiveness and unsupported ordering",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "Four unordered departments are connected by a line in arbitrary display order. The caption interprets the slope between adjacent departments as a progression. What is the main encoding problem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lines can never encode any data",
+        "explanation": "Lines are useful when the relationship or ordering they express is meaningful."
+      },
+      {
+        "id": "b",
+        "text": "Department names must always be converted to numbers",
+        "explanation": "Numeric codes would not create an intrinsic order."
+      },
+      {
+        "id": "c",
+        "text": "The line has too few marks to be expressive",
+        "explanation": "The issue is the unsupported relationship, not a universal minimum number of marks."
+      },
+      {
+        "id": "d",
+        "text": "The representation implies a meaningful sequence not present in the nominal categories",
+        "explanation": "The stated interpretation adds an unsupported progression."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Expressiveness requires the display's implications to match the data semantics. A meaningful ordered variable would justify a different interpretation.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      },
+      {
+        "label": "SI 649 W6, slide 12",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_0"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ]
+  },
+  {
+    "id": "t04-05",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Identity channel for categories",
+    "relatedTopics": [
+      "t06"
+    ],
+    "prompt": "A chart must distinguish three unordered product families. Which mapping best matches that identity task without suggesting a ranking?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Progressively larger circles for family codes 1, 2, and 3",
+        "explanation": "Size suggests magnitude even though the codes identify unordered groups."
+      },
+      {
+        "id": "b",
+        "text": "Three distinguishable categorical hues with a labeled legend",
+        "explanation": "Hue can distinguish categories without assigning an intrinsic order."
+      },
+      {
+        "id": "c",
+        "text": "Progressively darker shades interpreted as low, medium, and high family",
+        "explanation": "This explicitly imposes an order that the family labels do not have."
+      },
+      {
+        "id": "d",
+        "text": "Increasing bar length for family names alone",
+        "explanation": "Length would imply quantity without a quantitative attribute."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Identity channels distinguish membership; magnitude channels suggest amount or order. Category labels must remain interpretable.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 30",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_36"
+      },
+      {
+        "label": "SI 649 W5, slide 35",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3f78e0ee39c_0_497"
+      },
+      {
+        "label": "SI 649 W5, slide 37",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_90"
+      }
+    ]
+  },
+  {
+    "id": "t04-06",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Effectiveness for precise comparisons",
+    "relatedTopics": [
+      "t05"
+    ],
+    "prompt": "Two charts faithfully show nearly equal department shares of a university's total energy use. The nonnegative shares partition that total. One view uses dots on a common percentage scale; the other uses pie slices. For accurately comparing small share differences, why is the dot plot a strong starting point?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pie charts cannot represent any quantitative data",
+        "explanation": "Pies can represent meaningful parts of a whole, though fine comparisons are difficult."
+      },
+      {
+        "id": "b",
+        "text": "Any chart containing circles guarantees exact judgments",
+        "explanation": "Mark shape alone does not guarantee precision."
+      },
+      {
+        "id": "c",
+        "text": "Aligned positions usually support more accurate comparisons than similar angles or areas",
+        "explanation": "This matches the perceptual operation required by the task."
+      },
+      {
+        "id": "d",
+        "text": "A common scale eliminates the need to define the rate",
+        "explanation": "The rate still requires a meaningful denominator and units."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Effectiveness concerns how readily the intended information is perceived. Channel guidance should be connected to the task rather than treated as a universal chart ranking.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      },
+      {
+        "label": "SI 649 W5, slide 39",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_128"
+      },
+      {
+        "label": "SI 649 W6, slide 13",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_9"
+      }
+    ]
+  },
+  {
+    "id": "t04-07",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Histogram versus category bars",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "Which statement distinguishes a histogram of trip durations from a bar chart of trip counts by travel mode?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The histogram can use only nominal values",
+        "explanation": "Duration is quantitative, and the histogram groups it into intervals."
+      },
+      {
+        "id": "b",
+        "text": "Bar charts must connect all bar endpoints with a line",
+        "explanation": "Connecting endpoints is not a requirement for category comparisons."
+      },
+      {
+        "id": "c",
+        "text": "The histogram preserves each trip's exact duration",
+        "explanation": "Binning aggregates observations and hides within-bin detail."
+      },
+      {
+        "id": "d",
+        "text": "Histogram bins are quantitative intervals; travel modes are categories",
+        "explanation": "The displays can resemble each other while grouping records differently."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "The distinction depends on the data mapping, not merely whether adjacent rectangles touch.",
+    "sources": [
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ]
+  },
+  {
+    "id": "t04-08",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Zero baseline for bar length",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A simple bar chart represents nonnegative counts by bar length. Why should its magnitude baseline include zero?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Otherwise length ratios can misrepresent count ratios",
+        "explanation": "Length is measured from the baseline, so a nonzero origin changes the represented proportional magnitudes."
+      },
+      {
+        "id": "b",
+        "text": "Every possible chart must have zero on every axis",
+        "explanation": "A clearly labeled restricted range can be appropriate for dots or lines in some tasks."
+      },
+      {
+        "id": "c",
+        "text": "Zero guarantees that the counts were collected correctly",
+        "explanation": "A proper baseline cannot validate data collection."
+      },
+      {
+        "id": "d",
+        "text": "Zero makes all bars equal in length",
+        "explanation": "Bars still differ according to their counts."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The zero requirement follows from length encoding. It is not a universal rule for every axis in every visualization.",
+    "sources": [
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      },
+      {
+        "label": "SI 649 W6, slide 12",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_0"
+      }
+    ]
+  },
+  {
+    "id": "t04-09",
+    "topic": "t04",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Specify marks and mappings",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "Design a scatterplot for vehicles with fuel economy, price, seating capacity, and manufacturer. The primary task is comparing price against fuel economy; seating capacity is secondary and manufacturer identifies groups. Specify the mark and all four attribute-to-channel mappings. Identify which mappings encode magnitude and which encode identity.",
+    "modelAnswer": "Use one point per vehicle. Map fuel economy to x-position and price to y-position, with units. Map seating capacity to point area with an area legend and manufacturer to categorical hue with labels. The two positions and area encode magnitudes; hue distinguishes manufacturer identity. Swapping x and y or using another justified identity channel is acceptable if all mappings remain explicit.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Specifies one point mark per vehicle.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Assigns the two main quantitative attributes to separate position channels with appropriate units.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Maps seating capacity to a clearly specified magnitude channel.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Maps manufacturer to an identity channel and distinguishes identity from magnitude.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A design specification names the record represented by each mark and the attribute controlling each property. It does not stop at naming a chart type.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 14",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3f76c961cf3_2_259"
+      },
+      {
+        "label": "SI 649 W5, slide 27",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_0"
+      },
+      {
+        "label": "SI 649 W5, slide 35",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3f78e0ee39c_0_497"
+      }
+    ]
+  },
+  {
+    "id": "t04-10",
+    "topic": "t04",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Expressiveness versus effectiveness",
+    "relatedTopics": [
+      "t03",
+      "t05"
+    ],
+    "prompt": "A pie correctly represents six nonnegative categories that partition one whole, but users must determine which of two almost equal shares is larger. Explain why the chart can be expressive yet relatively ineffective, and propose an improvement.",
+    "modelAnswer": "The pie is expressive because it represents the given parts of a meaningful whole without inventing a relationship. It can be ineffective for fine comparison because similar angles or areas are hard to distinguish. A common-scale dot or bar chart of shares supports more accurate aligned-position or length judgments; sorting can help ranking. This is a task-based comparison, not a claim that pies are always invalid.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains why the stated part-to-whole mapping is semantically valid.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Identifies the fine-comparison task and difficulty of similar angles/areas.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes an appropriate common-scale alternative.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains the alternative's perceptual advantage while separating it from semantic validity.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Expressiveness tests what a chart says; effectiveness tests how easily the intended information can be perceived.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      },
+      {
+        "label": "SI 649 W6, slide 12",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_0"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ]
+  },
+  {
+    "id": "t04-11",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Area-proportional circle sizing",
+    "relatedTopics": [],
+    "prompt": "In a proposed bubble chart, a value of 25 is represented by a circle of radius 6 pixels. If circle area is proportional to value, what radius should represent 100?",
+    "options": [
+      {
+        "id": "a",
+        "text": "24 pixels",
+        "explanation": "Multiplying radius by four multiplies area by sixteen, not four."
+      },
+      {
+        "id": "b",
+        "text": "6 pixels",
+        "explanation": "Equal radii would encode equal areas despite the fourfold value difference."
+      },
+      {
+        "id": "c",
+        "text": "12 pixels",
+        "explanation": "A fourfold area increase requires a twofold radius increase."
+      },
+      {
+        "id": "d",
+        "text": "48 pixels",
+        "explanation": "An eightfold radius increase would create a sixty-fourfold area increase."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Since area is πr², r₂/r₁ = √(100/25) = 2, so the required radius is 12 pixels.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 14",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3f76c961cf3_2_259"
+      },
+      {
+        "label": "SI 649 W6, slide 18",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_51"
+      },
+      {
+        "label": "SI 649 W6, slide 19",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_56"
+      }
+    ]
+  },
+  {
+    "id": "t04-12",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Critiquing a truncated length encoding",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "The chart deliberately starts its bars at 90 rather than zero. A caption claims, 'B has twice as many tickets as A because its bar is twice as long.' Which critique is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The claim is correct because 100 is twice 95",
+        "explanation": "100/95 is about 1.053, not 2."
+      },
+      {
+        "id": "b",
+        "text": "The claim is correct whenever the axis is labeled",
+        "explanation": "Labels reveal the scale but do not make visible length ratios equal data ratios."
+      },
+      {
+        "id": "c",
+        "text": "The data values are equal because the baseline is shared",
+        "explanation": "A common baseline does not make 95 equal to 100."
+      },
+      {
+        "id": "d",
+        "text": "The visible lengths are 5 and 10 units, but the counts are 95 and 100",
+        "explanation": "The truncated origin creates a twofold length ratio from only a five-ticket difference."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Subtraction from a nonzero baseline changes the ratio represented by length. A zero-based bar chart would preserve count ratios; a labeled dot plot could emphasize the difference using position.",
+    "sources": [
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      },
+      {
+        "label": "SI 649 W6, slide 12",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_0"
+      }
+    ],
+    "stimulus": {
+      "kind": "bars",
+      "title": "Tickets handled by two teams",
+      "xLabel": "Tickets",
+      "yLabel": "Team",
+      "values": [
+        {
+          "label": "A",
+          "value": 95
+        },
+        {
+          "label": "B",
+          "value": 100
+        }
+      ],
+      "baseline": 90,
+      "domainMax": 102,
+      "note": "Synthetic counts. This intentionally truncated bar chart is presented for critique."
+    }
+  },
+  {
+    "id": "t04-13",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Connected positions and unobserved intervals",
+    "relatedTopics": [
+      "t11",
+      "t07"
+    ],
+    "prompt": "The chart connects observed weekly values, but week 3 was not measured. What may a reader conclude about the segment between weeks 2 and 4?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It connects two observed endpoints; it does not establish the actual week-3 value or path between them",
+        "explanation": "The line is a display convention, while the intervening behavior is unobserved."
+      },
+      {
+        "id": "b",
+        "text": "The segment proves requests increased at a constant rate every day",
+        "explanation": "Daily behavior was not measured by these weekly observations."
+      },
+      {
+        "id": "c",
+        "text": "Week 3 had zero requests because no point is listed",
+        "explanation": "Missing observations are not zeros."
+      },
+      {
+        "id": "d",
+        "text": "There was no change between weeks 2 and 4",
+        "explanation": "The observed values increase from 12 to 20."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Line connectivity emphasizes ordered progression, but it should not be mistaken for evidence about unobserved behavior.",
+    "sources": [
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      },
+      {
+        "label": "SI 649 W6, slide 12",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_0"
+      },
+      {
+        "label": "SI 649 W11, slide 21: gaps and interpolation",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p17"
+      }
+    ],
+    "stimulus": {
+      "kind": "lines",
+      "title": "Observed weekly requests",
+      "xLabel": "Week number",
+      "yLabel": "Requests per week",
+      "series": [
+        {
+          "name": "Requests",
+          "values": [
+            {
+              "x": 1,
+              "y": 10
+            },
+            {
+              "x": 2,
+              "y": 12
+            },
+            {
+              "x": 4,
+              "y": 20
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic observations. Week 3 was not measured; weeks 1, 2, and 4 were measured."
+    }
+  },
+  {
+    "id": "t04-14",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Chart choice follows relationship task",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "A researcher wants to inspect how reading minutes and comment counts measured on the same day vary together across students. Which starting view directly supports that task?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One pie combining all minutes and all comments",
+        "explanation": "Minutes and counts are unlike units and do not form one meaningful whole."
+      },
+      {
+        "id": "b",
+        "text": "A scatterplot with one student per point and the two measures on separate quantitative axes",
+        "explanation": "This preserves paired measurements and supports association inspection."
+      },
+      {
+        "id": "c",
+        "text": "A single bar for the combined total of minutes plus comments",
+        "explanation": "Adding unlike measures obscures the paired relationship."
+      },
+      {
+        "id": "d",
+        "text": "An alphabetical list of student names without the measurements",
+        "explanation": "The values needed to assess the relationship are absent."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The relationship task needs both attributes for each item. Separate axes preserve their distinct units.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 7",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3fbd6f659fa_0_168"
+      },
+      {
+        "label": "SI 649 W4, slide 48",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_189"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ]
+  },
+  {
+    "id": "t04-15",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Histogram bin boundaries",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "A histogram groups these eight durations into [0,5), [5,10), and [10,15) minutes, where the left endpoint is included and the right excluded. What bin counts should be plotted?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3, 3, 2",
+        "explanation": "Both observations equal to 5 belong to the second bin, not the first."
+      },
+      {
+        "id": "b",
+        "text": "2, 3, 3",
+        "explanation": "The observation equal to 9 belongs to the second bin, not the third."
+      },
+      {
+        "id": "c",
+        "text": "4, 2, 2",
+        "explanation": "Including 5 in the first bin violates the specified boundary rule."
+      },
+      {
+        "id": "d",
+        "text": "2, 4, 2",
+        "explanation": "The bins contain {2,4}, {5,5,7,9}, and {10,12}."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Binning derives frequencies from quantitative intervals. Boundary conventions matter, particularly when observations equal bin endpoints.",
+    "sources": [
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Observed trip durations",
+      "columns": [
+        "Trip",
+        "Duration (minutes)"
+      ],
+      "rows": [
+        [
+          "A",
+          2
+        ],
+        [
+          "B",
+          4
+        ],
+        [
+          "C",
+          5
+        ],
+        [
+          "D",
+          5
+        ],
+        [
+          "E",
+          7
+        ],
+        [
+          "F",
+          9
+        ],
+        [
+          "G",
+          10
+        ],
+        [
+          "H",
+          12
+        ]
+      ],
+      "note": "Synthetic trip-level data. Each row is one trip."
+    }
+  },
+  {
+    "id": "t04-16",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Box-plot fence versus whisker",
+    "relatedTopics": [],
+    "prompt": "A box plot uses Q1 = 10 and Q3 = 18. Its stated rule sets the upper fence to Q3 + 1.5 × IQR and the upper whisker to the largest observed value at or below the fence. The only observed values above Q3 are 21, 27, 29, and 32. Where is the upper whisker?",
+    "options": [
+      {
+        "id": "a",
+        "text": "29",
+        "explanation": "IQR = 8 and the fence is 30; 29 is the largest observed value within that fence."
+      },
+      {
+        "id": "b",
+        "text": "30",
+        "explanation": "This is the fence, but it is not an observed value in the specified upper tail."
+      },
+      {
+        "id": "c",
+        "text": "32",
+        "explanation": "32 exceeds the upper fence and is flagged under this rule."
+      },
+      {
+        "id": "d",
+        "text": "18",
+        "explanation": "18 is Q3, the top of the box, not the upper whisker in this dataset."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A specified box-plot convention determines its interpretation. Under this rule, a fence is a cutoff and the whisker ends at an eligible observed value.",
+    "sources": [
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      },
+      {
+        "label": "Vega-Lite official documentation: box-plot whisker conventions",
+        "url": "https://vega.github.io/vega-lite/docs/boxplot.html"
+      }
+    ]
+  },
+  {
+    "id": "t04-17",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Violin density and smoothing",
+    "relatedTopics": [],
+    "prompt": "Two violin plots of the same observations use different smoothing bandwidths. One appears to have two peaks and the other one broad peak. Which interpretation is most defensible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The sample must have changed because the pictures differ",
+        "explanation": "An estimated density can change when bandwidth changes while observations stay fixed."
+      },
+      {
+        "id": "b",
+        "text": "The apparent number of peaks is sensitive to smoothing; inspect the underlying observations and bandwidth",
+        "explanation": "A violin displays an estimate, so estimation choices affect apparent shape."
+      },
+      {
+        "id": "c",
+        "text": "The wider violin necessarily has more observations",
+        "explanation": "Width need not encode sample size unless that normalization is specified."
+      },
+      {
+        "id": "d",
+        "text": "Every visible peak proves a separate real population",
+        "explanation": "A density peak alone does not establish a distinct generating population."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A violin is a density view, not a direct trace of each observation. Interpret its shape in light of the estimation and scaling choices.",
+    "sources": [
+      {
+        "label": "SI 649 W3, slide 9",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g38b9d27d0c7_0_31"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      },
+      {
+        "label": "Vega-Lite official documentation: density estimates, bandwidth, and count scaling",
+        "url": "https://vega.github.io/vega-lite/docs/density.html"
+      }
+    ]
+  },
+  {
+    "id": "t04-18",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Requirements for part-to-whole charts",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "A survey allows respondents to select several favorite genres. The genre counts sum to more than the number of respondents. A designer wants pie slices labeled 'share of respondents' using those overlapping counts. What is the best correction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the labels because every set of positive numbers forms respondent shares",
+        "explanation": "Overlapping categories do not partition respondents into mutually exclusive parts."
+      },
+      {
+        "id": "b",
+        "text": "Increase the circle's size until overlapping people fit",
+        "explanation": "Changing mark size cannot repair the denominator or category overlap."
+      },
+      {
+        "id": "c",
+        "text": "Use a category comparison of respondent percentages, or redefine the whole explicitly as all selections",
+        "explanation": "The first respects overlapping respondent groups; the second changes the denominator and must be labeled accordingly."
+      },
+      {
+        "id": "d",
+        "text": "Drop enough genres until the total happens to be 100%",
+        "explanation": "Arbitrary deletion misrepresents the survey rather than resolving overlap."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A pie requires parts of a meaningful whole. The same counts may define a share of selections, but that is not the share of distinct respondents.",
+    "sources": [
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      },
+      {
+        "label": "SI 649 W6, slide 12",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_0"
+      }
+    ]
+  },
+  {
+    "id": "t04-19",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Stacked segments and common baselines",
+    "relatedTopics": [
+      "t05"
+    ],
+    "prompt": "A stacked bar chart shows three expense components per branch. The primary task changes to comparing the middle component across branches. Why might grouped bars or small multiples improve the view?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They can align that component to a common baseline instead of shifting it above varying lower segments",
+        "explanation": "Alignment reduces the need to compare lengths from different starting positions."
+      },
+      {
+        "id": "b",
+        "text": "Stacked bars never show valid totals",
+        "explanation": "Full stacked-bar length can validly show totals."
+      },
+      {
+        "id": "c",
+        "text": "The middle segment has no quantitative value",
+        "explanation": "Its length still encodes a quantity even though comparison is harder."
+      },
+      {
+        "id": "d",
+        "text": "Moving the legend alone creates a common baseline",
+        "explanation": "Legend placement does not change segment geometry."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Stacked bars serve totals and composition, but most components lack aligned starts across groups. Reorganize the encoding when the priority task changes.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 39",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_128"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ]
+  },
+  {
+    "id": "t04-20",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Matrix position and value channels",
+    "relatedTopics": [
+      "t03",
+      "t06"
+    ],
+    "prompt": "This heatmap summarizes requests by team and day. A new priority is ranking the six individual cells by request count. Which design argument is sound?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The heatmap's lightness provides exact ratios without reading labels",
+        "explanation": "Lightness is ordered but is not a precise ratio judgment channel."
+      },
+      {
+        "id": "b",
+        "text": "Keep the heatmap for team-by-day structure, and consider a sorted common-scale dot plot for count ranking",
+        "explanation": "The two views emphasize different tasks; exact labels still permit numerical lookup in the heatmap."
+      },
+      {
+        "id": "c",
+        "text": "Replace counts with team-specific color scales so dark cells remain comparable",
+        "explanation": "Different scales would undermine comparisons across teams."
+      },
+      {
+        "id": "d",
+        "text": "Connect the team names with a time-series line",
+        "explanation": "Teams are unordered categories, not successive moments."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A matrix makes combinations easy to locate. A sorted position-based view can make fine value ranking easier while sacrificing some matrix structure.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      },
+      {
+        "label": "SI 649 W5, slide 39",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_128"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ],
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "Requests by team and day",
+      "columns": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "rowLabels": [
+        "Atlas",
+        "Beacon"
+      ],
+      "values": [
+        [
+          12,
+          19,
+          17
+        ],
+        [
+          15,
+          20,
+          11
+        ]
+      ],
+      "legendLabel": "Requests",
+      "note": "Synthetic counts. All cells share one lightness scale; the numbers give exact counts."
+    }
+  },
+  {
+    "id": "t04-21",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Separable versus integral channels",
+    "relatedTopics": [
+      "t05"
+    ],
+    "prompt": "A proposed glyph uses rectangle height for protein and width for carbohydrate. Readers must judge protein independently. Why might replacing width with categorical hue for a separate group attribute reduce one kind of interference?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hue is always the most accurate channel for protein quantity",
+        "explanation": "The proposal keeps protein on height; hue is not a precise magnitude channel."
+      },
+      {
+        "id": "b",
+        "text": "Height and width are unrelated to the overall shape",
+        "explanation": "They jointly determine aspect ratio and area, so they can be perceived together."
+      },
+      {
+        "id": "c",
+        "text": "Height and width can be perceived holistically, whereas size and hue can be more separable",
+        "explanation": "The change reduces the coupling of the dimensions, though effectiveness still needs checking."
+      },
+      {
+        "id": "d",
+        "text": "A rectangle cannot be a graphical mark",
+        "explanation": "Rectangles can serve as marks; the issue is the relationship between their channels."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Multiple channels are not automatically independent. Integral dimensions can interfere with judging a single attribute.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 27",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_0"
+      },
+      {
+        "label": "SI 649 W5, slide 33",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_33"
+      }
+    ]
+  },
+  {
+    "id": "t04-22",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Automated encoding selection and constraints",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "An automated chart recommender knows the attribute types, the priority comparison task, and that the output will be printed in black and white. Which selection procedure best follows the lecture's expressiveness/effectiveness reasoning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choose the most colorful option and ignore the print constraint",
+        "explanation": "An encoding that loses distinctions in the delivery medium may be ineffective."
+      },
+      {
+        "id": "b",
+        "text": "Assign channels without knowing attribute semantics",
+        "explanation": "That can imply unsupported order or magnitude."
+      },
+      {
+        "id": "c",
+        "text": "Optimize rendering speed before considering whether the chart answers the task",
+        "explanation": "Fast implementation does not establish meaningful or effective encoding."
+      },
+      {
+        "id": "d",
+        "text": "Reject semantically inappropriate mappings, then prioritize effective channels that survive the delivery constraints",
+        "explanation": "Types, task importance, and practical constraints jointly narrow suitable choices."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Automated recommendations still need meaningful inputs and context. A theoretical channel ranking cannot override a constraint that makes a mapping unreadable.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 38",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_121"
+      },
+      {
+        "label": "SI 649 W5, slide 40",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_237"
+      },
+      {
+        "label": "SI 649 W5, slide 43",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_413"
+      }
+    ]
+  },
+  {
+    "id": "t04-23",
+    "topic": "t04",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Absolute totals versus relative composition",
+    "relatedTopics": [
+      "t02",
+      "t03"
+    ],
+    "prompt": "Using these counts, explain what ordinary stacked bars and 100% stacked bars would emphasize. Compute the repair share at each site, identify the larger total workload, and recommend which view to use if staffing is driven mainly by total jobs.",
+    "modelAnswer": "Site L has 100 jobs and a 30% repair share; M has 200 jobs and a 60% repair share. Ordinary stacked bars preserve the twofold difference in totals while showing components. A 100% stacked view makes both full bars equal and emphasizes the share difference, concealing absolute workload unless totals are added. For total-job staffing, use ordinary zero-based stacked bars or an aligned total-count view, with component counts if needed.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes L = 100 jobs, 30% repairs and M = 200 jobs, 60% repairs.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains that ordinary stacked bars preserve total magnitude.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains that 100% stacking normalizes totals and emphasizes shares.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Recommends a total-preserving view and ties it to the staffing task.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Normalization changes the question the strongest visual cue answers. A composition view is not a workload ranking.",
+    "sources": [
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      },
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Jobs by site and type",
+      "columns": [
+        "Site",
+        "Repairs",
+        "Inspections"
+      ],
+      "rows": [
+        [
+          "L",
+          30,
+          70
+        ],
+        [
+          "M",
+          120,
+          80
+        ]
+      ],
+      "note": "Synthetic counts. The two job types are mutually exclusive and exhaust all jobs at each site."
+    }
+  },
+  {
+    "id": "t04-24",
+    "topic": "t04",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Connection marks and schematic positions",
+    "relatedTopics": [
+      "t10"
+    ],
+    "prompt": "Identify what the node marks and connection marks represent in this diagram. Explain whether the drawn distance between two nodes or a node's area can be used to infer collaboration strength, and state one justified addition if strength must be shown.",
+    "modelAnswer": "Each equal-sized circle represents one team, and each line represents an observed collaboration relationship. The layout is schematic, so spatial distance is not collaboration strength. Equal node areas also contain no varying strength information. If actual link weights are available, add explicit numeric edge labels or a clearly explained width mapping, while retaining relationship identity. Do not infer weights from the drawing alone.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies nodes as teams and connections as collaboration links.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains why schematic distance does not measure relationship strength.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains that constant node area does not encode varying strength.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes an explicit, labeled mapping from actual measured weights, without inventing them.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A graphical property only encodes a data attribute when a mapping defines that relationship. Connection marks can carry topology independently of layout geometry.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 14",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3f76c961cf3_2_259"
+      },
+      {
+        "label": "SI 649 W5, slide 18",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3f78e0ee39c_0_468"
+      },
+      {
+        "label": "SI 649 W4, slide 51",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_231"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Team collaborations",
+      "nodes": [
+        {
+          "id": "A",
+          "label": "Atlas",
+          "x": 15,
+          "y": 50
+        },
+        {
+          "id": "B",
+          "label": "Beacon",
+          "x": 45,
+          "y": 15
+        },
+        {
+          "id": "C",
+          "label": "Cedar",
+          "x": 55,
+          "y": 75
+        },
+        {
+          "id": "D",
+          "label": "Delta",
+          "x": 85,
+          "y": 45
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "from": "A",
+          "to": "C"
+        },
+        {
+          "from": "B",
+          "to": "D"
+        }
+      ],
+      "directed": false,
+      "note": "Synthetic unweighted relationships. The node layout is schematic and all nodes have equal area."
+    }
+  },
+  {
+    "id": "t04-25",
+    "topic": "t04",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Missing data and expressiveness",
+    "relatedTopics": [
+      "t07",
+      "t11"
+    ],
+    "prompt": "A sales dashboard replaces an unreported month with zero and draws a continuous line through it. Explain the semantic problem, one more expressive treatment, and what readers still cannot infer after the correction.",
+    "modelAnswer": "Zero asserts no sales, whereas an unreported month means the value is unknown. The line therefore invents a measured drop and recovery. Mark the month as missing and break the line or use clearly distinguished missing-data notation; keep time spacing accurate. Readers still cannot infer the unobserved month's actual sales or the exact path between the observed months. Explicitly labeled model estimates could be shown separately if justified.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Distinguishes an unknown value from a measured zero.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains the false drop/recovery implied by the encoding.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes a clearly identifiable missing-value treatment with correct time placement.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "States that missing sales or intervening behavior remain unknown without further evidence.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Expressiveness concerns unsupported facts as well as data types. Replacing missingness with a numerical value changes the claim.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 12",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_0"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      },
+      {
+        "label": "SI 649 W11, slide 21: gaps and interpolation",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p17"
+      }
+    ]
+  },
+  {
+    "id": "t04-26",
+    "topic": "t04",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Distribution view tradeoffs",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "A researcher must compare two groups' medians and also investigate whether either group contains two clusters of values. Compare box plots, histograms, and violins for these tasks, and recommend a defensible combination.",
+    "modelAnswer": "Aligned box plots make median and quartile comparisons compact, but can hide multiple clusters. Histograms expose frequency shape, subject to bin width and boundaries; use compatible bins and scales for comparison. Violins expose estimated density but depend on bandwidth and scaling. A defensible combination is box summaries with comparable histograms or raw-point/density detail. No single summary guarantees detection of two clusters, so inspect sensitivity and the underlying data.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains box plots' median/quartile strength and limitation for distribution shape.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains histogram shape information and bin-choice dependence.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains violin density information and smoothing dependence.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Recommends a task-justified combination or equivalent view with compatible comparison settings.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Distribution idioms expose different information. Choice should follow whether the priority is compact summary, individual values, or shape.",
+    "sources": [
+      {
+        "label": "SI 649 W3, slide 9",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g38b9d27d0c7_0_31"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      },
+      {
+        "label": "Vega-Lite official documentation: density estimates, bandwidth, and count scaling",
+        "url": "https://vega.github.io/vega-lite/docs/density.html"
+      }
+    ]
+  },
+  {
+    "id": "t04-27",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Position reserved for spatial meaning",
+    "relatedTopics": [
+      "t03",
+      "t12"
+    ],
+    "prompt": "A planner needs to see whether high demand is geographically clustered around transit stops. A colleague says every measure must be on a Cartesian quantitative position axis because position is more accurate than area. Which response best balances the tasks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Remove location and show only demand rank; geographic clustering will remain visible",
+        "explanation": "A demand rank discards the spatial relationships central to the question."
+      },
+      {
+        "id": "b",
+        "text": "Keep geographic position, use a clearly defined secondary magnitude channel for demand, and add a ranked view if precise comparison is needed",
+        "explanation": "Position is occupied by meaningful spatial data, so a secondary channel is a justified task-driven compromise."
+      },
+      {
+        "id": "c",
+        "text": "Use arbitrary hue as an exact demand scale",
+        "explanation": "Unordered hue is not a precise magnitude mapping."
+      },
+      {
+        "id": "d",
+        "text": "Place equally spaced stops on a line and interpret adjacency as physical proximity",
+        "explanation": "Artificial spacing would misrepresent geographic proximity."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "An effectiveness ranking is guidance under constraints. A task can require position for spatial meaning even when that leaves another attribute on a less precise channel.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      },
+      {
+        "label": "SI 649 W5, slide 38",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_121"
+      },
+      {
+        "label": "SI 649 W4, slide 54",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_251"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, chapters 3 and 5",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ]
+  },
+  {
+    "id": "t04-28",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Binning and information loss",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "A histogram reports 20 observations in [0,10) and 20 in [10,20). No raw values are available. Which conclusion follows from the encoding?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The two bins have equal frequency, but within-bin clusters cannot be recovered",
+        "explanation": "Counts constrain how many observations lie in each interval, not their exact locations within it."
+      },
+      {
+        "id": "b",
+        "text": "The original distribution is uniform across 0 to 20",
+        "explanation": "Equal bin counts do not establish uniformity inside the bins."
+      },
+      {
+        "id": "c",
+        "text": "Every value is either 5 or 15",
+        "explanation": "Bin centers are not necessarily observed values."
+      },
+      {
+        "id": "d",
+        "text": "There must be exactly two modes in the original data",
+        "explanation": "Two populated bins do not prove two modes; binning can hide or create apparent shape."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Aggregation into bins is many-to-one: many raw distributions produce the same counts. Distinguish a fact about binned frequencies from a claim about the original values.",
+    "sources": [
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ]
+  },
+  {
+    "id": "t04-29",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Restricted position ranges versus length ratios",
+    "relatedTopics": [
+      "t05",
+      "t07"
+    ],
+    "prompt": "A scientist compares two readings, 99.1 and 99.4 units. A dot plot places both on a clearly labeled 99.0–99.5 axis and has no bars or stems. Which assessment is most defensible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is necessarily invalid because every numerical axis must start at zero",
+        "explanation": "Position encodings need not always start at zero; the task and truthful labeling matter."
+      },
+      {
+        "id": "b",
+        "text": "The dots imply that 99.4 is four times 99.1",
+        "explanation": "Dots do not encode values as lengths from the axis minimum."
+      },
+      {
+        "id": "c",
+        "text": "Removing all ticks would make the restricted scale safer",
+        "explanation": "Hiding the scale would remove essential interpretation context."
+      },
+      {
+        "id": "d",
+        "text": "The restricted range can support reading the 0.3-unit difference, provided the scale and claim are clear",
+        "explanation": "This uses position for a small difference without presenting truncated bar lengths as total magnitudes."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A clearly labeled position scale can emphasize differences legitimately. This does not justify a proportional claim based on distance from an arbitrary origin.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 12",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_0"
+      },
+      {
+        "label": "SI 649 W5, slide 39",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_128"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, chapters 3 and 5",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ]
+  },
+  {
+    "id": "t04-30",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Equal box summaries do not imply equal shapes",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "Using the displayed summary definitions, two datasets have the same minimum, Q1, median, Q3, and maximum. Dataset A has many values near its quartiles; B has many near its median. What should a designer conclude?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Identical box summaries prove the complete distributions are identical",
+        "explanation": "Five summaries cannot specify all values or their concentration."
+      },
+      {
+        "id": "b",
+        "text": "The datasets must have different medians because their concentrations differ",
+        "explanation": "Different concentrations can occur with the same median."
+      },
+      {
+        "id": "c",
+        "text": "Identical box plots can hide the concentration difference; add raw points or a suitable shape view",
+        "explanation": "The summary does not encode all distributional structure."
+      },
+      {
+        "id": "d",
+        "text": "Changing the box color alone reveals the omitted concentration",
+        "explanation": "Color can distinguish groups but cannot recover omitted data."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A compact statistical summary can remain faithful yet insufficient for a shape-comparison task.",
+    "sources": [
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Shared five-number summary",
+      "columns": [
+        "Dataset",
+        "Minimum",
+        "Q1",
+        "Median",
+        "Q3",
+        "Maximum"
+      ],
+      "rows": [
+        [
+          "A",
+          0,
+          10,
+          20,
+          30,
+          40
+        ],
+        [
+          "B",
+          0,
+          10,
+          20,
+          30,
+          40
+        ]
+      ],
+      "note": "Synthetic summaries computed under the same quartile convention. The prompt supplies additional information about within-distribution concentration."
+    }
+  },
+  {
+    "id": "t04-31",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Ordinal semantics and quantitative-looking spacing",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "Satisfaction is recorded only as low, medium, or high. A proposed chart codes these as 1, 2, and 3 and claims the medium-to-high improvement equals the low-to-medium improvement. Which critique is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ordering the labels is itself invalid",
+        "explanation": "These categories do have a meaningful order."
+      },
+      {
+        "id": "b",
+        "text": "The label 'high' must be nominal because it is text",
+        "explanation": "Storage format does not determine abstract data type."
+      },
+      {
+        "id": "c",
+        "text": "Equal display spacing can be a layout convention, but it does not establish equal differences in satisfaction",
+        "explanation": "Ordinal order alone does not justify quantitative gap claims."
+      },
+      {
+        "id": "d",
+        "text": "Any three ordered categories must have a meaningful zero",
+        "explanation": "The ordinal scale does not provide a ratio-scale origin."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Expressive encoding preserves order without claiming unsupported interval meaning. Separate display geometry from the semantics of the attribute.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      },
+      {
+        "label": "SI 649 W5, slide 30",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_36"
+      },
+      {
+        "label": "SI 649 W6, slide 4",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h717decc8cde86c4d_0_245"
+      }
+    ]
+  },
+  {
+    "id": "t04-32",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Absolute trajectories and normalized change",
+    "relatedTopics": [
+      "t03",
+      "t11"
+    ],
+    "prompt": "The shared-scale chart shows two services. The task is to compare relative growth from week 1 to week 3 rather than absolute change. Which statement and redesign are appropriate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atlas grew faster because it has the higher values; keep only its line",
+        "explanation": "Level is not relative growth."
+      },
+      {
+        "id": "b",
+        "text": "Both grew by 20%, so rescaling cannot change the comparison",
+        "explanation": "Atlas grows by 20%, but Beacon grows by 100%."
+      },
+      {
+        "id": "c",
+        "text": "Beacon grew by fewer requests, so it cannot have greater relative growth",
+        "explanation": "Both grow by 20 requests, and relative growth depends on the baseline."
+      },
+      {
+        "id": "d",
+        "text": "Atlas grew 20% and Beacon 100%; a clearly labeled baseline index or percentage-change view supports the new task",
+        "explanation": "The derivation changes the measure to growth relative to each service's starting value."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Common absolute scales support comparing levels and count differences. Comparing proportional change requires a defined denominator and a corresponding derived encoding.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      },
+      {
+        "label": "SI 649 W4, slide 28",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_649"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ],
+    "stimulus": {
+      "kind": "lines",
+      "title": "Requests by service",
+      "xLabel": "Week number",
+      "yLabel": "Requests per week",
+      "series": [
+        {
+          "name": "Atlas",
+          "values": [
+            {
+              "x": 1,
+              "y": 100
+            },
+            {
+              "x": 2,
+              "y": 110
+            },
+            {
+              "x": 3,
+              "y": 120
+            }
+          ]
+        },
+        {
+          "name": "Beacon",
+          "values": [
+            {
+              "x": 1,
+              "y": 20
+            },
+            {
+              "x": 2,
+              "y": 30
+            },
+            {
+              "x": 3,
+              "y": 40
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic weekly counts. Both services use the same request definition and observation intervals."
+    }
+  },
+  {
+    "id": "t04-33",
+    "topic": "t04",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Mixed units and chart choice",
+    "relatedTopics": [
+      "t02",
+      "t03"
+    ],
+    "prompt": "A logistics chart places daily shipments and electricity use in kWh on one shared numerical axis as paired bars. The manager alternates between two tasks: comparing each measure across days, and examining whether the measures vary together. Diagnose the shared-axis issue and propose a suitable view for each task. State one limit on interpreting the relationship.",
+    "modelAnswer": "Shipment counts and kWh are unlike units, so one common numerical axis makes their bar heights look directly comparable without a meaningful shared quantity. For within-measure comparisons over days, use separate aligned panels with clearly labeled units and chronological positions. For the paired relationship, use a scatterplot with one day per point, shipments on one axis and kWh on the other. Neither view alone establishes that more shipments cause greater electricity use.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies that counts and kWh do not share a meaningful magnitude scale.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Proposes separate unit-labeled panels for within-measure comparisons over days.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes a one-day-per-point scatterplot for the paired relationship.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains the task-to-encoding fit and avoids a causal conclusion from association alone.",
+        "weight": 1
+      }
+    ],
+    "explanation": "The same data can support different views because the operations differ. Separate axes in a scatterplot do not equate their units.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 7",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3fbd6f659fa_0_168"
+      },
+      {
+        "label": "SI 649 W4, slide 48",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_189"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ]
+  },
+  {
+    "id": "t04-34",
+    "topic": "t04",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Scale consistency across small multiples",
+    "relatedTopics": [
+      "t05",
+      "t07"
+    ],
+    "prompt": "Two separate bar-chart panels have equal physical height. Room A shows 90 visits on a 0–100 scale; Room B shows 9 visits on a 0–10 scale. Both bars fill 90% of their panels. The task is to compare absolute visits across rooms. Explain the risk, calculate the actual comparison, and redesign the panels. State the tradeoff of retaining independent scales.",
+    "modelAnswer": "Equal displayed bar lengths can suggest equal visits even though A has ten times B's count. The panels use different scale factors: 90/100 = 0.9 and 9/10 = 0.9. For cross-room magnitude comparison, use a shared 0–100 scale, or put both bars in one common-scale view, so lengths encode compatible quantities. Label units and counts. Separate local scales could serve local variation, but must be explicit and would weaken direct absolute comparison.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains that different scale factors create equal displayed lengths for unequal counts.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Computes A/B = 90/9 = 10 and explains both 90% panel heights.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes a common scale or a single aligned view for the stated task.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "States the tradeoff between local detail and cross-panel magnitude comparison.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A zero baseline is necessary for these bars but not sufficient for accurate comparisons across panels; the scale factors also need to match.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 39",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_128"
+      },
+      {
+        "label": "SI 649 W6, slide 12",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_0"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      },
+      {
+        "label": "SI 649 W9, slide 18: shared versus free scales",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p11"
+      }
+    ]
+  },
+  {
+    "id": "t04-35",
+    "topic": "t04",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Discriminability and category overload",
+    "relatedTopics": [
+      "t05",
+      "t06"
+    ],
+    "prompt": "A dense scatterplot uses hue alone to distinguish 28 unordered laboratories. The most important task is comparing two selected laboratories, and the display will also be printed in grayscale. Propose a redesign and explain two distinct limitations of the original encoding.",
+    "modelAnswer": "Twenty-eight hue categories can be hard to discriminate and match to a legend, especially in dense overlapping marks. Grayscale printing can erase distinctions that depend on hue. For comparing two laboratories, filter or highlight the selected pair and use direct labels plus distinguishable shapes, or facet them into aligned panels with common axes. Retain accessible identifiers and, where relevant, context for the other labs. The choice should be tested on the actual pair-comparison task; no fixed universal color-capacity threshold is assumed.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains difficulty discriminating or tracking many categories in a dense plot.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains loss of hue-only distinctions in grayscale.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes a concrete pair-focused view using labels, shapes, facets, or equivalent supported distinctions.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Connects the redesign to the comparison task and retains meaningful axes/context.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A theoretically suitable identity channel may be ineffective when category count, density, or delivery constraints overwhelm it.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 31",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_7"
+      },
+      {
+        "label": "SI 649 W5, slide 32",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_48"
+      },
+      {
+        "label": "SI 649 W5, slide 43",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_413"
+      }
+    ]
+  },
+  {
+    "id": "t04-36",
+    "topic": "t04",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Frequency versus distribution shape",
+    "relatedTopics": [
+      "t02",
+      "t03"
+    ],
+    "prompt": "Two groups have the binned counts below using identical duration bins. The task is to compare the shapes of their duration distributions, not total workload. Calculate relative bin frequencies, explain how raw count heights could distract from that task, and recommend the scale and labels for comparison.",
+    "modelAnswer": "Group A has 20 observations and B has 200. Their relative bin frequencies are identical: 10%, 80%, and 10%. Raw count heights in B are ten times A's even though the relative shapes match. Use the same bins and a common percentage-of-group scale for both distributions, labeled with bin units, denominator definitions, and sample sizes. Retain counts if workload becomes important; normalizing intentionally removes total-size differences.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes group totals 20 and 200.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Computes both relative distributions as 10%, 80%, and 10%.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains the difference between raw frequency magnitude and relative distribution shape.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Recommends common bins and a common relative-frequency scale while reporting sample sizes.",
+        "weight": 1
+      }
+    ],
+    "explanation": "An encoding can faithfully show raw counts yet emphasize the wrong comparison. Normalization is a task-dependent transformation with an information tradeoff.",
+    "sources": [
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      },
+      {
+        "label": "SI 649 W4, slide 28",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_649"
+      },
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Duration-bin counts",
+      "columns": [
+        "Duration interval (minutes)",
+        "Group A",
+        "Group B"
+      ],
+      "rows": [
+        [
+          "[0,10)",
+          2,
+          20
+        ],
+        [
+          "[10,20)",
+          16,
+          160
+        ],
+        [
+          "[20,30)",
+          2,
+          20
+        ]
+      ],
+      "note": "Synthetic data. Intervals include their left endpoint and exclude their right endpoint; each observation belongs to one bin."
+    }
+  },
+  {
+    "id": "t04-37",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Joint semantic, task, and medium constraints",
+    "relatedTopics": [
+      "t02",
+      "t05"
+    ],
+    "prompt": "A printed report must compare product profits, including negative values, and identify each product's unordered division. Fine profit comparison is the priority, and printing is grayscale. Which design best satisfies all stated constraints?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aligned bars extending from a labeled zero for signed profit, with product and division text labels",
+        "explanation": "Signed lengths support gain/loss magnitude comparison, and labels preserve division identity in grayscale."
+      },
+      {
+        "id": "b",
+        "text": "A pie of signed profit values with categorical hues for divisions",
+        "explanation": "Negative profits are not nonnegative slices of a whole, and hue alone is unreliable in grayscale."
+      },
+      {
+        "id": "c",
+        "text": "Circle radius proportional to signed profit, with darker divisions meaning larger divisions",
+        "explanation": "Negative radius is invalid and an unordered division label has no stated magnitude."
+      },
+      {
+        "id": "d",
+        "text": "Equal-size product icons arranged alphabetically, with profit encoded only by subtle gray differences",
+        "explanation": "Identity is available, but the key fine magnitude task is assigned a relatively weak channel despite usable position/length."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A defensible mapping must pass semantic constraints, prioritize the important comparison, and remain interpretable in its delivery medium.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      },
+      {
+        "label": "SI 649 W5, slide 38",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_121"
+      },
+      {
+        "label": "SI 649 W5, slide 43",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_413"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ]
+  },
+  {
+    "id": "t04-38",
+    "topic": "t04",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Deriving the measure before assigning channels",
+    "relatedTopics": [
+      "t02",
+      "t03"
+    ],
+    "prompt": "A factory manager asks which station is closest to capacity in absolute remaining units, not utilization percentage. From the table, which encoding plan most directly supports the task while retaining context?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use a pie of used units across stations and select its largest slice",
+        "explanation": "Share of all used units is neither a station's remaining capacity nor its utilization."
+      },
+      {
+        "id": "b",
+        "text": "Derive capacity minus used units and plot remaining units on a common scale, with capacity and usage available as labels",
+        "explanation": "The values 20, 15, and 10 directly encode the target and identify C as closest in absolute units."
+      },
+      {
+        "id": "c",
+        "text": "Compare used units alone because a larger used count always means less spare capacity",
+        "explanation": "Used count must be related to each station's capacity."
+      },
+      {
+        "id": "d",
+        "text": "Use identical 100% bars and omit component labels because equal outer lengths reveal spare-unit differences",
+        "explanation": "Equal full lengths remove absolute differences and do not directly encode remaining units."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The most effective channel cannot rescue a measure that answers the wrong question. Derive the target quantity first, then encode it directly.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 28",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_649"
+      },
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, chapters 3 and 5",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Station capacity and usage",
+      "columns": [
+        "Station",
+        "Capacity (units)",
+        "Used (units)"
+      ],
+      "rows": [
+        [
+          "A",
+          100,
+          80
+        ],
+        [
+          "B",
+          60,
+          45
+        ],
+        [
+          "C",
+          200,
+          190
+        ]
+      ],
+      "note": "Synthetic capacities measured over the same production interval. Used units are included within capacity."
+    }
+  },
+  {
+    "id": "t04-39",
+    "topic": "t04",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "A defensible multichannel design specification",
+    "relatedTopics": [
+      "t02",
+      "t03",
+      "t05"
+    ],
+    "prompt": "A purchasing team must compare price against battery life across laptop models and identify models under $1,000 with at least 12 hours of battery life. Manufacturer is nominal, warranty is ordered as basic/extended/premium without known equal gaps, and weight in kg is secondary. Specify a complete design that preserves those semantics, prioritizes the threshold task, and acknowledges one tradeoff.",
+    "modelAnswer": "Use one point per model with price on x and battery life on y, including units and clearly labeled threshold guides at $1,000 and 12 hours. The qualifying region uses price strictly below $1,000 and battery life at least 12 hours. Use categorical hue or facets for manufacturer; show warranty as ordered labels or an explicitly ordered lightness scheme without interpreting equal gaps numerically. Weight can use point area with a clear legend or appear in labels/details because it is secondary. Avoid assigning every attribute a channel if clutter defeats threshold comparison. Overplotting or weak area precision is a tradeoff, addressed with detail views, labels, filtering, or a supporting table.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Specifies one-model-per-mark and two quantitative positions with clear threshold conditions.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Gives a suitable nominal mapping for manufacturer and an ordinal mapping for warranty without equal-interval claims.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Handles secondary weight explicitly with a suitable quantitative mapping or readable detail.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains task priority and a concrete encoding tradeoff with a mitigation.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A strong specification combines semantics, channel priority, and task conditions. More simultaneous channels are not automatically more useful.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 27",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_0"
+      },
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      },
+      {
+        "label": "SI 649 W5, slide 35",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3f78e0ee39c_0_497"
+      },
+      {
+        "label": "SI 649 W5, slide 38",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_121"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ]
+  },
+  {
+    "id": "t04-40",
+    "topic": "t04",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "Critique an encoding recommendation without universal rankings",
+    "relatedTopics": [
+      "t03",
+      "t05",
+      "t07"
+    ],
+    "prompt": "A design reviewer says, 'Common-scale position is ranked above lightness, so replace every heatmap with a dot plot. That will make every task better.' Construct a counterexample task where matrix structure is valuable, a task where aligned positions would be preferable, and a plan to evaluate the tradeoff without assuming either chart always wins.",
+    "modelAnswer": "A team-by-day matrix may help identify whether high activity repeatedly occurs in the same column or a contiguous block, because cell position preserves the two-way grouping structure. A sorted dot plot is a stronger candidate for finely ranking a few nearly equal cell values by aligned position. Exact numeric labels may support precise lookup within a heatmap, so the benefit depends on the actual design. Build both views with the same data, units, labels, and comparable display space. Ask representative users to complete both a matrix-pattern task and a fine-ranking task, recording accuracy and completion time with order controlled. Decide from performance and interpretation, not from a task-independent chart hierarchy.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Gives a concrete matrix-pattern task and explains the value of row/column structure.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Gives a concrete fine-comparison task and explains aligned-position benefits.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Designs comparable task-based evaluation with accuracy or time and control of presentation/order.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains why rankings are conditional and identifies a relevant tradeoff such as labels, structure, density, or scale.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Channel evidence informs design choices, but a chart also organizes records and supports navigation. Evaluate the entire idiom against the intended task.",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      },
+      {
+        "label": "SI 649 W5, slide 39",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_128"
+      },
+      {
+        "label": "SI 649 W5, slide 44",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_436"
+      },
+      {
+        "label": "SI 649 W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      },
+      {
+        "label": "SI 649 W8, slide 28: controlled comparison",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W8, slide 30: accuracy and completion time",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p18"
+      }
+    ]
+  }
+]

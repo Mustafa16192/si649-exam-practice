@@ -1,0 +1,2282 @@
+[
+  {
+    "id": "t03-01",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Action and target",
+    "relatedTopics": [],
+    "prompt": "A bike-share manager asks, 'Compare rental counts across stations for the same day.' Which pair correctly separates the action from the target?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compare; rental counts by station",
+        "explanation": "Compare is the operation; the station-level counts are the quantities inspected."
+      },
+      {
+        "id": "b",
+        "text": "Rental counts; compare stations",
+        "explanation": "A quantity is a target, not an action."
+      },
+      {
+        "id": "c",
+        "text": "Use bars; station names",
+        "explanation": "Using bars specifies an encoding, and names alone omit the quantities being compared."
+      },
+      {
+        "id": "d",
+        "text": "Discover; the color legend",
+        "explanation": "The requested operation is comparison, and the legend is not the analytical target."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A useful task abstraction names both an operation and the data aspect it operates on.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 13",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_259"
+      },
+      {
+        "label": "SI 649 W8, slide 15",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p5"
+      }
+    ]
+  },
+  {
+    "id": "t03-02",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Task versus interaction technique",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "Which requirement states an analytical goal rather than only a user-interface technique?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add a dropdown above the chart",
+        "explanation": "A dropdown is a control; its analytical purpose remains unspecified."
+      },
+      {
+        "id": "b",
+        "text": "Identify the service branch with the longest typical wait",
+        "explanation": "This names an action and a target that can guide representation and interaction choices."
+      },
+      {
+        "id": "c",
+        "text": "Enable a pinch gesture",
+        "explanation": "This specifies an input gesture without a data question."
+      },
+      {
+        "id": "d",
+        "text": "Place the legend on the right",
+        "explanation": "This specifies layout rather than a user's analytical goal."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The reason for using a control should be separable from the control itself. Several techniques might support the same goal.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 10",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_293"
+      },
+      {
+        "label": "SI 649 W4, slide 14",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_267"
+      }
+    ]
+  },
+  {
+    "id": "t03-03",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Consume and present",
+    "relatedTopics": [
+      "t13"
+    ],
+    "prompt": "Using the formal task taxonomy, how should a curator's goal of communicating an already-established finding through a chart be classified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Produce: derive",
+        "explanation": "Derive creates new data elements, which is not the stated goal."
+      },
+      {
+        "id": "b",
+        "text": "Produce: record",
+        "explanation": "Record saves an artifact or state rather than describing the purpose of communicating a finding."
+      },
+      {
+        "id": "c",
+        "text": "Consume: present",
+        "explanation": "Present communicates information already known to the presenter."
+      },
+      {
+        "id": "d",
+        "text": "Consume: discover",
+        "explanation": "Discover seeks new knowledge or examines hypotheses; the finding here is already established."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Discover, present, and enjoy belong to consume in the formal taxonomy. Creating a presentation does not by itself make the analytical goal 'produce.'",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 20",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_605"
+      },
+      {
+        "label": "SI 649 W4, slide 22",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_543"
+      }
+    ]
+  },
+  {
+    "id": "t03-04",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Derive new attributes",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "An analyst calculates cost per completed repair from total costs and completed-repair counts. Which produce action describes the calculation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Annotate",
+        "explanation": "Annotate adds explanatory material to existing visual elements."
+      },
+      {
+        "id": "b",
+        "text": "Record",
+        "explanation": "Record preserves an artifact or state; it does not name the calculation."
+      },
+      {
+        "id": "c",
+        "text": "Present",
+        "explanation": "Present is a consume action concerned with communicating known information."
+      },
+      {
+        "id": "d",
+        "text": "Derive",
+        "explanation": "The calculation creates a new attribute from existing data."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Computing a ratio is derivation. Its definition and denominator also become part of the data abstraction.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 25",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_561"
+      },
+      {
+        "label": "SI 649 W4, slide 28",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_649"
+      }
+    ]
+  },
+  {
+    "id": "t03-05",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Lookup with known identity and location",
+    "relatedTopics": [],
+    "prompt": "A reader knows that the North branch's value is in row 4, column 2 of a table and goes directly to that cell. What is the search action?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Locate",
+        "explanation": "Locate applies when the target is known but its location is unknown."
+      },
+      {
+        "id": "b",
+        "text": "Lookup",
+        "explanation": "Both the branch's identity and its cell location are already known."
+      },
+      {
+        "id": "c",
+        "text": "Browse",
+        "explanation": "Browse starts with a known location but without a particular target identity."
+      },
+      {
+        "id": "d",
+        "text": "Explore",
+        "explanation": "Explore starts without either a known target identity or location."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Search classifications depend on knowledge before the search, not on whether a table or a map is used.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 30",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_694"
+      },
+      {
+        "label": "SI 649 W4, slide 31",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_720"
+      }
+    ]
+  },
+  {
+    "id": "t03-06",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Locate a known target",
+    "relatedTopics": [],
+    "prompt": "A reader needs record R-218 but does not know where it appears in a long dashboard. Which search action applies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lookup",
+        "explanation": "The display location is not known."
+      },
+      {
+        "id": "b",
+        "text": "Summarize",
+        "explanation": "Summarize is a query over a set, not this search for a named record."
+      },
+      {
+        "id": "c",
+        "text": "Locate",
+        "explanation": "The record's identity is known and its display location must be found."
+      },
+      {
+        "id": "d",
+        "text": "Browse",
+        "explanation": "The reader has a specific target identity, rather than only a known search region."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Knowing what to find without knowing where to find it defines locate.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 32",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_732"
+      }
+    ]
+  },
+  {
+    "id": "t03-07",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Browse within a known region",
+    "relatedTopics": [],
+    "prompt": "Before inspecting this heatmap, a librarian decides to inspect the Tuesday row for unusually busy hours without knowing which hour will stand out. Which search action best describes that step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Explore",
+        "explanation": "The search region is already specified as Tuesday."
+      },
+      {
+        "id": "b",
+        "text": "Lookup",
+        "explanation": "No particular hour-cell has been selected in advance."
+      },
+      {
+        "id": "c",
+        "text": "Locate",
+        "explanation": "The identity of the interesting hour is not yet known."
+      },
+      {
+        "id": "d",
+        "text": "Browse",
+        "explanation": "The reader searches a known region for targets whose identities are unknown."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A 'location' in the search taxonomy can be a row or time window, not only a geographic place.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 30",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_694"
+      },
+      {
+        "label": "SI 649 W4, slide 33",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_742"
+      }
+    ],
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "Hourly library arrivals",
+      "columns": [
+        "09:00",
+        "10:00",
+        "11:00"
+      ],
+      "rowLabels": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "values": [
+        [
+          7,
+          8,
+          9
+        ],
+        [
+          8,
+          24,
+          10
+        ],
+        [
+          6,
+          7,
+          9
+        ]
+      ],
+      "legendLabel": "Arrivals (visits)",
+      "note": "Synthetic counts. For this task, inspect only the Tuesday row; no particular hour is nominated beforehand."
+    }
+  },
+  {
+    "id": "t03-08",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Identify query scope",
+    "relatedTopics": [],
+    "prompt": "After finding a particular shipment, an analyst reads its arrival time and destination. Which low-level query action applies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Identify",
+        "explanation": "The analyst inspects the properties of one target, even though it has multiple attributes."
+      },
+      {
+        "id": "b",
+        "text": "Compare",
+        "explanation": "There is no second shipment or target being compared."
+      },
+      {
+        "id": "c",
+        "text": "Summarize",
+        "explanation": "The task is not describing an entire set of shipments."
+      },
+      {
+        "id": "d",
+        "text": "Locate",
+        "explanation": "Locate describes finding the shipment, not reading its properties after it is found."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Query scope is about targets, not the number of attributes read for one target.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 36",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_760"
+      }
+    ]
+  },
+  {
+    "id": "t03-09",
+    "topic": "t03",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Abstracting a domain request",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "A cafeteria manager asks, 'Which lunch periods had the longest queues last week?' Rewrite this as an action and target. State two data-definition details needed before comparing periods.",
+    "modelAnswer": "Compare queue lengths across lunch periods and identify the maximum or highest periods. Define queue length consistently, for example mean number of people waiting per period rather than mixing means with peaks. Define the lunch-period boundaries and comparable observation coverage for last week.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Names comparison or identification of extremes as the action.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Names queue-length values across lunch periods as the target.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Defines a consistent queue measure, such as mean, peak, or count at a fixed instant.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Specifies period boundaries or comparable sampling coverage.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Abstraction makes the operation reusable while retaining semantics needed for a valid comparison. A maximum of period means is different from a maximum instantaneous queue.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 10",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_293"
+      },
+      {
+        "label": "SI 649 W4, slide 45",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_121"
+      },
+      {
+        "label": "SI 649 W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      }
+    ]
+  },
+  {
+    "id": "t03-10",
+    "topic": "t03",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Annotate, record, and derive",
+    "relatedTopics": [],
+    "prompt": "Classify each step using the formal produce actions: (1) calculate weekly totals from daily records; (2) add a note explaining a holiday dip to a chart; (3) save the chart's filter settings so the analysis can be reopened. Explain why the three labels differ.",
+    "modelAnswer": "(1) Derive creates weekly totals. (2) Annotate attaches an explanation to an existing visual element. (3) Record preserves settings as an artifact for later use. The distinction concerns what each step produces: data, explanatory material, or a saved state.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Correctly labels weekly-total calculation as derive.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Correctly labels the note as annotate.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Correctly labels saved filter settings as record.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains the difference between new data, added explanation, and persisted state.",
+        "weight": 1
+      }
+    ],
+    "explanation": "One workflow can contain all three produce actions. Saving an annotation could itself be a later record step.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 25",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_561"
+      },
+      {
+        "label": "SI 649 W4, slide 26",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_640"
+      },
+      {
+        "label": "SI 649 W4, slide 27",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_657"
+      },
+      {
+        "label": "SI 649 W4, slide 28",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_649"
+      }
+    ]
+  },
+  {
+    "id": "t03-11",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Open-ended exploration",
+    "relatedTopics": [],
+    "prompt": "A researcher opens an overview of an unfamiliar dataset, with no nominated record and no region in mind, to look for unexpected patterns. Which search action best fits the initial step?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Browse",
+        "explanation": "Browse would require a known region in which to search."
+      },
+      {
+        "id": "b",
+        "text": "Locate",
+        "explanation": "Locate would require a known target identity."
+      },
+      {
+        "id": "c",
+        "text": "Explore",
+        "explanation": "Neither the identity nor the location of an interesting target is known initially."
+      },
+      {
+        "id": "d",
+        "text": "Lookup",
+        "explanation": "Lookup requires both identity and location to be known."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Open-ended discovery can involve explore at the search level. Discover and explore name different levels of the taxonomy.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 16",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f75c239607_0_145"
+      },
+      {
+        "label": "SI 649 W4, slide 34",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_750"
+      }
+    ]
+  },
+  {
+    "id": "t03-12",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Extremes versus anomalies",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A supervisor uses these counts to find the least-used desk. No expected range or anomaly model has been supplied. Which conclusion is justified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Desk A is a confirmed statistical anomaly",
+        "explanation": "A minimum alone does not establish unusualness under a reference or model."
+      },
+      {
+        "id": "b",
+        "text": "The target is the correlation between desk name and use",
+        "explanation": "Desk labels are categories; the task asks for the smallest count."
+      },
+      {
+        "id": "c",
+        "text": "Desk C is least used because its bar is longest",
+        "explanation": "The longest zero-based bar represents the greatest count."
+      },
+      {
+        "id": "d",
+        "text": "Desk A is the minimum; whether it is anomalous requires a reference",
+        "explanation": "The counts establish the extreme but not a statistical anomaly."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Every nonempty finite set has a minimum and maximum. Anomaly judgments require more than rank.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 42",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_17"
+      },
+      {
+        "label": "SI 649 W4, slide 45",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_121"
+      },
+      {
+        "label": "Visualization Problem Types Reference Guide",
+        "url": "https://docs.google.com/document/d/1Xoo6_EnebOBkP4T40lf23r3DFKeJ2yGAR-A9Dy-brNo/edit"
+      }
+    ],
+    "stimulus": {
+      "kind": "bars",
+      "title": "Daily help-desk visits",
+      "xLabel": "Visits",
+      "yLabel": "Desk",
+      "values": [
+        {
+          "label": "A",
+          "value": 18
+        },
+        {
+          "label": "B",
+          "value": 20
+        },
+        {
+          "label": "C",
+          "value": 22
+        },
+        {
+          "label": "D",
+          "value": 21
+        }
+      ],
+      "baseline": 0,
+      "note": "Synthetic data for one day. No historical or peer expectation is supplied."
+    }
+  },
+  {
+    "id": "t03-13",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Distribution target",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "A designer asks whether task-completion times are tightly concentrated or have a long upper tail. Which action-target pair most directly captures the request?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Summarize the distribution of completion time",
+        "explanation": "Concentration and tail behavior concern the spread and shape of one attribute."
+      },
+      {
+        "id": "b",
+        "text": "Identify the identity of the fastest participant",
+        "explanation": "An extreme does not describe the full distribution."
+      },
+      {
+        "id": "c",
+        "text": "Compare participant names alphabetically",
+        "explanation": "Alphabetical order does not address completion-time shape."
+      },
+      {
+        "id": "d",
+        "text": "Trace paths among participants",
+        "explanation": "No relationship or network data are part of the question."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A distribution task examines how values are spread, motivating a distribution view rather than a display of only the minimum.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 45",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_121"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ]
+  },
+  {
+    "id": "t03-14",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Association target and causal limits",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "An analyst asks whether departments with greater training participation tend to have fewer support tickets per employee. Which interpretation fits the displayed observations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "This is a topology task proving training prevents tickets",
+        "explanation": "The plot has attribute pairs, not links, and observational association is not proof of prevention."
+      },
+      {
+        "id": "b",
+        "text": "This is a relationship task; the displayed negative association does not establish causation",
+        "explanation": "The target is covariation between two quantitative attributes, with causal limits."
+      },
+      {
+        "id": "c",
+        "text": "This is only a single-value lookup task",
+        "explanation": "The question concerns a pattern across departments, not one department's value."
+      },
+      {
+        "id": "d",
+        "text": "The departments are causally independent because points do not touch",
+        "explanation": "Point separation on a scatterplot does not establish causal independence."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Two quantitative positions support examining association. Study design and alternative explanations are still needed for causal claims.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 46",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_145"
+      },
+      {
+        "label": "SI 649 W4, slide 48",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_189"
+      },
+      {
+        "label": "Visualization Problem Types Reference Guide",
+        "url": "https://docs.google.com/document/d/1Xoo6_EnebOBkP4T40lf23r3DFKeJ2yGAR-A9Dy-brNo/edit"
+      }
+    ],
+    "stimulus": {
+      "kind": "scatter",
+      "title": "Training and support requests",
+      "xLabel": "Training participation (%)",
+      "yLabel": "Tickets per employee",
+      "points": [
+        {
+          "x": 20,
+          "y": 8,
+          "label": "A"
+        },
+        {
+          "x": 40,
+          "y": 6,
+          "label": "B"
+        },
+        {
+          "x": 60,
+          "y": 5,
+          "label": "C"
+        },
+        {
+          "x": 80,
+          "y": 3,
+          "label": "D"
+        }
+      ],
+      "note": "Synthetic department-level observations from one quarter, not an experiment."
+    }
+  },
+  {
+    "id": "t03-15",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Change versus endpoint ranking",
+    "relatedTopics": [
+      "t11"
+    ],
+    "prompt": "A manager wants the service with the largest decline from week 1 to week 3. Which answer addresses that task?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Service Cedar, because it has the lowest week-3 value",
+        "explanation": "Cedar ends lower but declines by only 2 requests."
+      },
+      {
+        "id": "b",
+        "text": "Service Birch, because its initial value is smallest",
+        "explanation": "Birch does not have the smallest initial value, and initial rank is not the task."
+      },
+      {
+        "id": "c",
+        "text": "Both services, because both decline",
+        "explanation": "The task asks for the greatest decline, not just any decline."
+      },
+      {
+        "id": "d",
+        "text": "Service Birch, because it falls by 10 requests rather than 2",
+        "explanation": "Birch changes from 30 to 20; Cedar changes from 15 to 13."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Comparing changes requires using both endpoints. Comparing final values answers a different question.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 41",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_47"
+      },
+      {
+        "label": "SI 649 W8, slide 13",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p6"
+      },
+      {
+        "label": "SI 649 W8, slide 15",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p5"
+      }
+    ],
+    "stimulus": {
+      "kind": "lines",
+      "title": "Weekly service requests",
+      "xLabel": "Week number",
+      "yLabel": "Requests per week",
+      "series": [
+        {
+          "name": "Birch",
+          "values": [
+            {
+              "x": 1,
+              "y": 30
+            },
+            {
+              "x": 2,
+              "y": 25
+            },
+            {
+              "x": 3,
+              "y": 20
+            }
+          ]
+        },
+        {
+          "name": "Cedar",
+          "values": [
+            {
+              "x": 1,
+              "y": 15
+            },
+            {
+              "x": 2,
+              "y": 14
+            },
+            {
+              "x": 3,
+              "y": 13
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic data. Compare absolute changes in weekly counts, not relative percentage changes."
+    }
+  },
+  {
+    "id": "t03-16",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Path target in a network",
+    "relatedTopics": [
+      "t10"
+    ],
+    "prompt": "In this directed network, a planner asks for a route from A to D using the fewest links. Which action-target answer is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compare directed paths; A → C → D has two links",
+        "explanation": "Following arrow direction, this route has fewer links than A → B → C → D."
+      },
+      {
+        "id": "b",
+        "text": "Compare node areas; A → B → C → D is shortest",
+        "explanation": "Node area is not the requested criterion, and that path uses three links."
+      },
+      {
+        "id": "c",
+        "text": "Summarize a distribution; D → C → A has two links",
+        "explanation": "The proposed route reverses both directed edges."
+      },
+      {
+        "id": "d",
+        "text": "Compare geographic distance; A → D is one link",
+        "explanation": "No A-to-D link exists, and the layout does not encode geographic distance."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A path task uses connectivity and the specified route criterion. Euclidean distances between drawn nodes need not mean anything.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 51",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_231"
+      },
+      {
+        "label": "SI 649 W4, slide 52",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_243"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Permitted transfers",
+      "nodes": [
+        {
+          "id": "A",
+          "label": "A",
+          "x": 10,
+          "y": 50
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "x": 40,
+          "y": 15
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "x": 60,
+          "y": 65
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "x": 90,
+          "y": 50
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "from": "B",
+          "to": "C"
+        },
+        {
+          "from": "A",
+          "to": "C"
+        },
+        {
+          "from": "C",
+          "to": "D"
+        }
+      ],
+      "directed": true,
+      "note": "Synthetic network. All links have equal cost; node positions are schematic."
+    }
+  },
+  {
+    "id": "t03-17",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Spatial targets and required data",
+    "relatedTopics": [
+      "t02",
+      "t12"
+    ],
+    "prompt": "A city analyst wants to compare whether two proposed service-area boundaries overlap. Which input most directly supports the target?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only the total number of residents in each area",
+        "explanation": "Totals do not determine the areas' boundary shapes or overlap."
+      },
+      {
+        "id": "b",
+        "text": "The two boundary geometries in a compatible coordinate reference",
+        "explanation": "The target is a spatial relationship between shapes."
+      },
+      {
+        "id": "c",
+        "text": "A ranking of area names by population",
+        "explanation": "A population ranking discards the geometry needed for overlap."
+      },
+      {
+        "id": "d",
+        "text": "A list of colors assigned to the areas",
+        "explanation": "Styling does not supply the underlying boundaries."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Task abstraction can reveal missing data. A spatial overlap question requires geometry rather than only category totals.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 54",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_251"
+      }
+    ]
+  },
+  {
+    "id": "t03-18",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Task-aligned evaluation",
+    "relatedTopics": [
+      "t01",
+      "t07"
+    ],
+    "prompt": "A chart is intended to let dispatchers identify the two slowest service categories. Which evaluation most directly tests that purpose?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask which palette looks most modern",
+        "explanation": "Aesthetic preference does not measure success on the identification task."
+      },
+      {
+        "id": "b",
+        "text": "Count how many chart controls exist",
+        "explanation": "More controls do not establish task performance."
+      },
+      {
+        "id": "c",
+        "text": "Ask dispatchers to identify the two slowest categories and measure correctness and completion time",
+        "explanation": "The evaluation directly reproduces the intended action and target."
+      },
+      {
+        "id": "d",
+        "text": "Measure page-load speed only",
+        "explanation": "Responsiveness matters, but it cannot show whether the encoding supports the task."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Evaluation evidence should match the design claim. Task tests can establish whether users retrieve the intended comparison accurately.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W8, slide 15",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p5"
+      },
+      {
+        "label": "Visualization Problem Types Reference Guide",
+        "url": "https://docs.google.com/document/d/1Xoo6_EnebOBkP4T40lf23r3DFKeJ2yGAR-A9Dy-brNo/edit"
+      },
+      {
+        "label": "SI 649 W8, slide 30: accuracy and completion time",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p18"
+      }
+    ]
+  },
+  {
+    "id": "t03-19",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Record versus a transient filter",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "An analyst filters to evening visits and saves a bookmark containing that filter state. The raw data and derived columns are unchanged. What is the produce action accomplished by saving the bookmark?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Record",
+        "explanation": "The bookmark preserves an analytical state that can be revisited."
+      },
+      {
+        "id": "b",
+        "text": "Derive a visit attribute",
+        "explanation": "The stated operation does not create a new per-visit attribute."
+      },
+      {
+        "id": "c",
+        "text": "Annotate a specific point",
+        "explanation": "No explanation is attached to a particular visual element."
+      },
+      {
+        "id": "d",
+        "text": "Discover",
+        "explanation": "Discover is a consume goal, and saving state is specifically record."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The filter changes what is shown; persisting its settings is record. Distinguish an interaction's immediate effect from its saved artifact.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 25",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_561"
+      },
+      {
+        "label": "SI 649 W4, slide 27",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_657"
+      }
+    ]
+  },
+  {
+    "id": "t03-20",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Enjoy as a user motivation",
+    "relatedTopics": [],
+    "prompt": "A museum visitor plays with a visualization of historical names purely out of curiosity, without a pressing analysis or communication need. Which high-level consume goal best matches the stated motivation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Present",
+        "explanation": "The visitor is not communicating an already-known finding to an audience."
+      },
+      {
+        "id": "b",
+        "text": "Enjoy",
+        "explanation": "Casual, curiosity-driven engagement fits enjoy."
+      },
+      {
+        "id": "c",
+        "text": "Record",
+        "explanation": "Record is a produce action and is not described."
+      },
+      {
+        "id": "d",
+        "text": "Derive",
+        "explanation": "Derive is a produce action involving new data elements."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The user's motivation matters. The same interface could support a different person's discover goal in another context.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 20",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_605"
+      },
+      {
+        "label": "SI 649 W4, slide 23",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_551"
+      }
+    ]
+  },
+  {
+    "id": "t03-21",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Defining similarity",
+    "relatedTopics": [
+      "t08",
+      "t02"
+    ],
+    "prompt": "A product team asks for stores with 'similar profiles' using revenue in dollars and return rate in percent. What should be settled before ranking similar stores?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use raw numerical distance because all quantitative units are interchangeable",
+        "explanation": "Units and scales affect distance; dollars can dominate percentages numerically."
+      },
+      {
+        "id": "b",
+        "text": "Choose whichever palette makes clusters most visible",
+        "explanation": "Appearance does not define what similarity means."
+      },
+      {
+        "id": "c",
+        "text": "Define the attributes, scaling, and distance or similarity rule relevant to the goal",
+        "explanation": "These choices determine which differences count and how strongly."
+      },
+      {
+        "id": "d",
+        "text": "Remove return rate because similarity can use only one attribute",
+        "explanation": "Similarity can use multiple attributes if the rule is specified."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Similarity is a derived target with assumptions. A profile based on standardized values can have different neighbors from one based on raw magnitudes.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 46",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_145"
+      },
+      {
+        "label": "SI 649 W4, slide 49",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_196"
+      }
+    ]
+  },
+  {
+    "id": "t03-22",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Requirements of predictive tasks",
+    "relatedTopics": [
+      "t11",
+      "t07"
+    ],
+    "prompt": "A dashboard contains one year's observed rates by program. A user asks what each rate will be next year. Which response best matches the changed task?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rename the existing axis 'next year'",
+        "explanation": "Relabeling observed data does not generate forecasts."
+      },
+      {
+        "id": "b",
+        "text": "Join the program values with a line and extend it",
+        "explanation": "Program categories are not time, and extrapolating that line has no predictive basis."
+      },
+      {
+        "id": "c",
+        "text": "Report the largest current rate as every program's forecast",
+        "explanation": "A maximum is not a justified forecast model."
+      },
+      {
+        "id": "d",
+        "text": "Obtain suitable historical evidence, specify and validate a model, and communicate forecast uncertainty",
+        "explanation": "Prediction requires additional evidence and methods beyond this cross-section."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Predictive and descriptive questions require different evidence. A forecast display and forecast model quality also need separate evaluation.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 41",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_47"
+      },
+      {
+        "label": "Visualization Problem Types Reference Guide",
+        "url": "https://docs.google.com/document/d/1Xoo6_EnebOBkP4T40lf23r3DFKeJ2yGAR-A9Dy-brNo/edit"
+      }
+    ]
+  },
+  {
+    "id": "t03-23",
+    "topic": "t03",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Task determines denominator and view",
+    "relatedTopics": [
+      "t02",
+      "t07",
+      "t04"
+    ],
+    "prompt": "The director wants to compare the fraction of each program's cohort retained, rather than retained headcounts. Calculate both rates, identify the lower one, and propose a view with a task-based justification.",
+    "modelAnswer": "Maple retains 45/50 = 90%; Oak retains 160/200 = 80%. Oak has the lower retention rate despite retaining more people. Derive retained divided by initial cohort for each program, then use a dot plot or zero-based bars on a common percentage scale. Keep cohort sizes visible so the meaning and denominators remain clear.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Calculates Maple as 90% and Oak as 80%.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Identifies Oak as lower and distinguishes rate from retained headcount.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes a common-scale dot plot or zero-based bar chart, or a justified equivalent.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains how aligned position/length supports comparison and retains denominator context.",
+        "weight": 1
+      }
+    ],
+    "explanation": "The action is comparing program rates. Deriving the correct measure is necessary before choosing an encoding.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 28",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_649"
+      },
+      {
+        "label": "SI 649 W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W8, slide 15",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p5"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Retention in a common cohort year",
+      "columns": [
+        "Program",
+        "Initial cohort",
+        "Retained"
+      ],
+      "rows": [
+        [
+          "Maple",
+          50,
+          45
+        ],
+        [
+          "Oak",
+          200,
+          160
+        ]
+      ],
+      "note": "Synthetic data. Both programs use the same cohort definition and follow-up interval."
+    }
+  },
+  {
+    "id": "t03-24",
+    "topic": "t03",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Search actions can change within a workflow",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A researcher first searches for named case K-17, whose dashboard position is unknown. After reaching its known panel, she scans that panel for any unusually long events, with no event identity in mind. Classify each search step and explain what changed.",
+    "modelAnswer": "The first step is locate: K-17 is known but its position is not. The second is browse: the panel is now a known search region, but the interesting event identities are not known. Target identity and location knowledge are assessed at each step; an interface does not have one permanent search classification.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Labels the first step locate.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains known identity and unknown location for K-17.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Labels the second step browse.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains known panel location and unknown event identity, allowing classification to change.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Searching, navigating to a result, and inspecting a bounded region can serve different search actions in one interaction sequence.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 30",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_694"
+      },
+      {
+        "label": "SI 649 W4, slide 32",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_732"
+      },
+      {
+        "label": "SI 649 W4, slide 33",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_742"
+      }
+    ]
+  },
+  {
+    "id": "t03-25",
+    "topic": "t03",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "From distribution task to required granularity",
+    "relatedTopics": [
+      "t02",
+      "t04"
+    ],
+    "prompt": "A call-center lead wants to know whether most calls are short with a few very long calls. The proposed dashboard shows only one mean call duration per agent. Explain the target, why those means are insufficient, and a better data/view combination.",
+    "modelAnswer": "The target is the distribution of call duration, especially concentration and an upper tail. Agent means can hide long calls and within-agent variation; the same mean can come from different distributions. Use call-level durations or sufficiently detailed duration-bin counts and a histogram with stated bins. A density or other justified distribution view can also work; retain units and clarify aggregation.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies a duration distribution or tail-shape target.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains that agent means hide within-agent variation and do not recover the call-level shape.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Requests call-level durations or adequate duration-bin counts.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes a distribution view and explains how it supports the shape question.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Choosing a chart cannot recover information already lost in aggregation. Data granularity must match the target.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 45",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_121"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ]
+  },
+  {
+    "id": "t03-26",
+    "topic": "t03",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Discovery and presentation in a narrative workflow",
+    "relatedTopics": [
+      "t13"
+    ],
+    "prompt": "A researcher first uses charts to examine an uncertain explanation, then guides an audience through a finding she now understands. A colleague calls the first phase 'produce' and the second 'consume.' Correct this using the formal taxonomy, and describe one genuine produce action that could occur between phases.",
+    "modelAnswer": "The first phase is consume: discover, which includes examining an existing hypothesis. The second is consume: present, because the finding is already known to the presenter. A genuine produce action would be deriving an adjusted rate, annotating a chart with an explanation, or recording a view for later use. The phases can include multiple actions; producing a slide file is not a substitute for classifying the analytical purpose.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Labels hypothesis examination as consume: discover.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Labels communicating the known finding as consume: present.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Gives a valid annotate, record, or derive example with the correct label.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains that formal action categories differ from broad creator/audience roles or file production.",
+        "weight": 1
+      }
+    ],
+    "explanation": "An exploratory purpose and a communicative purpose can both be consume goals. Produce names particular operations that create material.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 20",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_605"
+      },
+      {
+        "label": "SI 649 W4, slide 21",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f75c239607_0_163"
+      },
+      {
+        "label": "SI 649 W4, slide 22",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_543"
+      },
+      {
+        "label": "SI 649 W4, slide 25",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_561"
+      }
+    ]
+  },
+  {
+    "id": "t03-27",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Known conditions do not imply known identity",
+    "relatedTopics": [],
+    "prompt": "An analyst seeks any sensor exceeding 80 units anywhere in an unfamiliar overview. She knows the threshold, but no qualifying sensor identity or display location. How is the initial search classified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Locate, because a threshold identifies a specific sensor",
+        "explanation": "A condition describes possible targets without naming their identities."
+      },
+      {
+        "id": "b",
+        "text": "Explore, because neither a qualifying identity nor its location is known",
+        "explanation": "The search is global and the actual matching sensors are unknown."
+      },
+      {
+        "id": "c",
+        "text": "Lookup, because 80 is a known value",
+        "explanation": "A known threshold is not knowledge of a target and its location."
+      },
+      {
+        "id": "d",
+        "text": "Browse, because every target must be somewhere in the dashboard",
+        "explanation": "Browse requires a known search region more specific than an unspecified global search."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Distinguish knowing a selection criterion from knowing which item satisfies it. Search classification concerns the target and its location.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 30",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_694"
+      },
+      {
+        "label": "SI 649 W4, slide 34",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_750"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, chapters 3 and 5",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ]
+  },
+  {
+    "id": "t03-28",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Anomaly relative to peer changes",
+    "relatedTopics": [
+      "t07",
+      "t11"
+    ],
+    "prompt": "The task is to flag the program whose year-to-year change differs most from the others, using the peer changes as the reference. Which is the strongest candidate, without claiming statistical significance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Harbor, whose change is -16 percentage points",
+        "explanation": "The other changes are -4, -5, and -4 points, so Harbor is farthest from that peer pattern."
+      },
+      {
+        "id": "b",
+        "text": "Aspen, because it has the lowest final rate",
+        "explanation": "Aspen ends lowest but its -4-point change resembles two peers."
+      },
+      {
+        "id": "c",
+        "text": "Birch, because its starting rate is highest",
+        "explanation": "Initial rank is not deviation in change, and Harbor starts higher."
+      },
+      {
+        "id": "d",
+        "text": "Cedar, because it shares a final rate with another program",
+        "explanation": "Matching a final value does not establish an unusual change."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The target is deviation from a reference pattern of changes, not the lowest endpoint. The small example supports a candidate for investigation, not a significance claim.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 42",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_17"
+      },
+      {
+        "label": "SI 649 W8, slide 13",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p6"
+      },
+      {
+        "label": "Visualization Problem Types Reference Guide",
+        "url": "https://docs.google.com/document/d/1Xoo6_EnebOBkP4T40lf23r3DFKeJ2yGAR-A9Dy-brNo/edit"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Program retention rates",
+      "columns": [
+        "Program",
+        "Year 1 (%)",
+        "Year 2 (%)"
+      ],
+      "rows": [
+        [
+          "Aspen",
+          70,
+          66
+        ],
+        [
+          "Birch",
+          90,
+          85
+        ],
+        [
+          "Cedar",
+          89,
+          85
+        ],
+        [
+          "Harbor",
+          96,
+          80
+        ]
+      ],
+      "note": "Synthetic comparable rates. Reference: the other programs' changes; use percentage-point subtraction."
+    }
+  },
+  {
+    "id": "t03-29",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Unit of analysis limits a relationship claim",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "Four program-level points show higher advising participation alongside higher retention. The proposed task statement is 'Verify that advising makes each individual student more likely to stay.' What is the central mismatch?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The statement is valid because both axes are percentages",
+        "explanation": "Compatible units do not supply individual or causal evidence."
+      },
+      {
+        "id": "b",
+        "text": "Any relationship task must use a network",
+        "explanation": "A relationship between attributes can be examined with a scatterplot."
+      },
+      {
+        "id": "c",
+        "text": "There are too few colors to establish causation",
+        "explanation": "More colors would not change the observational unit or study design."
+      },
+      {
+        "id": "d",
+        "text": "The evidence describes program-level association, while the task claims an individual causal effect",
+        "explanation": "Aggregate observational points cannot by themselves establish that stronger claim."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Task abstraction must retain population and unit-of-analysis semantics. 'Relationship' does not license stronger causal or individual-level conclusions.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 48",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_189"
+      },
+      {
+        "label": "Visualization Problem Types Reference Guide",
+        "url": "https://docs.google.com/document/d/1Xoo6_EnebOBkP4T40lf23r3DFKeJ2yGAR-A9Dy-brNo/edit"
+      }
+    ]
+  },
+  {
+    "id": "t03-30",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Network task with missing links",
+    "relatedTopics": [
+      "t02",
+      "t10"
+    ],
+    "prompt": "A table contains each department's total incoming and outgoing transfers, but no origin-destination pairs. A dean asks users to trace the most common multi-step transfer route. Which response is defensible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Connect departments in descending total order to reveal the route",
+        "explanation": "Ranking marginal totals invents links that were not observed."
+      },
+      {
+        "id": "b",
+        "text": "Treat equal incoming totals as evidence of a direct connection",
+        "explanation": "Equal totals do not establish an origin-destination relationship."
+      },
+      {
+        "id": "c",
+        "text": "Request transition records with origins, destinations, sequence or time, and suitable counts",
+        "explanation": "Routes require actual links and, for student trajectories, ordered transitions."
+      },
+      {
+        "id": "d",
+        "text": "Use thicker node outlines; this supplies the missing transitions",
+        "explanation": "Styling cannot restore absent relationship data."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A structural task requires relationship evidence. Even pairwise totals may be insufficient to establish a person's complete multi-step trajectory.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 51",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_231"
+      },
+      {
+        "label": "SI 649 W4, slide 52",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_243"
+      },
+      {
+        "label": "Visualization Problem Types Reference Guide",
+        "url": "https://docs.google.com/document/d/1Xoo6_EnebOBkP4T40lf23r3DFKeJ2yGAR-A9Dy-brNo/edit"
+      }
+    ]
+  },
+  {
+    "id": "t03-31",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Similarity depends on scaling",
+    "relatedTopics": [
+      "t08",
+      "t02"
+    ],
+    "prompt": "A store profile has revenue in thousands of dollars and return rate in percentage points. Distance to reference (100, 5) is |revenue difference| + |rate difference|. Store P is (110, 5); Q is (100, 9). Under a second rule, divide the revenue difference by 10 before adding the rate difference. What happens?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Q is nearer under both rules because revenue must be ignored",
+        "explanation": "The second rule downweights revenue but does not ignore it."
+      },
+      {
+        "id": "b",
+        "text": "P is nearer under both rules because its rate matches exactly",
+        "explanation": "Under the raw rule P's distance is 10 and Q's is 4."
+      },
+      {
+        "id": "c",
+        "text": "Q is nearer under the raw rule; P is nearer under the rescaled rule",
+        "explanation": "Raw distances are 10 versus 4; rescaled distances are 1 versus 4."
+      },
+      {
+        "id": "d",
+        "text": "Both rules must give the same ranking because the records are unchanged",
+        "explanation": "Changing the weighting of attributes can change similarity rankings."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A similarity task needs a justified metric and scaling. Different rules answer different notions of 'alike.'",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 49",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_196"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, chapters 3 and 5",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ]
+  },
+  {
+    "id": "t03-32",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Route criterion changes the task",
+    "relatedTopics": [
+      "t10"
+    ],
+    "prompt": "A planner asks for the fastest directed route from S to T. Edge labels show travel minutes; drawn edge lengths carry no data. Which answer follows the task?",
+    "options": [
+      {
+        "id": "a",
+        "text": "S → T, because every one-link route is fastest",
+        "explanation": "Fewest links and least elapsed time are different criteria."
+      },
+      {
+        "id": "b",
+        "text": "S → U → V → T, because more links always save time",
+        "explanation": "This route is faster here because of its weights, not a general rule about link counts."
+      },
+      {
+        "id": "c",
+        "text": "Choose the path with the shortest drawn line segments",
+        "explanation": "Layout distances are explicitly not travel times."
+      },
+      {
+        "id": "d",
+        "text": "S → U → V → T, totaling 6 minutes rather than 12",
+        "explanation": "The three 2-minute edges sum to 6, less than the direct edge's 12."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A network-path target is underspecified until the optimization criterion is stated. Hops, time, cost, and reliability can imply different choices.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 52",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_243"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Travel-time network",
+      "nodes": [
+        {
+          "id": "S",
+          "label": "S",
+          "x": 10,
+          "y": 50
+        },
+        {
+          "id": "U",
+          "label": "U",
+          "x": 35,
+          "y": 15
+        },
+        {
+          "id": "V",
+          "label": "V",
+          "x": 65,
+          "y": 15
+        },
+        {
+          "id": "T",
+          "label": "T",
+          "x": 90,
+          "y": 50
+        }
+      ],
+      "edges": [
+        {
+          "from": "S",
+          "to": "T",
+          "label": "12 min"
+        },
+        {
+          "from": "S",
+          "to": "U",
+          "label": "2 min"
+        },
+        {
+          "from": "U",
+          "to": "V",
+          "label": "2 min"
+        },
+        {
+          "from": "V",
+          "to": "T",
+          "label": "2 min"
+        }
+      ],
+      "directed": true,
+      "note": "Synthetic directed graph. Edge weights are minutes; node coordinates are schematic."
+    }
+  },
+  {
+    "id": "t03-33",
+    "topic": "t03",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Predictive task versus forecast display evaluation",
+    "relatedTopics": [
+      "t07",
+      "t11"
+    ],
+    "prompt": "A planning team will use forecasts to choose staffing next month. Propose an action-target task for reading the forecast, identify evidence needed beyond a historical chart, and distinguish evaluating the display from evaluating the forecasting model.",
+    "modelAnswer": "Users could compare predicted demand and uncertainty across weeks to identify periods needing staffing contingency. Beyond historical observations, they need a specified model, validation on data not used to fit it, and uncertainty estimates with clear definitions. Test display comprehension by asking users to identify a forecast range or compare predicted weeks correctly. Test model quality separately using prediction errors or interval coverage on held-out periods; a readable chart does not establish accurate predictions.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "States a specific action and forecast-related target, including uncertainty.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Identifies model, validation evidence, and defined uncertainty estimates as needed inputs.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes a task test of forecast-display comprehension.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Separates model quality evidence from visualization comprehension.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Predictive questions add modeling requirements. A display can communicate a poor model clearly, or communicate a useful model poorly.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "Visualization Problem Types Reference Guide",
+        "url": "https://docs.google.com/document/d/1Xoo6_EnebOBkP4T40lf23r3DFKeJ2yGAR-A9Dy-brNo/edit"
+      }
+    ]
+  },
+  {
+    "id": "t03-34",
+    "topic": "t03",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "A temporal target determines the derivation",
+    "relatedTopics": [
+      "t02",
+      "t11"
+    ],
+    "prompt": "A workstation manager asks, 'When were all three workstations occupied at once?' Each bar is one reservation occupying one workstation. Intervals include their start and exclude their end. Identify the target, calculate the interval, and explain why reservation starts per hour would answer a different question.",
+    "modelAnswer": "The target is simultaneous occupancy over time, a task-relevant temporal feature derived from interval overlap. The three reservations overlap on [10, 15) minutes after opening: latest start = 10, earliest end = 15. Starts per hour count arrival events, not how many reservations remain active simultaneously. Derive concurrent active intervals and identify where the count equals three.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies concurrent occupancy or overlap as the target and a relevant identify/derive action.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Calculates [10, 15) minutes after opening.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Uses latest start and earliest end, or an equivalent active-count argument.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Distinguishes event-start counts from interval-based simultaneous occupancy.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Domain language such as 'busy' must be translated into a precise target. The interval convention removes ambiguity at endpoints.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 28",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_649"
+      },
+      {
+        "label": "SI 649 W4, slide 41",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_47"
+      },
+      {
+        "label": "SI 649 W4, slide 43",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_54"
+      },
+      {
+        "label": "SI 649 W11, slide 17: events, intervals, and overlap",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p16"
+      }
+    ],
+    "stimulus": {
+      "kind": "timeline",
+      "title": "Workstation reservations",
+      "events": [
+        {
+          "label": "Station A",
+          "start": 0,
+          "end": 15
+        },
+        {
+          "label": "Station B",
+          "start": 5,
+          "end": 20
+        },
+        {
+          "label": "Station C",
+          "start": 10,
+          "end": 25
+        }
+      ],
+      "xLabel": "Minutes after opening",
+      "note": "Synthetic reservations on three separate workstations. Every interval includes its start and excludes its end. Colors distinguish reservations only."
+    }
+  },
+  {
+    "id": "t03-35",
+    "topic": "t03",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Diagnosing task failure before encoding failure",
+    "relatedTopics": [
+      "t01",
+      "t07"
+    ],
+    "prompt": "A manager needs to identify branches with the highest complaints per completed job. A polished, fast dashboard instead ranks total complaints. An evaluation shows users can read those totals accurately. Explain the unresolved failure and design a better evaluation with a success criterion.",
+    "modelAnswer": "The unresolved failure is at data/task abstraction: total complaints answer workload, not complaints per completed job. Accurate reading of the wrong measure does not validate the requested task. Define compatible complaint and job counts, derive each rate, and show comparable rates with denominators. Ask representative managers to identify the highest-rate branches and justify the denominator; check their answers against independently computed rates, optionally measuring completion time.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies the rate-versus-count data/task mismatch.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains why correct reading and speed do not validate the intended comparison.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Specifies compatible denominators and rate derivation.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes a task test with verifiable highest-rate answers and a concrete accuracy/reasoning criterion.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Success at implementation or reading an encoding cannot repair a task mismatch. Evaluation must use the intended operation on the intended measure.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W8, slide 9",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_260"
+      },
+      {
+        "label": "SI 649 W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      }
+    ]
+  },
+  {
+    "id": "t03-36",
+    "topic": "t03",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Query scope and chained actions",
+    "relatedTopics": [],
+    "prompt": "An investigator examines one case's duration, contrasts it with two other cases, then describes the full selected set's spread. Classify these three query actions. Explain why the last step is not necessarily 'derive' even though it produces a spoken conclusion.",
+    "modelAnswer": "The first query is identify: read a property of one case. The second is compare: inspect differences among several cases. The last is summarize: characterize all cases in the selected analysis set. Verbally describing the visible spread is not automatically derive; deriving would create new data such as a computed spread statistic or grouped attribute. If that calculation is performed, derive can coexist with summarizing.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Correctly labels the one-case query identify.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Correctly labels the multi-case contrast compare.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Correctly labels describing the full analysis set summarize.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Separates a query conclusion from creation of new data, while allowing derive when a statistic is calculated.",
+        "weight": 1
+      }
+    ],
+    "explanation": "The query taxonomy concerns scope. Produce actions describe material created, so they can coexist with query actions without being interchangeable.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 25",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_561"
+      },
+      {
+        "label": "SI 649 W4, slide 28",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_649"
+      },
+      {
+        "label": "SI 649 W4, slide 36",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_760"
+      }
+    ]
+  },
+  {
+    "id": "t03-37",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Aggregate and conditional comparisons",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "A team wants to compare two services' success rates within each case-difficulty group, then check whether pooling preserves that ordering. Which statement matches both tasks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A is higher within both groups, but B is higher after pooling; case mix matters",
+        "explanation": "A has 90% versus 80% in easy cases and 30% versus 20% in hard cases. Pooled A is 36% and B is 74%."
+      },
+      {
+        "id": "b",
+        "text": "A is higher within both groups, so it must be higher after pooling",
+        "explanation": "Different group weights can reverse the aggregate comparison."
+      },
+      {
+        "id": "c",
+        "text": "B is higher within each group because its pooled rate is higher",
+        "explanation": "The pooled ordering does not determine either within-group ordering."
+      },
+      {
+        "id": "d",
+        "text": "The table proves service B causes greater success",
+        "explanation": "Neither a pooled observational rate nor this reversal establishes causality."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The target and conditioning matter. A weighted aggregate can reverse the ordering of subgroup rates when group sizes differ.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 28",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_649"
+      },
+      {
+        "label": "SI 649 W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W8, slide 15",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p5"
+      },
+      {
+        "label": "Visualization Problem Types Reference Guide",
+        "url": "https://docs.google.com/document/d/1Xoo6_EnebOBkP4T40lf23r3DFKeJ2yGAR-A9Dy-brNo/edit"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Service outcomes by case difficulty",
+      "columns": [
+        "Service",
+        "Difficulty",
+        "Successes",
+        "Cases"
+      ],
+      "rows": [
+        [
+          "A",
+          "Easy",
+          9,
+          10
+        ],
+        [
+          "A",
+          "Hard",
+          27,
+          90
+        ],
+        [
+          "B",
+          "Easy",
+          72,
+          90
+        ],
+        [
+          "B",
+          "Hard",
+          2,
+          10
+        ]
+      ],
+      "note": "Synthetic observational counts. Each case belongs to exactly one difficulty group. Both services use the same definition of success."
+    }
+  },
+  {
+    "id": "t03-38",
+    "topic": "t03",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Discovery, search, and query are distinct levels",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "While examining a hypothesis, an analyst globally searches for unusual cases without known identities or locations. A search result nominates case J, but its position in a separate detail view is unknown. The analyst finds J there and reads its properties. Which sequence correctly separates the levels?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Produce at high level; lookup then browse; summarize J",
+        "explanation": "Hypothesis examination is discover, and the knowledge states do not fit lookup then browse."
+      },
+      {
+        "id": "b",
+        "text": "Consume: discover; explore then locate; identify J",
+        "explanation": "The global search starts with neither identity nor location; the nominated case has a known identity but unknown location; reading its properties is identify."
+      },
+      {
+        "id": "c",
+        "text": "Consume: present; explore then lookup; compare J",
+        "explanation": "No known finding is being presented, and J's location is explicitly unknown."
+      },
+      {
+        "id": "d",
+        "text": "Produce: record; browse then explore; derive J",
+        "explanation": "No artifact is saved or new data created; the search knowledge states are also reversed."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "One analytical episode can be described at all three action levels. A named result changes target knowledge without automatically revealing its location in another view.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 16",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f75c239607_0_145"
+      },
+      {
+        "label": "SI 649 W4, slide 21",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f75c239607_0_163"
+      },
+      {
+        "label": "SI 649 W4, slide 30",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_694"
+      },
+      {
+        "label": "SI 649 W4, slide 36",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_760"
+      }
+    ]
+  },
+  {
+    "id": "t03-39",
+    "topic": "t03",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "Complete task-to-design-to-evaluation chain",
+    "relatedTopics": [
+      "t02",
+      "t04",
+      "t07",
+      "t09"
+    ],
+    "prompt": "A maintenance lead must choose which site to investigate for the highest late-job rate. Using the table, specify a derivation and result, a justified comparison view, a way to preserve the analysis for a colleague, and an evaluation task. State a limit on the decision the table supports.",
+    "modelAnswer": "Derive late/completed jobs: East = 12/40 = 30%, West = 18/120 = 15%, Central = 9/30 = 30%. East and Central tie for the highest rate; headcounts would misleadingly prioritize West for this particular goal. Use common-scale dots or zero-based bars, keeping denominators and ties visible. Record the period, filter settings, and view or bookmark, optionally annotating the tie. Evaluate whether users identify both tied sites and explain the rate denominator. The table flags investigation priorities but does not identify causes or establish that the tied sites differ in underlying long-run performance.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes 30%, 15%, and 30%, identifying the East/Central tie.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Selects a common-scale view with rate, denominator, and tie context and explains comparison support.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Specifies a record artifact retaining the relevant analysis context.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes an accurate tie-aware task test and states a causal or generalization limit.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A complete design argument connects the analytical target, derived data, visual comparison, saved context, and observable user success.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 25",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_561"
+      },
+      {
+        "label": "SI 649 W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W8, slide 15",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p5"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Completed maintenance jobs in one quarter",
+      "columns": [
+        "Site",
+        "Completed jobs",
+        "Late jobs"
+      ],
+      "rows": [
+        [
+          "East",
+          40,
+          12
+        ],
+        [
+          "West",
+          120,
+          18
+        ],
+        [
+          "Central",
+          30,
+          9
+        ]
+      ],
+      "note": "Synthetic data. 'Late' is defined identically at all sites, and every late job is included in completed jobs."
+    }
+  },
+  {
+    "id": "t03-40",
+    "topic": "t03",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "Resolving an underspecified analytical request",
+    "relatedTopics": [
+      "t02",
+      "t10",
+      "t12"
+    ],
+    "prompt": "A city requests 'one dashboard to show where service is unfair and how people move between centers.' It provides only monthly visit totals per center and center coordinates. Formulate two distinct action-target tasks, identify missing evidence for each, and explain why one apparently plausible visualization could overclaim.",
+    "modelAnswer": "For fairness, one possible task is compare service access rates by neighborhood relative to a stated equity criterion. Define fairness with stakeholders and obtain eligible populations or service need, relevant access/outcome measures, and suitable geographic coverage; center visit totals alone measure use, not unmet need. For movement, trace actual sequences of center visits or compare observed origin-destination flows, requiring linked transition records with time and appropriate counts. A map of center totals can locate use but cannot establish equitable access. A node-link chart drawn by connecting nearby centers would invent movement links. Other clearly defined fairness tasks are valid if their required evidence is explicit.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Formulates a concrete fairness-related action and target with an explicit evaluative reference.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Identifies denominator/need/outcome or other evidence required for that fairness task.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Formulates a movement action-target pair and requests actual transition or sequence data.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains a specific overclaim from mapping counts or inventing movement from geographic proximity.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Problem types can coexist, but each target requires its own evidence. Location data does not imply network links, and utilization totals do not define fairness.",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 12",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_247"
+      },
+      {
+        "label": "SI 649 W4, slide 51",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_231"
+      },
+      {
+        "label": "SI 649 W4, slide 52",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_243"
+      },
+      {
+        "label": "SI 649 W4, slide 54",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_251"
+      },
+      {
+        "label": "Visualization Problem Types Reference Guide",
+        "url": "https://docs.google.com/document/d/1Xoo6_EnebOBkP4T40lf23r3DFKeJ2yGAR-A9Dy-brNo/edit"
+      }
+    ]
+  }
+]

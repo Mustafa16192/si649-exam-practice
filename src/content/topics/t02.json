@@ -1,0 +1,2279 @@
+[
+  {
+    "id": "t02-01",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Unit of analysis",
+    "relatedTopics": [],
+    "prompt": "The log contains one row for each completed visit. Which statement correctly describes the displayed records?",
+    "options": [
+      {
+        "id": "a",
+        "text": "There are three distinct students because there are three rows.",
+        "explanation": "Repeated student IDs indicate repeat visits, not additional students."
+      },
+      {
+        "id": "b",
+        "text": "There are three visits made by two distinct students.",
+        "explanation": "S17 appears twice and S42 once, so rows and people have different counts."
+      },
+      {
+        "id": "c",
+        "text": "There are two visits because only two student IDs appear.",
+        "explanation": "The visit is the row unit; distinct people are a different aggregation."
+      },
+      {
+        "id": "d",
+        "text": "The repeated student ID proves that one row is an error.",
+        "explanation": "A student may legitimately make more than one visit."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Determine what an item represents before counting. A person identifier need not uniquely identify an event.",
+    "sources": [
+      {
+        "label": "W2, slide 37",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_0"
+      },
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Visit log",
+      "columns": [
+        "Visit ID",
+        "Student ID",
+        "Duration (minutes)"
+      ],
+      "rows": [
+        [
+          "V1",
+          "S17",
+          20
+        ],
+        [
+          "V2",
+          "S42",
+          15
+        ],
+        [
+          "V3",
+          "S17",
+          10
+        ]
+      ],
+      "note": "Synthetic complete visit records for one observation period."
+    }
+  },
+  {
+    "id": "t02-02",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Meaning versus numeric storage",
+    "relatedTopics": [],
+    "prompt": "A database stores postal codes as integers, and their purpose is to identify delivery areas. What is their appropriate abstract attribute type for comparing areas by name?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ratio, because the stored integers have a numerical zero.",
+        "explanation": "A storage representation does not establish a meaningful zero for the phenomenon."
+      },
+      {
+        "id": "b",
+        "text": "Interval, because subtraction of codes is computationally possible.",
+        "explanation": "Computability does not make a difference between codes meaningful."
+      },
+      {
+        "id": "c",
+        "text": "Ordinal, because a larger integer must indicate a more important area.",
+        "explanation": "No inherent ranking is stated."
+      },
+      {
+        "id": "d",
+        "text": "Nominal, because the codes identify categories.",
+        "explanation": "Their use is identity/equality, not arithmetic magnitude."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Attribute type follows semantic operations. Numeric syntax does not turn an identifier into a measurement.",
+    "sources": [
+      {
+        "label": "W3, slide 28",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f75c239607_0_65"
+      },
+      {
+        "label": "W3, slide 29",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_299"
+      },
+      {
+        "label": "W3, slide 39",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_795"
+      }
+    ]
+  },
+  {
+    "id": "t02-03",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Ordinal attributes",
+    "relatedTopics": [],
+    "prompt": "A survey records satisfaction as dissatisfied, neutral or satisfied. No equal spacing between levels has been established. Which operation is directly justified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Order responses from dissatisfied through neutral to satisfied.",
+        "explanation": "The categories have a meaningful order."
+      },
+      {
+        "id": "b",
+        "text": "Assert that neutral is exactly halfway between the other levels in experienced satisfaction.",
+        "explanation": "An ordered category scale does not establish equal intervals."
+      },
+      {
+        "id": "c",
+        "text": "Say satisfied is three times as satisfied as dissatisfied after coding levels 1, 2 and 3.",
+        "explanation": "Ratios of arbitrary codes are not ratios of satisfaction."
+      },
+      {
+        "id": "d",
+        "text": "Treat alphabetical order as the only meaningful order.",
+        "explanation": "The categories have a semantic order independent of their names."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Ordinal data supports order without guaranteeing equal distances or ratios.",
+    "sources": [
+      {
+        "label": "W3, slide 29",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_299"
+      },
+      {
+        "label": "W3, slide 35",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_496"
+      }
+    ]
+  },
+  {
+    "id": "t02-04",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Interval scales",
+    "relatedTopics": [],
+    "prompt": "Two Celsius readings are 10°C and 20°C. Which interpretation is valid on the Celsius scale?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The second reading is twice as hot in an absolute thermodynamic sense.",
+        "explanation": "Celsius has an arbitrary zero; ratios of its readings are not absolute temperature ratios."
+      },
+      {
+        "id": "b",
+        "text": "The readings can only be tested for equality.",
+        "explanation": "Celsius also supports order and meaningful differences."
+      },
+      {
+        "id": "c",
+        "text": "The readings differ by 10°C.",
+        "explanation": "Differences are meaningful on an interval scale."
+      },
+      {
+        "id": "d",
+        "text": "Zero Celsius means there is no temperature.",
+        "explanation": "Its zero is a reference point, not absence of the quantity."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "An interval scale supports differences. A ratio interpretation requires a meaningful zero for the measured quantity.",
+    "sources": [
+      {
+        "label": "W3, slide 29",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_299"
+      },
+      {
+        "label": "W3, slide 38",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_788"
+      }
+    ]
+  },
+  {
+    "id": "t02-05",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Ratio scales",
+    "relatedTopics": [],
+    "prompt": "Two nonnegative task durations are 6 minutes and 18 minutes. Why is 'the second took three times as long' meaningful?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Any pair of numerical codes admits a meaningful ratio.",
+        "explanation": "Identifier arithmetic can be computed without semantic meaning."
+      },
+      {
+        "id": "b",
+        "text": "Minutes are ordinal categories with unspecified spacing.",
+        "explanation": "Minutes measure elapsed duration with consistent units."
+      },
+      {
+        "id": "c",
+        "text": "The statement would become false if both durations were converted to seconds.",
+        "explanation": "Both multiply by 60, preserving their ratio."
+      },
+      {
+        "id": "d",
+        "text": "Elapsed duration has a meaningful zero, and 18/6 = 3.",
+        "explanation": "Zero duration represents no elapsed time, so this ratio is interpretable."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Ratios remain meaningful under a common unit conversion for a ratio-scale quantity such as elapsed duration.",
+    "sources": [
+      {
+        "label": "W3, slide 29",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_299"
+      }
+    ]
+  },
+  {
+    "id": "t02-06",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Sets, lists and clusters",
+    "relatedTopics": [],
+    "prompt": "An analyst stores (1) unique selected station IDs with no order, (2) stations in itinerary order, allowing revisits, and (3) groups formed by similar usage profiles. Which abstractions preserve these meanings?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A set for the selection, a list for the itinerary, and clusters for the similarity groups.",
+        "explanation": "Membership without order, an ordered sequence, and similarity-based grouping require different collection semantics."
+      },
+      {
+        "id": "b",
+        "text": "Unordered sets for all three, because every collection contains station IDs.",
+        "explanation": "An unordered set loses itinerary order and repeated visits; it also does not express why similarity groups were formed."
+      },
+      {
+        "id": "c",
+        "text": "Lists for the selection, sets for the itinerary, and geographical boundaries for the similarity groups.",
+        "explanation": "This imposes unneeded order on the selection, removes required itinerary order, and invents spatial geometry for profile groups."
+      },
+      {
+        "id": "d",
+        "text": "A network for every collection, with a direct service link between every pair of listed stations.",
+        "explanation": "Co-membership or sequence alone does not establish a direct service relationship between every pair."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Collection structure follows what must be preserved. Sets describe membership, lists preserve sequence and possible repetitions, and clusters describe a grouping such as similarity; none automatically supplies geographic shapes or direct service links.",
+    "sources": [
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      }
+    ]
+  },
+  {
+    "id": "t02-07",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Links and their direction",
+    "relatedTopics": [
+      "t10"
+    ],
+    "prompt": "Nodes are stations and an arrow means a direct scheduled shuttle service from its tail to its head. Which claim is explicitly encoded in the diagram?",
+    "options": [
+      {
+        "id": "a",
+        "text": "B and C have identical passenger counts because their circles have equal area.",
+        "explanation": "Node size does not encode passenger counts here."
+      },
+      {
+        "id": "b",
+        "text": "There is a direct scheduled service from B to C.",
+        "explanation": "The B-to-C arrow encodes that relationship."
+      },
+      {
+        "id": "c",
+        "text": "There is a direct scheduled service from C to A.",
+        "explanation": "No such arrow is shown."
+      },
+      {
+        "id": "d",
+        "text": "A and C are geographically closest because of their drawn separation.",
+        "explanation": "The layout is arbitrary, not a geographic coordinate system."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A network's links carry relationship information. Drawing positions and equal node sizes have no additional data meaning unless specified.",
+    "sources": [
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      },
+      {
+        "label": "W3, slide 22",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_942"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Scheduled shuttle links",
+      "nodes": [
+        {
+          "id": "A",
+          "label": "A",
+          "x": 15,
+          "y": 50
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "x": 50,
+          "y": 20
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "x": 85,
+          "y": 65
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "from": "B",
+          "to": "C"
+        }
+      ],
+      "directed": true,
+      "note": "Synthetic directed service network; node positions are schematic and do not encode geography."
+    }
+  },
+  {
+    "id": "t02-08",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Geometry versus fields",
+    "relatedTopics": [
+      "t12"
+    ],
+    "prompt": "Which pair correctly distinguishes geometry from a spatial field?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A building boundary is a field solely because its coordinates are numbers.",
+        "explanation": "Numeric coordinates alone describe geometry, not a measured quantity across the domain."
+      },
+      {
+        "id": "b",
+        "text": "Temperature over the campus is geometry solely because it can be mapped.",
+        "explanation": "Mapping a quantity does not remove its field structure."
+      },
+      {
+        "id": "c",
+        "text": "A building's boundary polygon is geometry; temperature varying across the campus is a field.",
+        "explanation": "Geometry describes shape/location, while a field supplies measured values over positions."
+      },
+      {
+        "id": "d",
+        "text": "Both are nominal tables because computers store them in files.",
+        "explanation": "A storage file does not determine the conceptual data structure."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A dataset may combine geometry and fields, but their roles remain distinguishable.",
+    "sources": [
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      },
+      {
+        "label": "W3, slide 22",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_942"
+      }
+    ]
+  },
+  {
+    "id": "t02-09",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Composite keys",
+    "relatedTopics": [],
+    "prompt": "The stated dataset contains exactly one observation for every represented region-month pair. Which is a valid key for these records?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Region alone.",
+        "explanation": "East and West each appear in two months."
+      },
+      {
+        "id": "b",
+        "text": "Month alone.",
+        "explanation": "Each month has observations for two regions."
+      },
+      {
+        "id": "c",
+        "text": "The pair (region, month).",
+        "explanation": "Neither component is unique alone, but each displayed pair identifies one observation."
+      },
+      {
+        "id": "d",
+        "text": "The measured count alone, guaranteed for every future record.",
+        "explanation": "Measure values may repeat and are not defined as stable identifiers."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A key can consist of multiple attributes. Its uniqueness must match the intended granularity, not happen by accident in a small sample.",
+    "sources": [
+      {
+        "label": "W3, slide 22",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_942"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Regional monthly observations",
+      "columns": [
+        "Region",
+        "Month",
+        "Count"
+      ],
+      "rows": [
+        [
+          "East",
+          "January",
+          8
+        ],
+        [
+          "East",
+          "February",
+          9
+        ],
+        [
+          "West",
+          "January",
+          8
+        ],
+        [
+          "West",
+          "February",
+          12
+        ]
+      ],
+      "note": "Synthetic data with one row per region-month pair."
+    }
+  },
+  {
+    "id": "t02-10",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Temporal semantics and text storage",
+    "relatedTopics": [
+      "t11"
+    ],
+    "prompt": "Event times are stored as ISO timestamp strings. The analyst needs elapsed time between events. Which treatment is appropriate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Parse the timestamps with their date/time-zone semantics and use temporal differences.",
+        "explanation": "The meaningful operation concerns time, even though the storage representation is text."
+      },
+      {
+        "id": "b",
+        "text": "Treat them as unordered names because every string must be nominal.",
+        "explanation": "Storage type does not settle abstract type."
+      },
+      {
+        "id": "c",
+        "text": "Use string length as elapsed duration.",
+        "explanation": "String length is not the time between events."
+      },
+      {
+        "id": "d",
+        "text": "Assign arbitrary numeric codes to the strings and subtract the codes.",
+        "explanation": "Differences between arbitrary labels do not measure elapsed time."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Semantics determines the analysis. A temporal attribute may require parsing before valid temporal operations are possible.",
+    "sources": [
+      {
+        "label": "W3, slide 28",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f75c239607_0_65"
+      },
+      {
+        "label": "W2, slide 37",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_0"
+      }
+    ]
+  },
+  {
+    "id": "t02-11",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Ordinal categories displayed at equal spacing",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "A chart places small, medium and large on equally spaced positions. The categories are ordered size bands, but the underlying boundaries have not been supplied. Which interpretation is warranted?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medium must be the arithmetic midpoint of the other categories.",
+        "explanation": "Neither band definitions nor equal physical spacing in the measured quantity is supplied."
+      },
+      {
+        "id": "b",
+        "text": "Large is exactly three times small if the labels occupy positions 1, 2 and 3.",
+        "explanation": "Position codes are not measured size ratios."
+      },
+      {
+        "id": "c",
+        "text": "The categories become nominal as soon as they are placed on an axis.",
+        "explanation": "They retain their meaningful order."
+      },
+      {
+        "id": "d",
+        "text": "The order is meaningful, but equal drawn gaps do not establish equal differences in actual size.",
+        "explanation": "The layout can make categories readable without supplying interval-scale meaning."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Display spacing is a visual design decision and must not be mistaken for a measurement property.",
+    "sources": [
+      {
+        "label": "W3, slide 29",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_299"
+      },
+      {
+        "label": "W3, slide 35",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_496"
+      }
+    ]
+  },
+  {
+    "id": "t02-12",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Binning a quantitative attribute",
+    "relatedTopics": [],
+    "prompt": "A video platform replaces exact durations with short (<10 minutes), medium (10 to <30), and long (30 or more). Which statement is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The derived labels retain enough information to recover every original duration.",
+        "explanation": "Many durations can map to the same label."
+      },
+      {
+        "id": "b",
+        "text": "The derived attribute is ordinal, and exact differences within each band are lost.",
+        "explanation": "The bands are ordered, but their labels do not preserve precise durations."
+      },
+      {
+        "id": "c",
+        "text": "The bands are nominal because they are written as words.",
+        "explanation": "Their meanings define an order."
+      },
+      {
+        "id": "d",
+        "text": "Each step between adjacent bands represents the same number of minutes.",
+        "explanation": "The boundaries and open-ended last band do not support equal spacing."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A quantitative-to-ordinal transformation changes which questions can be answered from the retained data.",
+    "sources": [
+      {
+        "label": "W3, slide 37",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_781"
+      },
+      {
+        "label": "W3, slide 39",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_795"
+      }
+    ]
+  },
+  {
+    "id": "t02-13",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Display order versus inherent order",
+    "relatedTopics": [],
+    "prompt": "A list of manufacturers is sorted alphabetically. Has the manufacturer attribute acquired a meaningful ranking of quality?",
+    "options": [
+      {
+        "id": "a",
+        "text": "No; alphabetical sorting supplies an index order, not an inherent quality order.",
+        "explanation": "The nominal labels can be arranged without becoming an ordered quality measurement."
+      },
+      {
+        "id": "b",
+        "text": "Yes; alphabetical position is a quantitative quality score.",
+        "explanation": "The sorting rule contains no quality information."
+      },
+      {
+        "id": "c",
+        "text": "Yes; every sorted nominal field becomes ordinal in its original domain meaning.",
+        "explanation": "A derived display order does not change the original field's semantic comparisons."
+      },
+      {
+        "id": "d",
+        "text": "No; nominal categories cannot be put into any visible sequence.",
+        "explanation": "A presentation can arrange categories while retaining their nominal meaning."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The lecture's sorting transformation should be understood as imposing a chosen order. It does not discover an intrinsic ranking in the category names.",
+    "sources": [
+      {
+        "label": "W3, slide 37",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_781"
+      },
+      {
+        "label": "W3, slide 39",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_795"
+      }
+    ]
+  },
+  {
+    "id": "t02-14",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Static versus dynamic availability",
+    "relatedTopics": [
+      "t11",
+      "t09"
+    ],
+    "prompt": "An animation replays a fixed, complete file of daily weather observations from last year. No records change or arrive during the session. Which description is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The source must be a live stream because time is represented.",
+        "explanation": "Historical temporal data can be fixed."
+      },
+      {
+        "id": "b",
+        "text": "The source becomes dynamic whenever the user presses play.",
+        "explanation": "Playback changes the view, not the underlying collection."
+      },
+      {
+        "id": "c",
+        "text": "The source is static even though it describes change and is animated.",
+        "explanation": "Availability concerns updates to the dataset, not movement in the display."
+      },
+      {
+        "id": "d",
+        "text": "The values cannot be temporal because the file is static.",
+        "explanation": "Static/dynamic availability and temporal semantics are different distinctions."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A dataset can describe time without changing as a collection. Animation is a display behavior.",
+    "sources": [
+      {
+        "label": "W3, slide 26",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_970"
+      },
+      {
+        "label": "W2, slide 37",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_0"
+      }
+    ]
+  },
+  {
+    "id": "t02-15",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Dataset structure versus file format",
+    "relatedTopics": [
+      "t10"
+    ],
+    "prompt": "A CSV has columns source_station, destination_station and trip_count, with one row per directed station pair. The intended analysis concerns connections. Which abstraction is most useful?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only an item table; a CSV cannot represent links.",
+        "explanation": "An edge list is a tabular storage form for relationships."
+      },
+      {
+        "id": "b",
+        "text": "A directed network with station nodes, links defined by ordered pairs, and trip count as a link attribute.",
+        "explanation": "The relationship structure exists even though it is stored in a rectangular file."
+      },
+      {
+        "id": "c",
+        "text": "A geographic map because every station name supplies a coordinate.",
+        "explanation": "Names identify stations but do not supply spatial positions."
+      },
+      {
+        "id": "d",
+        "text": "A hierarchy in which each station must have exactly one parent.",
+        "explanation": "No parent-child constraint is stated."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Storage syntax and dataset meaning are distinct. An edge list can encode a network, including attributes attached to links.",
+    "sources": [
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      },
+      {
+        "label": "W3, slide 22",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_942"
+      }
+    ]
+  },
+  {
+    "id": "t02-16",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Scalar versus vector field",
+    "relatedTopics": [
+      "t12"
+    ],
+    "prompt": "At each location a weather model supplies both air temperature and wind velocity. Which abstraction distinguishes the two measurements?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both are scalar solely because a table stores their components.",
+        "explanation": "Storage does not eliminate the direction component of velocity."
+      },
+      {
+        "id": "b",
+        "text": "Temperature is geometry, while wind velocity is nominal.",
+        "explanation": "Neither description reflects the quantities defined in the prompt."
+      },
+      {
+        "id": "c",
+        "text": "Wind velocity is a network link whenever an arrow is drawn.",
+        "explanation": "An arrow can encode a vector at a location without representing a link between entities."
+      },
+      {
+        "id": "d",
+        "text": "Temperature is a scalar field; wind velocity is a vector field with direction and magnitude.",
+        "explanation": "The values attached to each position have different mathematical structure."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A field associates values with locations. A vector value has direction and magnitude, unlike a single scalar measurement.",
+    "sources": [
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      },
+      {
+        "label": "W3, slide 22",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_942"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, sections 2.4.3 and 2.6.1.4-2.6.1.5",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ]
+  },
+  {
+    "id": "t02-17",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Grid samples of a scalar field",
+    "relatedTopics": [
+      "t12"
+    ],
+    "prompt": "Each cell shows the temperature measured at one location on a regular spatial grid. Which statement accurately describes the data?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The grid proves temperature is constant everywhere inside each displayed square.",
+        "explanation": "A point sample does not establish all unmeasured values in its surrounding area."
+      },
+      {
+        "id": "b",
+        "text": "The row and column labels are categories with no spatial meaning.",
+        "explanation": "The prompt explicitly assigns them spatial coordinates in meters."
+      },
+      {
+        "id": "c",
+        "text": "The color values are network edges between adjacent cells.",
+        "explanation": "The values are temperatures at locations, not declared relationships."
+      },
+      {
+        "id": "d",
+        "text": "The grid supplies sample positions, and each sampled position has one scalar temperature value.",
+        "explanation": "The displayed lattice is a sampling structure for a scalar field."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A sampled field and its display must be distinguished from assumptions about values between samples.",
+    "sources": [
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      },
+      {
+        "label": "W3, slide 22",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_942"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, sections 2.4.3 and 2.6.1.4-2.6.1.5",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "Temperature samples on a regular grid",
+      "columns": [
+        "x = 0 m",
+        "x = 1 m",
+        "x = 2 m"
+      ],
+      "rowLabels": [
+        "y = 0 m",
+        "y = 1 m"
+      ],
+      "values": [
+        [
+          18,
+          19,
+          21
+        ],
+        [
+          17,
+          20,
+          22
+        ]
+      ],
+      "legendLabel": "Temperature (°C)",
+      "note": "Synthetic point samples. Each labeled row-column intersection is a measurement location."
+    }
+  },
+  {
+    "id": "t02-18",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Cyclic temporal order",
+    "relatedTopics": [
+      "t11"
+    ],
+    "prompt": "A staffing analysis combines many weeks to examine the recurring Monday-through-Sunday pattern. Which property of day of week should the abstraction preserve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An arbitrary alphabetical order as the only meaningful sequence.",
+        "explanation": "Alphabetical order discards the temporal cycle."
+      },
+      {
+        "id": "b",
+        "text": "Its cyclic order, with Sunday followed by Monday.",
+        "explanation": "The recurring weekly structure wraps at the displayed boundary."
+      },
+      {
+        "id": "c",
+        "text": "A claim that Sunday is seven times Monday.",
+        "explanation": "Day positions are not ratio measurements of day identity."
+      },
+      {
+        "id": "d",
+        "text": "A unique date for every Monday in the dataset.",
+        "explanation": "A day-of-week value repeats across dates and cannot uniquely identify them."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Temporal semantics may be cyclic, chronological or interval-based. The intended question determines which structure matters.",
+    "sources": [
+      {
+        "label": "W3, slide 25",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_963"
+      },
+      {
+        "label": "W2, slide 37",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_0"
+      }
+    ]
+  },
+  {
+    "id": "t02-19",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Compatible units before comparison",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "The two salaries are annual base pay under the same definition. For this synthetic exercise, use exactly 1 EUR = 1.20 USD. Which nominal-pay comparison is correct after conversion, without making a purchasing-power claim?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A is larger because 55,000 exceeds 50,000.",
+        "explanation": "The raw numbers have different currency units."
+      },
+      {
+        "id": "b",
+        "text": "B equals 41,666.67 USD because the exchange factor must be divided.",
+        "explanation": "The given factor is USD per EUR, so EUR is multiplied by 1.20."
+      },
+      {
+        "id": "c",
+        "text": "B equals 60,000 USD and exceeds A by 5,000 USD.",
+        "explanation": "50,000 × 1.20 = 60,000; 60,000 - 55,000 = 5,000."
+      },
+      {
+        "id": "d",
+        "text": "The conversion proves B affords a higher standard of living.",
+        "explanation": "A nominal currency conversion does not supply costs, taxes or purchasing-power evidence."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A quantitative attribute's units are part of its meaning. Converting compatible measures permits a stated numerical comparison, not every economic inference.",
+    "sources": [
+      {
+        "label": "W3, slide 40",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_622"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Annual base salaries",
+      "columns": [
+        "Person",
+        "Salary amount",
+        "Currency"
+      ],
+      "rows": [
+        [
+          "A",
+          55000,
+          "USD"
+        ],
+        [
+          "B",
+          50000,
+          "EUR"
+        ]
+      ],
+      "note": "Synthetic salaries and exercise-only exchange rate; no current exchange-rate claim."
+    }
+  },
+  {
+    "id": "t02-20",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Event rates versus probabilities",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A town reports 150 complaint events from a population of 1,000 residents. Residents may submit multiple complaints. What can be concluded from these data alone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "There were 0.15 complaint events per resident, but the share of residents who complained is unknown.",
+        "explanation": "The numerator counts events, not unique people."
+      },
+      {
+        "id": "b",
+        "text": "Exactly 15% of residents complained.",
+        "explanation": "That requires the number of distinct complainants."
+      },
+      {
+        "id": "c",
+        "text": "Exactly 150 residents complained once each.",
+        "explanation": "Repeat complaints are allowed, so event and person counts can differ."
+      },
+      {
+        "id": "d",
+        "text": "The rate is meaningless because counts can never be divided by population.",
+        "explanation": "It is a defined event-per-person rate, with interpretation limited by its numerator."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A denominator does not automatically turn an event count into a person-level probability.",
+    "sources": [
+      {
+        "label": "W2, slide 37",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_0"
+      },
+      {
+        "label": "W3, slide 39",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_795"
+      },
+      {
+        "label": "W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      }
+    ]
+  },
+  {
+    "id": "t02-21",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Join multiplicity and inflated aggregates",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A visit table has the rows below. A separate program-membership table lists two programs for S1 and one for S2. An inner join on student ID creates one row for every visit-program match, with no unmatched records. What happens if the analyst then sums the joined duration column?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The total remains 40 because joins cannot change row counts.",
+        "explanation": "A non-unique join key can multiply rows."
+      },
+      {
+        "id": "b",
+        "text": "The total becomes 70 minutes instead of 40 because S1's visits each appear twice.",
+        "explanation": "The joined sum is 10×2 + 20×2 + 10×1 = 70."
+      },
+      {
+        "id": "c",
+        "text": "The total becomes 30 because only S1's visits remain.",
+        "explanation": "S2 also has a membership and is matched."
+      },
+      {
+        "id": "d",
+        "text": "The total becomes 80 because every visit is always duplicated by a join.",
+        "explanation": "Multiplicity differs by student; S2 has only one match."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The join key's uniqueness determines row multiplication. Verify the intended item before aggregating joined values.",
+    "sources": [
+      {
+        "label": "W3, slide 22",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_942"
+      },
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Visits before a membership join",
+      "columns": [
+        "Visit ID",
+        "Student ID",
+        "Duration (minutes)"
+      ],
+      "rows": [
+        [
+          "V1",
+          "S1",
+          10
+        ],
+        [
+          "V2",
+          "S1",
+          20
+        ],
+        [
+          "V3",
+          "S2",
+          10
+        ]
+      ],
+      "note": "Synthetic visits. Program-membership multiplicities are specified in the prompt."
+    }
+  },
+  {
+    "id": "t02-22",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Arrivals versus concurrent occupancy",
+    "relatedTopics": [
+      "t11"
+    ],
+    "prompt": "Treat each visit as [start, end): an ending visit is absent at its end time. At minute 25, how many visits have started, and how many are currently present?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Three have started; one is present.",
+        "explanation": "A, B and C start by 25, but A ends at 20 and C ends at 25; only B remains."
+      },
+      {
+        "id": "b",
+        "text": "Three have started; three are present.",
+        "explanation": "This treats cumulative arrivals as current occupancy."
+      },
+      {
+        "id": "c",
+        "text": "Two have started; two are present.",
+        "explanation": "C has started, and under the boundary convention C is already absent at 25."
+      },
+      {
+        "id": "d",
+        "text": "One has started; one is present.",
+        "explanation": "Only one remains, but three starts occurred earlier."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Occupancy requires interval membership, not merely counting start events. The endpoint convention is part of the data definition.",
+    "sources": [
+      {
+        "label": "W2, slide 37",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_0"
+      }
+    ],
+    "stimulus": {
+      "kind": "timeline",
+      "title": "Recorded room visits",
+      "events": [
+        {
+          "label": "A",
+          "start": 0,
+          "end": 20
+        },
+        {
+          "label": "B",
+          "start": 10,
+          "end": 30
+        },
+        {
+          "label": "C",
+          "start": 15,
+          "end": 25
+        }
+      ],
+      "xLabel": "Elapsed time since opening (minutes)",
+      "note": "Synthetic complete visit records for this interval. Follow the boundary convention in the prompt."
+    }
+  },
+  {
+    "id": "t02-23",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Event-weighted and person-weighted summaries",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "For the complete purchase records below, what is the mean transaction amount and the mean total spending per customer during the period?",
+    "options": [
+      {
+        "id": "a",
+        "text": "30 dollars per transaction and 20 dollars per customer.",
+        "explanation": "These denominators are reversed."
+      },
+      {
+        "id": "b",
+        "text": "20 dollars for both because both means use the same dollar column.",
+        "explanation": "The target items differ: transactions versus customers."
+      },
+      {
+        "id": "c",
+        "text": "60 dollars for both because aggregation removes denominators.",
+        "explanation": "60 is the total, not either requested mean."
+      },
+      {
+        "id": "d",
+        "text": "20 dollars per transaction and 30 dollars per customer.",
+        "explanation": "The total is 60 dollars over three transactions and two customers."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Aggregation must match the target unit of analysis. Grouping transactions by customer changes the items being summarized.",
+    "sources": [
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      },
+      {
+        "label": "W2, slide 37",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_0"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Complete purchases in one period",
+      "columns": [
+        "Transaction",
+        "Customer",
+        "Amount (dollars)"
+      ],
+      "rows": [
+        [
+          "T1",
+          "C1",
+          10
+        ],
+        [
+          "T2",
+          "C1",
+          20
+        ],
+        [
+          "T3",
+          "C2",
+          30
+        ]
+      ],
+      "note": "Synthetic purchases; the only customers in the period are C1 and C2."
+    }
+  },
+  {
+    "id": "t02-24",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Combining tabular measures with geometry",
+    "relatedTopics": [
+      "t12"
+    ],
+    "prompt": "A table contains region IDs and total water use. A map task requires filling each region's boundary. What additional data and relationship are necessary?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only an alphabetical sort of the region IDs.",
+        "explanation": "Sorting supplies no boundary shapes."
+      },
+      {
+        "id": "b",
+        "text": "A second copy of the water-use column, interpreted as longitude.",
+        "explanation": "A quantitative measure cannot be relabeled as a coordinate without geographic meaning."
+      },
+      {
+        "id": "c",
+        "text": "Region boundary geometry linked to the table by compatible region identifiers.",
+        "explanation": "The values and the shapes must be associated for the intended regions."
+      },
+      {
+        "id": "d",
+        "text": "A line between every pair of region names.",
+        "explanation": "Arbitrary links do not recover geographic boundaries."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A table of regional measures does not itself contain geometry. A meaningful join relates measures to spatial shapes.",
+    "sources": [
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      },
+      {
+        "label": "W3, slide 22",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_942"
+      }
+    ]
+  },
+  {
+    "id": "t02-25",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Type ambiguity resolved by semantics",
+    "relatedTopics": [
+      "t01"
+    ],
+    "prompt": "A column called 'heart_disease' contains integers 0, 1 and 2, but no codebook or row definition is available. Which next step best supports a defensible abstraction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assume ratio data because all values are nonnegative integers.",
+        "explanation": "Nonnegativity and integer storage do not establish count semantics."
+      },
+      {
+        "id": "b",
+        "text": "Assume an ordered severity scale because 2 is greater than 1.",
+        "explanation": "The labels may instead identify unordered categories."
+      },
+      {
+        "id": "c",
+        "text": "Determine whether the numbers encode diagnoses, severity categories, counts or another definition before selecting operations.",
+        "explanation": "The same stored values could have different semantic types."
+      },
+      {
+        "id": "d",
+        "text": "Average the values first and infer the meaning from the result.",
+        "explanation": "Arithmetic does not reveal the codebook."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Attribute names and storage syntax are insufficient when the meaning and unit of analysis are unknown.",
+    "sources": [
+      {
+        "label": "W2, slide 28",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_685"
+      },
+      {
+        "label": "W3, slide 28",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f75c239607_0_65"
+      },
+      {
+        "label": "W3, slide 39",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_795"
+      }
+    ]
+  },
+  {
+    "id": "t02-26",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Changing granularity through aggregation",
+    "relatedTopics": [
+      "t11"
+    ],
+    "prompt": "The original key is (station, date, hour), with exactly one measurement per such combination. The analyst groups by station and calendar month, computes a monthly mean and removes date and hour. Which statement describes the resulting table?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its items are still individual hourly measurements because the values remain numeric.",
+        "explanation": "The new rows summarize multiple original observations."
+      },
+      {
+        "id": "b",
+        "text": "Station alone must now be unique across all months.",
+        "explanation": "Each station can appear in multiple months."
+      },
+      {
+        "id": "c",
+        "text": "The monthly mean preserves the exact order and values of the hourly observations.",
+        "explanation": "Many different hourly sequences can have the same mean."
+      },
+      {
+        "id": "d",
+        "text": "Its items are station-month summaries, keyed by (station, month including year); original hourly patterns cannot generally be reconstructed.",
+        "explanation": "Grouping changes granularity and loses within-group detail."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Derived data has its own item definition, keys and limitations. A numeric result does not preserve its source granularity.",
+    "sources": [
+      {
+        "label": "W3, slide 22",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_942"
+      },
+      {
+        "label": "W3, slide 37",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_781"
+      },
+      {
+        "label": "W3, slide 39",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_795"
+      }
+    ]
+  },
+  {
+    "id": "t02-27",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Identifiable and unidentifiable quantities after binning",
+    "relatedTopics": [
+      "t04",
+      "t07"
+    ],
+    "prompt": "Only the band counts shown remain; all durations are nonnegative, the first band is [0,10), and the second is [10,20). All eight observations are in these two bands. Which joint claim about the proportion below 10 minutes and the tight possible range of the mean is guaranteed without assumptions about values within bands?",
+    "options": [
+      {
+        "id": "a",
+        "text": "75% are below 10 minutes, and the mean is at least 2.5 but strictly less than 12.5 minutes.",
+        "explanation": "Six of eight are below 10. The minimum total is 6×0 + 2×10 = 20; the total can approach but not reach 6×10 + 2×20 = 100. Divide by eight."
+      },
+      {
+        "id": "b",
+        "text": "75% are below 10 minutes, and the mean is exactly 7.5 minutes.",
+        "explanation": "7.5 results from using bin midpoints, which the retained counts do not justify as the actual observations."
+      },
+      {
+        "id": "c",
+        "text": "75% are below 10 minutes, so the mean must be below 10 minutes.",
+        "explanation": "A majority below a threshold does not force the mean below it; for example six values of 9 and two of 19 give a mean of 11.5."
+      },
+      {
+        "id": "d",
+        "text": "75% are below 10 minutes, but no finite bounds on the mean can be inferred.",
+        "explanation": "The known bin boundaries constrain each value, so they also constrain the sum and mean."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Binning loses exact values but preserves some quantitative constraints. The lower mean bound is attainable using six zeros and two tens; the upper bound is excluded because both upper bin boundaries are excluded.",
+    "sources": [
+      {
+        "label": "W3, slide 37",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_781"
+      },
+      {
+        "label": "W3, slide 39",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_795"
+      }
+    ],
+    "stimulus": {
+      "kind": "bars",
+      "title": "Retained duration-band counts",
+      "xLabel": "Observations (count)",
+      "yLabel": "Duration band (minutes)",
+      "values": [
+        {
+          "label": "0 to <10 min",
+          "value": 6
+        },
+        {
+          "label": "10 to <20 min",
+          "value": 2
+        }
+      ],
+      "baseline": 0,
+      "note": "Synthetic binned records. The original individual durations are unavailable."
+    }
+  },
+  {
+    "id": "t02-28",
+    "topic": "t02",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "What marginals do not reveal about links",
+    "relatedTopics": [
+      "t10",
+      "t11"
+    ],
+    "prompt": "A closed fleet has ten vehicles. The table gives their complete locations at two snapshots, but no vehicle IDs linking the snapshots. Classify a vehicle's transition only by its 09:00 and 10:00 locations, ignoring any intermediate trips. What are the tight possible bounds on how many vehicles were at A at 09:00 and B at 10:00?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Exactly 3, because A's total decreases by 3.",
+        "explanation": "A decrease of three is a net change; simultaneous endpoint transitions in the opposite direction can make A-to-B larger."
+      },
+      {
+        "id": "b",
+        "text": "Between 3 and 6 vehicles inclusive; the exact number is not identifiable.",
+        "explanation": "A loses three net vehicles, so at least three original A vehicles must end at B. All six could end at B if three original B vehicles end at A."
+      },
+      {
+        "id": "c",
+        "text": "Between 0 and 6 inclusive, because no individual vehicle is identified.",
+        "explanation": "Missing identities prevent an exact count, but the marginals still require at least three of A's original six vehicles to leave A."
+      },
+      {
+        "id": "d",
+        "text": "Exactly 7, because seven vehicles are at B in the final snapshot.",
+        "explanation": "The final B total includes vehicles that may already have been at B; only six vehicles began at A."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Aggregate snapshots can bound transitions without identifying them. Writing x for A-to-B and y for B-to-A gives x-y=3, with 0<=y<=3 and 3<=x<=6. Every integer value in that range is feasible.",
+    "sources": [
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      },
+      {
+        "label": "W3, slide 22",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_942"
+      },
+      {
+        "label": "W3, slide 39",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_795"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Vehicle counts at two snapshots",
+      "columns": [
+        "Location",
+        "09:00 count",
+        "10:00 count"
+      ],
+      "rows": [
+        [
+          "A",
+          6,
+          3
+        ],
+        [
+          "B",
+          4,
+          7
+        ]
+      ],
+      "note": "Synthetic complete counts for a fleet that occupies only A and B. Individual identities are unavailable."
+    }
+  },
+  {
+    "id": "t02-29",
+    "topic": "t02",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Classifying attributes from meaning",
+    "relatedTopics": [],
+    "prompt": "A parking table has one row per parking session. Classify permit number (an identifier stored as an integer), service rating (poor/fair/good), and elapsed parking minutes. Give a valid operation for each, and explain why averaging permit numbers is not meaningful.",
+    "modelAnswer": "Permit number is nominal: equality can determine whether two sessions share a permit. The ordered poor/fair/good rating is ordinal: ratings can be ranked, but equal gaps are not established. Elapsed minutes are quantitative ratio data: both differences and ratios of positive durations are meaningful. An average permit number depends on arbitrary assigned codes and does not describe an average permit or parking behavior.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Classifies permit number as nominal and gives an identity/equality operation.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Classifies the rating as ordinal and permits order without asserting equal intervals.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Classifies duration as ratio/quantitative with meaningful duration differences or ratios.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains why arithmetic on arbitrary permit identifiers lacks the intended semantic meaning.",
+        "weight": 1
+      }
+    ],
+    "explanation": "The operations justified by a field come from its meaning, not whether the database stores it as a number or text.",
+    "sources": [
+      {
+        "label": "W3, slide 28",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f75c239607_0_65"
+      },
+      {
+        "label": "W3, slide 29",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_299"
+      },
+      {
+        "label": "W3, slide 39",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_795"
+      }
+    ]
+  },
+  {
+    "id": "t02-30",
+    "topic": "t02",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Multiple valid structures for a single dataset",
+    "relatedTopics": [
+      "t12"
+    ],
+    "prompt": "A CSV contains sensor ID, east coordinate, north coordinate and temperature for each sensor at one instant. Explain how it can be viewed both as a table and as samples of a spatial field. Identify what additional data would be needed to represent the outlines of nearby buildings.",
+    "modelAnswer": "As a table, sensors are items and their identifiers, positions and temperature readings are attributes. As field samples, each coordinate pair locates a measured scalar temperature in space. The file does not thereby contain building shapes; those require geometry such as building-boundary vertices or polygons linked to building identifiers. Tabular storage does not prevent the values from having spatial-field semantics.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies sensors as items and columns as attributes in the table view.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Identifies coordinates as positions carrying scalar temperature samples.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains that storage as CSV does not preclude field semantics.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Requests boundary geometry rather than treating sensor coordinates as building outlines.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Complex data can combine structures. Fields concern values over positions; geometry concerns shapes and locations.",
+    "sources": [
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      },
+      {
+        "label": "W3, slide 22",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_942"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, sections 2.4.3 and 2.6.1.4-2.6.1.5",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ]
+  },
+  {
+    "id": "t02-31",
+    "topic": "t02",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Defining denominators for derived measures",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "The table lists all complaint events in a building with eight occupied units. Compute complaint events per occupied unit and the percentage of occupied units that complained at least once. Explain why the two results answer different questions.",
+    "modelAnswer": "There are four complaint events, so the event rate is 4/8 = 0.5 events per occupied unit. Units U1, U3 and U8 appear, so 3/8 = 37.5% of occupied units complained at least once. The first describes event frequency relative to the housing stock; the second describes the prevalence of participation among units. U1's second event changes the first measure but does not add another unit to the second numerator.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Calculates 0.5 complaint events per occupied unit.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Counts three distinct complaining units and calculates 37.5%.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Defines the event numerator versus the distinct-unit numerator.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains how repeat complaints affect the measures differently.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Rates and proportions require explicit numerators as well as denominators. Counting events and counting participating entities are not interchangeable.",
+    "sources": [
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      },
+      {
+        "label": "W3, slide 39",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_795"
+      },
+      {
+        "label": "W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Complaint events in one building",
+      "columns": [
+        "Event ID",
+        "Occupied unit"
+      ],
+      "rows": [
+        [
+          "E1",
+          "U1"
+        ],
+        [
+          "E2",
+          "U1"
+        ],
+        [
+          "E3",
+          "U3"
+        ],
+        [
+          "E4",
+          "U8"
+        ]
+      ],
+      "note": "Synthetic complete events for one month. The building has eight occupied units throughout that month."
+    }
+  },
+  {
+    "id": "t02-32",
+    "topic": "t02",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Which interpretations survive a unit conversion",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "For this exercise use F = 1.8C + 32. Convert 10°C and 20°C to Fahrenheit and compare their differences and raw-reading ratios in both scales. Explain what this demonstrates about treating Celsius as an interval scale.",
+    "modelAnswer": "10°C is 50°F and 20°C is 68°F. The difference is 10°C, corresponding to 18°F under the common scale factor. The raw Celsius ratio is 20/10 = 2, whereas the raw Fahrenheit ratio is 68/50 = 1.36. The offset changes raw-reading ratios, so 'twice as hot' is not supported by doubling a Celsius reading. The meaningful comparison here is a temperature difference, expressed in the chosen unit.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Converts the readings to 50°F and 68°F.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Gives the differences as 10°C and 18°F.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Computes the raw-reading ratios as 2 and 1.36.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains that an arbitrary zero makes these raw-reading ratios unsuitable as absolute temperature ratios.",
+        "weight": 1
+      }
+    ],
+    "explanation": "The conversion is supplied, so the exercise tests interpretation rather than recall of a formula. Interval differences transform consistently while an additive offset changes raw ratios.",
+    "sources": [
+      {
+        "label": "W3, slide 29",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_299"
+      },
+      {
+        "label": "W3, slide 38",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_788"
+      }
+    ]
+  },
+  {
+    "id": "t02-33",
+    "topic": "t02",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Deriving intervals from event data",
+    "relatedTopics": [
+      "t11"
+    ],
+    "prompt": "A library records visit ID, entry minute and duration in minutes. There are no interrupted visits, durations are complete, and everyone leaves after exactly the recorded duration. For the table, derive exit minutes and occupancy at minute 30 using [entry, exit). State the assumption that permits deriving exits.",
+    "modelAnswer": "The exits are 5 + 20 = 25 for V1 and 20 + 15 = 35 for V2. At minute 30, V1 has left and V2 remains, so occupancy is one. Derivation is valid because the recorded duration is the complete uninterrupted time from entry to exit, measured on the same clock/unit. If duration represented only active use or omitted breaks, it would not necessarily locate the actual departure.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes V1's exit as minute 25 and V2's as minute 35.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Determines occupancy at minute 30 as one.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Uses entry <= time < exit or equivalent correct interval reasoning.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "States the complete uninterrupted duration assumption and its role in deriving departures.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A transformation is meaningful when its input semantics justify it. A column named duration alone would not establish these assumptions.",
+    "sources": [
+      {
+        "label": "W2, slide 37",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_0"
+      },
+      {
+        "label": "W3, slide 39",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_795"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Entries and complete durations",
+      "columns": [
+        "Visit",
+        "Entry (elapsed minutes)",
+        "Duration (minutes)"
+      ],
+      "rows": [
+        [
+          "V1",
+          5,
+          20
+        ],
+        [
+          "V2",
+          20,
+          15
+        ]
+      ],
+      "note": "Synthetic complete records. Time is measured in minutes since the library opened."
+    }
+  },
+  {
+    "id": "t02-34",
+    "topic": "t02",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Chronological dates and cyclic derived attributes",
+    "relatedTopics": [
+      "t11"
+    ],
+    "prompt": "A dataset has one daily total for each calendar date in a single library. The analyst derives day of week, computes one mean daily total for each weekday, and retains only those seven means, discarding the date-level records. Explain the original key, the type of order represented by day of week, and one question that the retained result can answer and one it cannot recover.",
+    "modelAnswer": "The original key is the full calendar date, including year, because there is one observation per date for this library. Day of week is a cyclically ordered temporal category and repeats across dates, so it is not a unique key for the original table. The retained weekday means can compare mean Monday activity with mean Tuesday activity. They cannot reconstruct the exact sequence of daily totals or identify which particular Monday was busiest after the date-level records have been discarded.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies full date as the original key and explains why weekday is not unique.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Describes weekday's cyclic temporal order.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Gives a valid comparison of mean daily activity across weekdays.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Identifies a chronological/detail question the grouped data cannot recover.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Deriving a cyclic category changes the questions emphasized by aggregation. It does not preserve the identity of each date.",
+    "sources": [
+      {
+        "label": "W3, slide 25",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_963"
+      },
+      {
+        "label": "W3, slide 37",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_781"
+      },
+      {
+        "label": "W2, slide 37",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_0"
+      }
+    ]
+  },
+  {
+    "id": "t02-35",
+    "topic": "t02",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Conditional ordinal structure",
+    "relatedTopics": [
+      "t01"
+    ],
+    "prompt": "A university table contains student year values first-year, sophomore, junior, senior and graduate. A designer places all five at consecutive numeric positions and interprets every adjacent gap as one year of progression. Diagnose the two separate assumptions and propose a more defensible representation of the underlying attributes.",
+    "modelAnswer": "The undergraduate labels have an order, but their positions do not guarantee equal elapsed-time gaps for every student. Graduate is not automatically the next point on the same undergraduate progression; graduate programs and prior paths vary. A more defensible schema separates program level (for example, undergraduate/graduate) from a within-program stage where a meaningful order is defined. If elapsed years are needed, collect and define elapsed time directly rather than deriving it from category position. Alternative justified schemas are acceptable if they preserve these distinctions.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Recognizes an undergraduate category order without assuming equal elapsed durations.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains why graduate need not be the next level on the same ordinal ladder.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes separate level/stage attributes or another justified schema.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Requires actual elapsed-time data or explicit domain justification for quantitative year-gap claims.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Semantic type may depend on the domain population. Ordered labels do not automatically create a universally valid interval scale.",
+    "sources": [
+      {
+        "label": "W2, slide 37",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_0"
+      },
+      {
+        "label": "W3, slide 29",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_299"
+      },
+      {
+        "label": "W3, slide 35",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_496"
+      }
+    ]
+  },
+  {
+    "id": "t02-36",
+    "topic": "t02",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Testing a hierarchy constraint without discarding data",
+    "relatedTopics": [
+      "t10"
+    ],
+    "prompt": "Suppose a rooted tree must be connected, have no directed cycles, and give every non-root node exactly one parent. The arrows below represent recorded supervisory relationships. Determine whether this dataset satisfies that tree definition. Explain what would be lost by forcing it into a tree through deletion, and propose a faithful abstraction.",
+    "modelAnswer": "The dataset is connected and acyclic, but D has two parents, B and C. It therefore fails the stated rooted-tree definition. Deleting either incoming link to D would erase a recorded supervisory relationship and needs a substantive domain justification, not merely a desire to use a tree layout. A directed network preserves both relationships; if the application defines one primary supervisor and one secondary supervisor, those roles can be represented explicitly as link attributes rather than silently discarding one.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies D's two parents, B and C.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Concludes the stated rooted-tree definition is violated despite connectivity and no cycle.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains the semantic information lost by deleting a recorded link.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes a faithful directed network or an explicitly justified role-aware alternative.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Trees are constrained networks. A preferred diagram should not force false constraints on the underlying relationships.",
+    "sources": [
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      },
+      {
+        "label": "W3, slide 22",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_942"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Recorded supervisory relationships",
+      "nodes": [
+        {
+          "id": "A",
+          "label": "A",
+          "x": 50,
+          "y": 12
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "x": 20,
+          "y": 45
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "x": 80,
+          "y": 45
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "x": 50,
+          "y": 82
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "from": "A",
+          "to": "C"
+        },
+        {
+          "from": "B",
+          "to": "D"
+        },
+        {
+          "from": "C",
+          "to": "D"
+        }
+      ],
+      "directed": true,
+      "note": "Synthetic directed relationship data; node positions are schematic."
+    }
+  },
+  {
+    "id": "t02-37",
+    "topic": "t02",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Sampling positions versus inferred continuity",
+    "relatedTopics": [
+      "t12"
+    ],
+    "prompt": "The scatterplot places three temperature sensors at their measured coordinates; each point label gives its reading. Describe the item-table and field interpretations, identify whether the sampling positions form a complete regular grid, and explain what is required before asserting a temperature at an unmeasured position.",
+    "modelAnswer": "As a table, each sensor observation is an item with position and temperature attributes. Spatially, the readings are scalar samples of a temperature field. The three displayed positions, (0,0), (2,1), and (5,4), do not form a complete regular rectangular grid. They could be an incomplete subset of a regular grid or individually chosen sites; the data alone do not identify the sampling plan. The data do not specify temperatures between the sites. Predicting an unmeasured location requires an interpolation/model assumption or another measurement, with its uncertainty and sampling limits made clear. Connecting points or drawing a smooth surface does not itself supply evidence for that assumption.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Describes the item-table interpretation with positions and temperature attributes.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Recognizes scalar field samples and that the displayed sites do not form a complete regular grid, without inferring an unstated sampling plan.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains that unmeasured temperatures are not directly observed.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Requires a justified interpolation/model or additional measurement, with limits acknowledged.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Field semantics need not imply regular sampling or complete knowledge of the continuous domain.",
+    "sources": [
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      },
+      {
+        "label": "W3, slide 22",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_942"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, sections 2.4.3 and 2.6.1.4-2.6.1.5",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "stimulus": {
+      "kind": "scatter",
+      "title": "Spatial temperature samples",
+      "xLabel": "East coordinate (meters)",
+      "yLabel": "North coordinate (meters)",
+      "points": [
+        {
+          "x": 0,
+          "y": 0,
+          "label": "18°C"
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "label": "20°C"
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "label": "17°C"
+        }
+      ],
+      "note": "Synthetic measurements taken at one instant. Point positions are spatial coordinates; labels show temperature."
+    }
+  },
+  {
+    "id": "t02-38",
+    "topic": "t02",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Deduplicating by identity rather than equal values",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A join has produced the displayed rows. The target remains total duration of distinct visits; visit ID is the original key, and each visit's duration is repeated unchanged across its tags. Compute the correct total. Explain why summing all rows and summing only distinct duration values are both wrong, and state a valid repair.",
+    "modelAnswer": "The correct total is V1 10 + V2 10 + V3 20 = 40 minutes. Summing all joined rows gives 10 + 10 + 10 + 20 = 50 because V1 is repeated across tags. Summing distinct numeric duration values gives 10 + 20 = 30, incorrectly merging V1 and V2 merely because their durations are equal. Aggregate or deduplicate at the visit-ID level, after checking that repeated rows agree on duration, then sum one duration per visit.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes the correct distinct-visit total as 40 minutes.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains the 50-minute row sum as duplication of V1.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains the 30-minute distinct-value sum as merging different visits with equal duration.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Repairs by visit identity, retaining one duration per visit rather than deduplicating equal measure values.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Keys identify items; measured values need not be unique. Deduplication should preserve that distinction.",
+    "sources": [
+      {
+        "label": "W3, slide 22",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_942"
+      },
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Visits joined to tags",
+      "columns": [
+        "Visit ID",
+        "Duration (minutes)",
+        "Tag"
+      ],
+      "rows": [
+        [
+          "V1",
+          10,
+          "Quiet"
+        ],
+        [
+          "V1",
+          10,
+          "Computer"
+        ],
+        [
+          "V2",
+          10,
+          "Quiet"
+        ],
+        [
+          "V3",
+          20,
+          "Group"
+        ]
+      ],
+      "note": "Synthetic joined data. Tags are attributes associated with visits, not additional visits."
+    }
+  },
+  {
+    "id": "t02-39",
+    "topic": "t02",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "Aggregation with unequal and changing group sizes",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "The two services use the same binary success definition and report two disjoint case categories. Calculate each service's overall success proportion and its unweighted mean of the two category success percentages. Explain why these aggregations answer different questions. State why the overall ordering alone does not establish which service performs better for comparable cases, and suggest a comparison that addresses case mix.",
+    "modelAnswer": "A's total is (9 + 40)/(10 + 80) = 49/90, about 54.44%. B's is (64 + 6)/(80 + 10) = 70/90, about 77.78%. Their unweighted category means are (90% + 50%)/2 = 70% for A and (80% + 60%)/2 = 70% for B. Those equal means weight categories equally, whereas the overall proportions weight individual cases. The services have very different category mixes, and each leads in one category, so the overall result alone does not identify a generally better service for comparable cases. Compare within categories or use a justified common weighting tied to the decision.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes overall A as 49/90 (about 54.44%) and B as 70/90 (about 77.78%).",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Computes both equal-category means as 70%.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains the different weighting units: categories versus individual cases.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Identifies case-mix limitations and proposes within-category or justified common-weight comparison.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A data abstraction must specify the population and weighting rule. Correct arithmetic does not make every aggregate suitable for a quality comparison.",
+    "sources": [
+      {
+        "label": "W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "W3, slide 39",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_795"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Successes by service and case category",
+      "columns": [
+        "Service",
+        "Category",
+        "Successes",
+        "Cases"
+      ],
+      "rows": [
+        [
+          "A",
+          "I",
+          9,
+          10
+        ],
+        [
+          "A",
+          "II",
+          40,
+          80
+        ],
+        [
+          "B",
+          "I",
+          64,
+          80
+        ],
+        [
+          "B",
+          "II",
+          6,
+          10
+        ]
+      ],
+      "note": "Synthetic complete cases for one reporting period. Categories I and II partition each service's cases."
+    }
+  },
+  {
+    "id": "t02-40",
+    "topic": "t02",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "Designing a hybrid data abstraction",
+    "relatedTopics": [
+      "t10",
+      "t11"
+    ],
+    "prompt": "A transit analyst needs both a count of completed trips per route per day and a record of which stations each vehicle actually traveled between. A proposed file keeps only route-day totals and the geographic coordinates of stations. Explain why it is insufficient. Propose a minimal additional record schema that supports both questions, identifying keys, attributes, links and temporal information.",
+    "modelAnswer": "Route-day totals support the aggregate count but discard individual movements; station coordinates describe locations rather than observed travel links. A useful additional table has one row per completed direct movement, with a unique movement ID, vehicle ID, route ID, origin station ID, destination station ID, departure timestamp and arrival timestamp. Station IDs join to the separate position table. Each movement supplies a directed link between stations, temporal endpoints and nominal identifiers; elapsed duration can be derived under a consistent time convention. If 'trip' includes several movements, include a trip ID and a clear completion definition so counts use distinct completed trips rather than movement rows. Retaining these records permits both the stated aggregate and faithful movement analysis.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains that aggregate totals and coordinates cannot reconstruct observed movement relationships.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Defines a movement/event key and origin-destination/vehicle/route identifiers.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Includes temporal endpoints and correctly distinguishes directed links from spatial positions.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Addresses trip-versus-movement granularity so the daily trip count is not inflated.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A hybrid dataset may combine tables, network links and geometry. The schema must preserve the items and relationships needed by both tasks before aggregation.",
+    "sources": [
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      },
+      {
+        "label": "W3, slide 22",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_942"
+      },
+      {
+        "label": "W3, slide 39",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_0_795"
+      }
+    ]
+  }
+]

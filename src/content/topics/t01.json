@@ -1,0 +1,2233 @@
+[
+  {
+    "id": "t01-01",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Visualization as a reasoning aid",
+    "relatedTopics": [],
+    "prompt": "A maintenance team replaces a long list of fault counts with a clearly labeled chart. Which outcome most directly expresses the foundational purpose of visualization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The chart uses the greatest possible number of visual effects.",
+        "explanation": "Visual effects are not a measure of analytical usefulness."
+      },
+      {
+        "id": "b",
+        "text": "The team can notice and compare important patterns more easily.",
+        "explanation": "Visualization supports reasoning by making task-relevant structure perceptible."
+      },
+      {
+        "id": "c",
+        "text": "The chart removes the need to know what a fault means.",
+        "explanation": "Domain meaning remains necessary to interpret the representation."
+      },
+      {
+        "id": "d",
+        "text": "The team can stop checking whether the data are correct.",
+        "explanation": "A visual representation can faithfully display incorrect data; data checks remain necessary."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A visualization succeeds when its representation helps people reason about the data for a purpose.",
+    "sources": [
+      {
+        "label": "W1, slide 31",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_8"
+      },
+      {
+        "label": "W1, slide 33",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_249"
+      }
+    ]
+  },
+  {
+    "id": "t01-02",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Human judgment in exploratory analysis",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "An analyst is investigating an unfamiliar pattern and does not yet know which follow-up questions matter. What most strongly justifies keeping a human in the analysis loop?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A human can reliably inspect every record faster than a computer can filter it.",
+        "explanation": "Computers generally supply scalable filtering and calculation; that is not the rationale for human interpretation."
+      },
+      {
+        "id": "b",
+        "text": "Human involvement guarantees the pattern has a causal explanation.",
+        "explanation": "Judgment does not create causal evidence."
+      },
+      {
+        "id": "c",
+        "text": "The visual display makes every possible analytical goal explicit in advance.",
+        "explanation": "Exploratory goals can emerge while inspecting data."
+      },
+      {
+        "id": "d",
+        "text": "The analyst can use domain context to judge relevance and revise the question.",
+        "explanation": "Exploration benefits from human interpretation and evolving goals."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "The division of work depends on the task: computers transform data, while people can supply context and decide which unexpected findings deserve investigation.",
+    "sources": [
+      {
+        "label": "W2, slide 5",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_36"
+      },
+      {
+        "label": "W2, slide 6",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_20"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, section 1.2",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ]
+  },
+  {
+    "id": "t01-03",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Computational contribution to visualization",
+    "relatedTopics": [],
+    "prompt": "A researcher has agreed on a grouping rule and needs to recompute totals after each filter change. Which responsibility is most directly supported by the computer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Applying the grouping rule consistently across many records.",
+        "explanation": "Calculation, storage and repeatable transformations are computational strengths."
+      },
+      {
+        "id": "b",
+        "text": "Deciding unaided whether the research question matters to the community.",
+        "explanation": "Importance depends on domain context and people affected by the decision."
+      },
+      {
+        "id": "c",
+        "text": "Guaranteeing that the chosen grouping matches the intended meaning.",
+        "explanation": "A consistent implementation can still apply a semantically wrong grouping."
+      },
+      {
+        "id": "d",
+        "text": "Ensuring readers will interpret every mark in the intended way.",
+        "explanation": "Interpretation also depends on encoding, context and user understanding."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Automation supports consistent computation but does not independently validate the problem or abstraction.",
+    "sources": [
+      {
+        "label": "W2, slide 6",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_20"
+      },
+      {
+        "label": "W8, slide 9",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_260"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, section 1.3",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ]
+  },
+  {
+    "id": "t01-04",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "External representation and working memory",
+    "relatedTopics": [
+      "t05"
+    ],
+    "prompt": "A reader can see all department totals at once in a labeled chart rather than hear them one at a time. What cognitive benefit does the external representation primarily provide?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It increases the amount of information the reader must hold in memory.",
+        "explanation": "Keeping information visible can reduce this burden."
+      },
+      {
+        "id": "b",
+        "text": "It proves that the departments are directly comparable.",
+        "explanation": "Definitions, units and populations still need checking."
+      },
+      {
+        "id": "c",
+        "text": "It keeps values available for comparison without requiring the reader to remember every value.",
+        "explanation": "The visible marks act as an external reference for reasoning."
+      },
+      {
+        "id": "d",
+        "text": "It eliminates every possible interpretation error.",
+        "explanation": "A display supports perception but can still be ambiguous or misleading."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "An external representation preserves information in the environment, allowing the reader to revisit it while comparing or reasoning.",
+    "sources": [
+      {
+        "label": "W1, slide 15",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_84"
+      },
+      {
+        "label": "W2, slide 6",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_20"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, section 1.4",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ]
+  },
+  {
+    "id": "t01-05",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "What: data abstraction",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "A team writes: 'Each record is one bus trip; route is a nominal label, and duration is measured in minutes.' In the what/why/how framework, which question does this statement primarily answer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Why does the user need the visualization?",
+        "explanation": "No user goal or analytical action is stated."
+      },
+      {
+        "id": "b",
+        "text": "How will the data be visually encoded?",
+        "explanation": "No marks, channels or interactions are specified."
+      },
+      {
+        "id": "c",
+        "text": "Which software implementation is fastest?",
+        "explanation": "The statement does not describe code or performance."
+      },
+      {
+        "id": "d",
+        "text": "What data are represented?",
+        "explanation": "It specifies items, attribute types and units."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "The what component describes the data abstraction, including the meaning of a record and its attributes.",
+    "sources": [
+      {
+        "label": "W2, slide 32",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_795"
+      },
+      {
+        "label": "W3, slide 21",
+        "url": "https://docs.google.com/presentation/d/1l8KIlWFq1u1Wac84f_BKsQVnQ_xl2GHQVYzbpZERKYI/edit#slide=id.g3f76c961cf3_2_935"
+      }
+    ]
+  },
+  {
+    "id": "t01-06",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Why: task purpose",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "Which statement specifies a why in the what/why/how framework?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compare the waiting times of the three service desks to identify the longest wait.",
+        "explanation": "This names an action and a target that a representation should support."
+      },
+      {
+        "id": "b",
+        "text": "Draw three vertical rectangles.",
+        "explanation": "This specifies visual marks, a how."
+      },
+      {
+        "id": "c",
+        "text": "Waiting time is a ratio attribute measured in minutes.",
+        "explanation": "This describes the data, a what."
+      },
+      {
+        "id": "d",
+        "text": "Store the observations in a comma-separated file.",
+        "explanation": "This is a storage decision rather than the user's analytical goal."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A task explains what the user wants to accomplish with the information.",
+    "sources": [
+      {
+        "label": "W2, slide 32",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_795"
+      },
+      {
+        "label": "W8, slide 15",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p5"
+      }
+    ]
+  },
+  {
+    "id": "t01-07",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "How: encoding and interaction",
+    "relatedTopics": [
+      "t04",
+      "t09"
+    ],
+    "prompt": "Which decision belongs primarily to the how component of the design framework?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Decide whether the audience is an advisor or an applicant.",
+        "explanation": "This establishes the domain situation and user."
+      },
+      {
+        "id": "b",
+        "text": "Use aligned dots for program rates and let the user select a cohort.",
+        "explanation": "Marks, positional encoding and selection behavior describe the representation."
+      },
+      {
+        "id": "c",
+        "text": "Define one row as one program-cohort observation.",
+        "explanation": "This establishes the data abstraction."
+      },
+      {
+        "id": "d",
+        "text": "Ask whether the goal is comparing programs or tracking change.",
+        "explanation": "This establishes the task."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The how concerns the visual encoding and interaction idiom selected to support a task on particular data.",
+    "sources": [
+      {
+        "label": "W2, slide 32",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_795"
+      },
+      {
+        "label": "W8, slide 8",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_23"
+      }
+    ]
+  },
+  {
+    "id": "t01-08",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Ordering decisions in the block model",
+    "relatedTopics": [],
+    "prompt": "A project has no agreed audience, purpose or dataset yet. Which starting sequence follows the course block model?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choose a programming library, select its flashiest chart, then search for an audience.",
+        "explanation": "This starts with implementation before establishing purpose."
+      },
+      {
+        "id": "b",
+        "text": "Choose colors, write a headline, then define the records.",
+        "explanation": "Appearance is being chosen before meaning and task."
+      },
+      {
+        "id": "c",
+        "text": "Understand context and job functions, identify comparisons, choose encodings, then choose implementation.",
+        "explanation": "Each decision supplies requirements for the next."
+      },
+      {
+        "id": "d",
+        "text": "Benchmark rendering, deploy the tool, then ask which comparisons matter.",
+        "explanation": "Performance work cannot establish that the chosen comparison is useful."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "The block model begins with context and useful comparisons before moving to encoding and implementation.",
+    "sources": [
+      {
+        "label": "W2, slide 11",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_145"
+      }
+    ]
+  },
+  {
+    "id": "t01-09",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Evidence for domain validity",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A team worries that its scheduling dashboard solves a problem supervisors do not actually face. Which investigation most directly addresses that concern?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Measure chart rendering time on a faster computer.",
+        "explanation": "Performance evidence concerns implementation, not the existence of the need."
+      },
+      {
+        "id": "b",
+        "text": "Check whether every axis tick is evenly spaced.",
+        "explanation": "That inspects a representation, not whether supervisors need it."
+      },
+      {
+        "id": "c",
+        "text": "Observe supervisors' scheduling workflow and interview them about decisions and constraints.",
+        "explanation": "This tests whether the proposed problem and audience fit real work."
+      },
+      {
+        "id": "d",
+        "text": "Test the aggregation function on synthetic records only.",
+        "explanation": "Correctness tests cannot establish domain usefulness."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Evidence should match the threatened design level. Workflow observation and interviews address a possibly wrong user need.",
+    "sources": [
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      }
+    ]
+  },
+  {
+    "id": "t01-10",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Data abstraction versus visual polish",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "The director asks which program has the lower retention rate. The proposed dashboard compares only retained-student counts. Using the table, what should be corrected first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Derive rates with each program's cohort size before comparing programs.",
+        "explanation": "A retains more people but has the lower rate: 60/100 = 60%, versus 18/20 = 90%."
+      },
+      {
+        "id": "b",
+        "text": "Keep the counts and use a more saturated color for the larger bar.",
+        "explanation": "A color change preserves the mismatch between the requested rate and displayed total."
+      },
+      {
+        "id": "c",
+        "text": "Conclude B has lower retention because 18 is smaller than 60.",
+        "explanation": "This compares counts despite unequal denominators."
+      },
+      {
+        "id": "d",
+        "text": "Optimize the count calculation so updates are instantaneous.",
+        "explanation": "Speed cannot repair the measure used to answer the question."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The counts are not incorrect, but they answer a different question. The agreed cohort denominators make rate comparisons meaningful.",
+    "sources": [
+      {
+        "label": "W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Retained students and eligible cohort",
+      "columns": [
+        "Program",
+        "Retained",
+        "Eligible cohort"
+      ],
+      "rows": [
+        [
+          "A",
+          60,
+          100
+        ],
+        [
+          "B",
+          18,
+          20
+        ]
+      ],
+      "note": "Synthetic data; both programs use the same retention period and eligibility definition."
+    }
+  },
+  {
+    "id": "t01-11",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Encoding failure with a valid abstraction",
+    "relatedTopics": [
+      "t04",
+      "t07"
+    ],
+    "prompt": "The user need, task and computed values have been verified. A static plot puts dozens of labels on top of one another, so users cannot identify the lowest rate. Which nested-model level is the immediate design problem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Domain situation, because all unreadable charts imply the audience is wrong.",
+        "explanation": "An unreadable display does not establish a wrong audience or need."
+      },
+      {
+        "id": "b",
+        "text": "Data/task abstraction, because overlapping labels change the definition of a rate.",
+        "explanation": "Overlapping text does not alter the agreed measure or task."
+      },
+      {
+        "id": "c",
+        "text": "Algorithm, because only an arithmetic error can make a plot hard to read.",
+        "explanation": "Correct values can be encoded poorly; the prompt rules out a computation error."
+      },
+      {
+        "id": "d",
+        "text": "Visual encoding and interaction idiom.",
+        "explanation": "The representation obstructs the agreed comparison even though the underlying values are correct."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "The nested model separates an inappropriate representation from a wrong task or incorrect implementation.",
+    "sources": [
+      {
+        "label": "W8, slide 8",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_23"
+      },
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      }
+    ]
+  },
+  {
+    "id": "t01-12",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Implementation error versus conceptual error",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "The agreed specification says 'count each distinct visit once.' The source contains unique visit IDs, but the program accidentally adds every row twice. The rendered chart accurately displays that erroneous result. Which failure is directly demonstrated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A domain-level failure because visits can never be useful.",
+        "explanation": "Nothing in the scenario shows that counting visits is irrelevant."
+      },
+      {
+        "id": "b",
+        "text": "An algorithm-level correctness failure.",
+        "explanation": "The implementation violates an explicit, otherwise valid counting specification."
+      },
+      {
+        "id": "c",
+        "text": "An encoding failure because the chart faithfully shows its input.",
+        "explanation": "The problem arises before encoding: the computed input is wrong."
+      },
+      {
+        "id": "d",
+        "text": "An abstraction failure because the specification intentionally counts repeats.",
+        "explanation": "The specification explicitly says to count each distinct visit once."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The distinction depends on where the mistake occurs. A wrong rule is an abstraction problem; code violating the agreed rule is an implementation problem.",
+    "sources": [
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      }
+    ]
+  },
+  {
+    "id": "t01-13",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Complementarity of summaries and plots",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "Two datasets have the same means, variances, correlation and fitted regression line. Which conclusion is justified by the lesson of Anscombe's quartet?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inspect their plotted records before assuming their structures support the same interpretation.",
+        "explanation": "Matched summaries can conceal curvature, concentration or influential observations."
+      },
+      {
+        "id": "b",
+        "text": "Their points must form the same geometric arrangement.",
+        "explanation": "The quartet is a counterexample to this inference."
+      },
+      {
+        "id": "c",
+        "text": "Their shared correlation proves the same causal mechanism.",
+        "explanation": "Correlation does not establish a causal mechanism."
+      },
+      {
+        "id": "d",
+        "text": "Numerical summaries should always be discarded.",
+        "explanation": "The lesson is to combine summaries with inspection, not reject statistics."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A compact statistic omits structure. A plot can reveal why similar numerical results require different qualifications.",
+    "sources": [
+      {
+        "label": "W1, slide 22",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_171"
+      },
+      {
+        "label": "W2, slide 5",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_36"
+      },
+      {
+        "label": "W4, slide 48",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_189"
+      }
+    ]
+  },
+  {
+    "id": "t01-14",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Nonlinear structure hidden by linear correlation",
+    "relatedTopics": [
+      "t04",
+      "t07"
+    ],
+    "prompt": "For these five points, the Pearson correlation between x and y is exactly zero. What is the best interpretation of the combined numerical and visual evidence?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The variables have no relationship of any kind.",
+        "explanation": "The visible curve contradicts this stronger claim."
+      },
+      {
+        "id": "b",
+        "text": "The chart is inconsistent with the correlation and must contain a drawing error.",
+        "explanation": "Symmetric U-shaped data can have zero linear correlation."
+      },
+      {
+        "id": "c",
+        "text": "Zero linear correlation does not rule out a systematic nonlinear relationship.",
+        "explanation": "The values follow y = x squared, a clear curved pattern."
+      },
+      {
+        "id": "d",
+        "text": "The curve proves that changing x will cause y to change.",
+        "explanation": "A plotted relationship alone does not establish causation."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Here the centered cross-products cancel even though y is determined by x squared in the supplied synthetic records. This illustrates the limited scope of a linear summary.",
+    "sources": [
+      {
+        "label": "W1, slide 22",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_171"
+      },
+      {
+        "label": "W2, slide 5",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_36"
+      },
+      {
+        "label": "W4, slide 48",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_189"
+      }
+    ],
+    "stimulus": {
+      "kind": "scatter",
+      "title": "A structured pattern with zero linear correlation",
+      "xLabel": "Synthetic x (unitless)",
+      "yLabel": "Synthetic y (unitless)",
+      "points": [
+        {
+          "x": -2,
+          "y": 4
+        },
+        {
+          "x": -1,
+          "y": 1
+        },
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 1,
+          "y": 1
+        },
+        {
+          "x": 2,
+          "y": 4
+        }
+      ],
+      "note": "Synthetic mathematical data, not an empirical causal study."
+    }
+  },
+  {
+    "id": "t01-15",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Turning comparison into perception",
+    "relatedTopics": [
+      "t04",
+      "t05"
+    ],
+    "prompt": "The task is to identify the depot with the most repairs, not to read every exact count. Which account best explains how the chart helps?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The alphabetical labels encode how many repairs each depot completed.",
+        "explanation": "Labels identify categories; bar lengths encode the counts."
+      },
+      {
+        "id": "b",
+        "text": "Depot C's longest bar exposes the maximum through a shared-baseline length comparison.",
+        "explanation": "A quantitative comparison can become a direct perceptual judgment."
+      },
+      {
+        "id": "c",
+        "text": "The plot proves C's staff are more productive.",
+        "explanation": "No staffing or workload denominator is supplied."
+      },
+      {
+        "id": "d",
+        "text": "The bars remove the need to define what counts as a repair.",
+        "explanation": "The representation still depends on a meaningful and consistent measure."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "The external representation makes the maximum accessible without mentally retaining and comparing all four totals.",
+    "sources": [
+      {
+        "label": "W1, slide 23",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_180"
+      },
+      {
+        "label": "W1, slide 31",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_8"
+      }
+    ],
+    "stimulus": {
+      "kind": "bars",
+      "title": "Completed repairs by depot",
+      "xLabel": "Repairs (count)",
+      "yLabel": "Depot",
+      "values": [
+        {
+          "label": "A",
+          "value": 12
+        },
+        {
+          "label": "B",
+          "value": 7
+        },
+        {
+          "label": "C",
+          "value": 19
+        },
+        {
+          "label": "D",
+          "value": 15
+        }
+      ],
+      "baseline": 0,
+      "note": "Synthetic data for one shared reporting period."
+    }
+  },
+  {
+    "id": "t01-16",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Cost and purpose of interaction",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A public dashboard initially shows no data. Visitors must configure six controls before they can compare any regions. The audience needs a quick overview, with optional detail. Which change best follows the foundational design argument?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Add more controls so every visitor must make every design choice.",
+        "explanation": "More controls can add effort without supporting the stated goal."
+      },
+      {
+        "id": "b",
+        "text": "Hide the controls behind unlabeled icons to make the page look simpler.",
+        "explanation": "Reduced visible clutter does not necessarily reduce interaction effort or ambiguity."
+      },
+      {
+        "id": "c",
+        "text": "Remove all interaction because interactive visualizations are inherently ineffective.",
+        "explanation": "Interaction can help when it serves tasks; its costs should be justified."
+      },
+      {
+        "id": "d",
+        "text": "Provide a meaningful default overview and retain controls that answer useful follow-up questions.",
+        "explanation": "This supports the initial task while allowing deeper inspection."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Interaction is useful when it exposes relevant alternatives or detail, but it should not impose unnecessary work before a common task is possible.",
+    "sources": [
+      {
+        "label": "W2, slide 6",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_20"
+      },
+      {
+        "label": "W1, slide 37",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_277"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, section 1.7",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ]
+  },
+  {
+    "id": "t01-17",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Transfer through abstraction",
+    "relatedTopics": [
+      "t02",
+      "t03"
+    ],
+    "prompt": "One team compares defect percentages by factory; another compares return percentages by product category. What can reasonably transfer between their designs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The conclusion that the worst factory and most-returned product have the same cause.",
+        "explanation": "Shared data types do not imply shared causal mechanisms."
+      },
+      {
+        "id": "b",
+        "text": "The exact denominator definition without checking either domain.",
+        "explanation": "Defects and returns may use different populations and observation units."
+      },
+      {
+        "id": "c",
+        "text": "The software alone, because tasks cannot be compared across domains.",
+        "explanation": "Abstraction deliberately exposes reusable task and data structure."
+      },
+      {
+        "id": "d",
+        "text": "The abstract comparison of quantitative rates across nominal categories, while checking each domain's definitions.",
+        "explanation": "Shared structure can guide encoding choices without assuming identical meanings."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Abstraction supports reuse by separating domain-specific meaning from general operations, while retaining the definitions needed for valid interpretation.",
+    "sources": [
+      {
+        "label": "W2, slide 27",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_406"
+      },
+      {
+        "label": "W2, slide 32",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_795"
+      }
+    ]
+  },
+  {
+    "id": "t01-18",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Audience and decision constraints",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "A project successfully helps managers compare monthly totals. It is repurposed for dispatchers who must assign the next available vehicle within seconds. Before refining colors, what most needs investigation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Whether the old chart received positive ratings from managers.",
+        "explanation": "Manager satisfaction does not establish dispatcher usefulness."
+      },
+      {
+        "id": "b",
+        "text": "Whether the new audience's real-time decision, required data and constraints are represented by the current design.",
+        "explanation": "Changing audience and job function can change every downstream requirement."
+      },
+      {
+        "id": "c",
+        "text": "Whether monthly totals can be displayed with more decimal places.",
+        "explanation": "Precision does not resolve a mismatch with the dispatch decision."
+      },
+      {
+        "id": "d",
+        "text": "Whether the original team can reuse every implementation choice unchanged.",
+        "explanation": "Reuse is an implementation consideration, not evidence of domain fit."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A design's usefulness is conditional on who uses it and for which decision. A new domain situation warrants revisiting the abstraction and idiom.",
+    "sources": [
+      {
+        "label": "W1, slide 37",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_277"
+      },
+      {
+        "label": "W2, slide 11",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_145"
+      }
+    ]
+  },
+  {
+    "id": "t01-19",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Iteration across nested levels",
+    "relatedTopics": [
+      "t03",
+      "t07"
+    ],
+    "prompt": "In task testing, intended users accurately read the displayed monthly average. They then explain that their decision depends on the worst hour of the day. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the average because accurate reading proves the complete design is valid.",
+        "explanation": "Reading accuracy validates only the tested operation, not its relevance."
+      },
+      {
+        "id": "b",
+        "text": "Only increase rendering speed.",
+        "explanation": "Latency is not the demonstrated issue."
+      },
+      {
+        "id": "c",
+        "text": "Revisit the task and aggregation, then revise and retest the affected representation.",
+        "explanation": "The test revealed a mismatch between the intended decision and the abstract target."
+      },
+      {
+        "id": "d",
+        "text": "Exclude those users because later tests cannot change earlier design choices.",
+        "explanation": "The nested process allows evidence to trigger revision of earlier assumptions."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Validation can reveal upstream problems. A successful test of value reading does not establish that the displayed value answers the needed question.",
+    "sources": [
+      {
+        "label": "W8, slide 9",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_260"
+      },
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      }
+    ]
+  },
+  {
+    "id": "t01-20",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Boundaries of validation evidence",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A dashboard passes arithmetic unit tests and renders in 40 milliseconds. The team has not yet observed intended users. Which claim is supported by this evidence alone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The tested computations and measured rendering performance meet their tested criteria.",
+        "explanation": "This is evidence about implementation under the tested conditions."
+      },
+      {
+        "id": "b",
+        "text": "The visualization answers the audience's most important question.",
+        "explanation": "No evidence about real user needs is supplied."
+      },
+      {
+        "id": "c",
+        "text": "Users can reliably perform every intended task.",
+        "explanation": "Rendering speed and arithmetic tests do not measure user task performance."
+      },
+      {
+        "id": "d",
+        "text": "The visual encoding is more effective than all alternatives.",
+        "explanation": "No comparative perceptual or task study was conducted."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Validation evidence has a scope. Lower-level correctness and speed do not establish domain or encoding validity.",
+    "sources": [
+      {
+        "label": "W8, slide 9",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_260"
+      },
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      }
+    ]
+  },
+  {
+    "id": "t01-21",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Feasibility of the required data abstraction",
+    "relatedTopics": [
+      "t02",
+      "t11"
+    ],
+    "prompt": "A library wants the number of people present at 10:30. The complete file below contains arrival records only, with no exit times or durations. The team proposes a faster chart of arrival counts. What is the decisive problem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The answer is exactly three because all three people have arrived.",
+        "explanation": "Any of them may have departed before 10:30."
+      },
+      {
+        "id": "b",
+        "text": "Occupancy at 10:30 is not identifiable from arrival times alone; departure information or justified duration assumptions are needed.",
+        "explanation": "The file does not say which earlier arrivals are still present."
+      },
+      {
+        "id": "c",
+        "text": "A different color scale will recover the missing occupancy.",
+        "explanation": "An encoding cannot create missing temporal information."
+      },
+      {
+        "id": "d",
+        "text": "A faster aggregation algorithm guarantees an accurate occupancy estimate.",
+        "explanation": "Correctly counting arrivals still does not count those present."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "This is an upstream mismatch between available data and the target, not a rendering problem.",
+    "sources": [
+      {
+        "label": "W2, slide 37",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_0"
+      },
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Arrival-only records",
+      "columns": [
+        "Visit ID",
+        "Arrival time"
+      ],
+      "rows": [
+        [
+          "V1",
+          "09:00"
+        ],
+        [
+          "V2",
+          "09:45"
+        ],
+        [
+          "V3",
+          "10:15"
+        ]
+      ],
+      "note": "Synthetic data for one day. All arrivals before 10:30 are listed; departures and visit durations are unavailable."
+    }
+  },
+  {
+    "id": "t01-22",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "When visualization is not the primary solution",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "An approved rule classifies each payment as late when its timestamp exceeds a fixed deadline. The rule is fully specified, audited and reliably automated. Staff currently read a chart to apply the same rule manually to every payment. Which redesign is best justified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automate the routine classification and use inspection views where review or explanation is needed.",
+        "explanation": "Human inspection adds little to the fully specified step but may help investigate exceptions."
+      },
+      {
+        "id": "b",
+        "text": "Require manual chart reading because every data task benefits from visual judgment.",
+        "explanation": "Visualization is not automatically the best method for a deterministic routine."
+      },
+      {
+        "id": "c",
+        "text": "Let a more decorative chart redefine the approved deadline.",
+        "explanation": "Appearance should not change the agreed rule."
+      },
+      {
+        "id": "d",
+        "text": "Remove every audit trail because automation guarantees universal correctness.",
+        "explanation": "Reliable automation of a specified step does not eliminate the value of review evidence."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The human-in-the-loop rationale is strongest when interpretation or exploration is required. A clear automated task does not necessarily need repeated visual inspection.",
+    "sources": [
+      {
+        "label": "W2, slide 5",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_36"
+      },
+      {
+        "label": "W2, slide 6",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_20"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, section 1.2",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ]
+  },
+  {
+    "id": "t01-23",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Distinguishing task targets in a time series",
+    "relatedTopics": [
+      "t03",
+      "t11"
+    ],
+    "prompt": "The manager's question is 'Which service has fallen the most from week 0 to week 3?' A proposed interaction would highlight the service with the highest final value. Which repair is needed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Highlight B because its final value of 8 is largest.",
+        "explanation": "This answers the prototype's target, not the manager's question."
+      },
+      {
+        "id": "b",
+        "text": "Highlight A because it has the smaller initial value.",
+        "explanation": "A has the larger initial value; initial level is not the requested target."
+      },
+      {
+        "id": "c",
+        "text": "Make B's line thicker because the proposed rule would select it.",
+        "explanation": "A visual emphasis cannot repair the task mismatch."
+      },
+      {
+        "id": "d",
+        "text": "Change the target to endpoint decrease; A fell by 6, while B fell by 1.",
+        "explanation": "A changes from 12 to 6; B changes from 9 to 8. The desired target is change, not the final maximum."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A dataset can support multiple tasks. The abstraction must distinguish a level at one time from a change over an interval.",
+    "sources": [
+      {
+        "label": "W8, slide 13",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p6"
+      },
+      {
+        "label": "W8, slide 15",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p5"
+      }
+    ],
+    "stimulus": {
+      "kind": "lines",
+      "title": "Weekly service measure",
+      "xLabel": "Elapsed time (weeks)",
+      "yLabel": "Measure (units)",
+      "series": [
+        {
+          "name": "A",
+          "values": [
+            {
+              "x": 0,
+              "y": 12
+            },
+            {
+              "x": 1,
+              "y": 10
+            },
+            {
+              "x": 2,
+              "y": 8
+            },
+            {
+              "x": 3,
+              "y": 6
+            }
+          ]
+        },
+        {
+          "name": "B",
+          "values": [
+            {
+              "x": 0,
+              "y": 9
+            },
+            {
+              "x": 1,
+              "y": 9
+            },
+            {
+              "x": 2,
+              "y": 8
+            },
+            {
+              "x": 3,
+              "y": 8
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic measurements; compare the same endpoints and unit for both services."
+    }
+  },
+  {
+    "id": "t01-24",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Threat versus demonstrated failure",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "An evaluator suspects an unfamiliar arrangement may cause identification errors, but no users have tried it and the values are correct. Which statement is most defensible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The chart is proven unusable for every user.",
+        "explanation": "The prompt supplies no usability results supporting that universal claim."
+      },
+      {
+        "id": "b",
+        "text": "The concern can be dismissed because the values are correct.",
+        "explanation": "Correct values do not guarantee an effective representation."
+      },
+      {
+        "id": "c",
+        "text": "The arrangement poses a plausible threat to task performance that should be tested.",
+        "explanation": "A concern is a reason to gather evidence, not yet an observed error."
+      },
+      {
+        "id": "d",
+        "text": "The only relevant test is whether the source file can be parsed.",
+        "explanation": "Parsing does not address identification performance."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "State both the suspected mechanism and the missing evidence. A task test can establish whether the concern materializes under specified conditions.",
+    "sources": [
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "W8, slide 11",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_305"
+      }
+    ]
+  },
+  {
+    "id": "t01-25",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Upstream dependencies in design",
+    "relatedTopics": [
+      "t02",
+      "t04"
+    ],
+    "prompt": "The diagram summarizes dependencies, not a mandatory one-way schedule. The agreed population changes from all residents to enrolled students, altering denominators and available attributes. Which response follows the nested model?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep all downstream decisions because the diagram shows separate nodes.",
+        "explanation": "The arrows represent dependencies, not independence."
+      },
+      {
+        "id": "b",
+        "text": "Change only the title because the code already passes its old tests.",
+        "explanation": "Old tests establish behavior under old assumptions."
+      },
+      {
+        "id": "c",
+        "text": "Reassess affected abstractions, encodings and code against the revised population.",
+        "explanation": "An upstream change can invalidate decisions that depended on the previous population."
+      },
+      {
+        "id": "d",
+        "text": "Restart every decision even if it demonstrably does not depend on the changed population.",
+        "explanation": "Iteration should revisit affected assumptions; the model does not require discarding all valid work."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Nesting indicates that downstream success depends on earlier choices. Iteration should trace what the changed domain assumption affects.",
+    "sources": [
+      {
+        "label": "W8, slide 8",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_23"
+      },
+      {
+        "label": "W8, slide 9",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_260"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Design decision dependencies",
+      "nodes": [
+        {
+          "id": "domain",
+          "label": "Domain",
+          "x": 12,
+          "y": 50
+        },
+        {
+          "id": "abstraction",
+          "label": "Data/tasks",
+          "x": 38,
+          "y": 50
+        },
+        {
+          "id": "idiom",
+          "label": "Encoding",
+          "x": 64,
+          "y": 50
+        },
+        {
+          "id": "algorithm",
+          "label": "Algorithm",
+          "x": 88,
+          "y": 50
+        }
+      ],
+      "edges": [
+        {
+          "from": "domain",
+          "to": "abstraction"
+        },
+        {
+          "from": "abstraction",
+          "to": "idiom"
+        },
+        {
+          "from": "idiom",
+          "to": "algorithm"
+        }
+      ],
+      "directed": true,
+      "note": "Original synthetic conceptual diagram of the four design levels."
+    }
+  },
+  {
+    "id": "t01-26",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Detail, scale and resource tradeoffs",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A million overlapping points make rare observations impossible to inspect. The user needs an overall distribution and the ability to investigate selected records. Which proposal best respects both the task and resource limits?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Show one grand mean because it guarantees rare observations remain visible.",
+        "explanation": "A mean can hide rare observations and distributional structure."
+      },
+      {
+        "id": "b",
+        "text": "Add more points in the same pixels until every record is technically drawn.",
+        "explanation": "Drawing every record does not ensure the reader can distinguish it."
+      },
+      {
+        "id": "c",
+        "text": "Require the user to memorize one point before advancing to the next million screens.",
+        "explanation": "This imposes substantial memory and interaction costs on the stated tasks."
+      },
+      {
+        "id": "d",
+        "text": "Use an informative overview plus a way to inspect relevant subsets and original records, validating what aggregation hides.",
+        "explanation": "This distributes detail across views while retaining a path to the records needed for investigation."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "The choice should expose useful structure within display and interaction limits. Both aggregation and selection have consequences that require checking.",
+    "sources": [
+      {
+        "label": "W2, slide 5",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_36"
+      },
+      {
+        "label": "W2, slide 6",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_20"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, section 1.6-1.7",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ]
+  },
+  {
+    "id": "t01-27",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Limits of observational evidence in a design claim",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A chart correctly compares before/after fault rates for sites that voluntarily chose training and sites that declined it. Unit tests pass, and users accurately read which group declined more. Staffing and workload were not controlled. The intended decision is whether training caused the difference. Which assessment best separates what has been validated from what remains unresolved?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The chart supports descriptive comparison, but the causal task still requires evidence about selection and alternative explanations.",
+        "explanation": "Correct computation and accurate reading validate parts of the display; they do not remove the gap between observational data and the causal target."
+      },
+      {
+        "id": "b",
+        "text": "Accurate user identification of the larger decline validates the causal conclusion for the tested audience.",
+        "explanation": "The task test measures reading of a difference, not whether training rather than selection, staffing or workload produced it."
+      },
+      {
+        "id": "c",
+        "text": "Recording participation status is sufficient; filtering to participants identifies what would have happened without training.",
+        "explanation": "A filter does not supply the unobserved comparison or control the alternative explanations."
+      },
+      {
+        "id": "d",
+        "text": "The causal limitation invalidates the correctly computed descriptive rates as well as the causal interpretation.",
+        "explanation": "The rates remain valid descriptions under the prompt's assumptions; the unsupported step is the causal interpretation."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A faithful and effective chart may still be insufficient for the user's intended inference. Validation must include the relationship between the available evidence and the task.",
+    "sources": [
+      {
+        "label": "W8, slide 9",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_260"
+      },
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "W4, slide 48",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_189"
+      }
+    ]
+  },
+  {
+    "id": "t01-28",
+    "topic": "t01",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Combining evidence without overclaiming",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "The table records a pilot's evidence. Which conclusion respects all four rows without extending any of them beyond their scope?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The domain need must be false because people made chart-reading errors.",
+        "explanation": "Errors do not contradict interview evidence about the need itself."
+      },
+      {
+        "id": "b",
+        "text": "The pilot supports the need, specified measure and tested implementation, but the failed comparison task still motivates an encoding investigation.",
+        "explanation": "Positive results at other levels do not erase the observed task-performance problem."
+      },
+      {
+        "id": "c",
+        "text": "Correct totals prove the display is effective despite the task failures.",
+        "explanation": "Computation and user performance are different checks."
+      },
+      {
+        "id": "d",
+        "text": "The pilot establishes that replacing the chart will solve every remaining problem.",
+        "explanation": "No replacement has been tested, and a pilot cannot rule out every other concern."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Evidence from multiple levels should be combined with its limitations. The failed comparison is a concrete issue; its precise representation-related mechanism still needs investigation.",
+    "sources": [
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "W8, slide 11",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_305"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Pilot findings",
+      "columns": [
+        "Check",
+        "Observed result"
+      ],
+      "rows": [
+        [
+          "Workflow interviews",
+          "Target users confirm the decision is needed"
+        ],
+        [
+          "Scenario review",
+          "Target users agree on the measure and comparison"
+        ],
+        [
+          "Computation and timing",
+          "Test cases pass; latency meets the requirement"
+        ],
+        [
+          "Comparison task",
+          "Several users choose the wrong category"
+        ]
+      ],
+      "note": "Synthetic evaluation findings; no universal success or failure is implied beyond the tested conditions."
+    }
+  },
+  {
+    "id": "t01-29",
+    "topic": "t01",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Separating what, why and how",
+    "relatedTopics": [
+      "t02",
+      "t03",
+      "t04"
+    ],
+    "prompt": "A cafe manager wants to identify the shift with the longest typical customer wait. The available records contain a shift label and each customer's elapsed waiting time in minutes. Propose a what, a why and a how, making your definition of 'typical' explicit.",
+    "modelAnswer": "The what is a table of customer waiting events, with a nominal shift label and quantitative ratio waiting duration in minutes. Define typical as the median waiting duration within each shift. The why is to compare those shift medians and identify the maximum. One how is a labeled dot plot on a shared minutes scale, one dot per shift; a bar chart with a zero baseline is also defensible.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies customer waiting events and their shift and waiting-duration attributes.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Defines a defensible, explicit within-shift summary for 'typical'.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "States comparison across shifts and identification of the maximum as the task.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes a representation with a clear shared scale that supports that comparison.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Data, task and representation are separate choices. A declared summary makes 'typical' operational rather than leaving the measure ambiguous.",
+    "sources": [
+      {
+        "label": "W2, slide 32",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_795"
+      },
+      {
+        "label": "W8, slide 15",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p5"
+      }
+    ]
+  },
+  {
+    "id": "t01-30",
+    "topic": "t01",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Explaining a perceptual benefit",
+    "relatedTopics": [
+      "t05"
+    ],
+    "prompt": "Using this chart, name the category with the largest value. Explain one way the visible representation reduces memory or reasoning effort, and one thing it does not establish.",
+    "modelAnswer": "C is largest at 17. The values remain visible together, so the reader can compare bar lengths on a shared baseline instead of remembering each number in sequence. The chart does not explain why C is largest or establish that the underlying counts were collected correctly.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies C as the largest category.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains simultaneous visible access or reduced need to remember values.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Connects common-baseline lengths or aligned endpoints to comparison.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Gives a valid limit, such as no causal explanation or no guarantee of data quality.",
+        "weight": 1
+      }
+    ],
+    "explanation": "External representations can simplify a comparison without settling questions about data provenance or explanation.",
+    "sources": [
+      {
+        "label": "W1, slide 15",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_84"
+      },
+      {
+        "label": "W1, slide 31",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_8"
+      }
+    ],
+    "stimulus": {
+      "kind": "bars",
+      "title": "Recorded cases by category",
+      "xLabel": "Cases (count)",
+      "yLabel": "Category",
+      "values": [
+        {
+          "label": "A",
+          "value": 11
+        },
+        {
+          "label": "B",
+          "value": 14
+        },
+        {
+          "label": "C",
+          "value": 17
+        },
+        {
+          "label": "D",
+          "value": 9
+        }
+      ],
+      "baseline": 0,
+      "note": "Synthetic counts for one reporting period."
+    }
+  },
+  {
+    "id": "t01-31",
+    "topic": "t01",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Applying the block model",
+    "relatedTopics": [
+      "t03",
+      "t09"
+    ],
+    "prompt": "A team says, 'We chose a tool with animated maps; now we need a problem it can solve.' Reorder the project's decisions using the block model. For a delivery coordinator, give a concrete example of the first two decisions and explain when implementation constraints may enter.",
+    "modelAnswer": "Start by understanding the delivery coordinator's job, such as allocating vehicles before a dispatch deadline. Next identify a useful comparison, such as available vehicle capacity against the load required for each route. Choose representations and interactions that support that comparison, then choose an implementation. Tool or device limits can inform feasibility and prompt iteration, but the existence of an animation feature is not evidence of a user need.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Orders context/job, useful comparisons, encoding/interaction and implementation correctly.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Gives a concrete coordinator decision and relevant constraint.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Gives a comparison that supports that decision.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains that implementation constraints may inform iteration without determining the user need.",
+        "weight": 1
+      }
+    ],
+    "explanation": "The block model aligns implementation with a task. It does not require ignoring constraints, but it does require a defensible reason for the chosen visualization.",
+    "sources": [
+      {
+        "label": "W2, slide 11",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_145"
+      },
+      {
+        "label": "W1, slide 37",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_277"
+      }
+    ]
+  },
+  {
+    "id": "t01-32",
+    "topic": "t01",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Matching correctness tests to a specification",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "The agreed task is to compare mean visit duration by branch, with each visit weighted equally within its branch. For the supplied records, compute the expected values for a correctness test. Name the nested-model level that test directly checks and one claim it cannot establish.",
+    "modelAnswer": "North's mean is (10 + 20 + 30)/3 = 20 minutes. South's mean is (8 + 12)/2 = 10 minutes. A test comparing the program's output with these known results checks algorithm-level correctness for this input. It does not establish that mean duration is the right measure for the user's decision or that users can compare the resulting chart effectively.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Calculates North's expected mean as 20 minutes.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Calculates South's expected mean as 10 minutes.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Identifies the test as an algorithm/implementation correctness check.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "States a genuine limit concerning domain, abstraction, encoding or untested inputs.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A known-input test checks whether the implementation follows the specification. The specification's suitability needs other evidence.",
+    "sources": [
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "W2, slide 37",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_0"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Individual visit durations",
+      "columns": [
+        "Visit",
+        "Branch",
+        "Duration (minutes)"
+      ],
+      "rows": [
+        [
+          "N1",
+          "North",
+          10
+        ],
+        [
+          "N2",
+          "North",
+          20
+        ],
+        [
+          "N3",
+          "North",
+          30
+        ],
+        [
+          "S1",
+          "South",
+          8
+        ],
+        [
+          "S2",
+          "South",
+          12
+        ]
+      ],
+      "note": "Synthetic complete records for this test case; each row is one visit."
+    }
+  },
+  {
+    "id": "t01-33",
+    "topic": "t01",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Justifying a representation through its task",
+    "relatedTopics": [
+      "t03",
+      "t04",
+      "t11"
+    ],
+    "prompt": "Two viewers share the same monthly table of routes, completed trips and mean delay. One wants changes in a route's mean delay over time; the other wants the route with the most completed trips in the latest month. Propose and justify a view for each. Explain why using the same table does not force the same chart.",
+    "modelAnswer": "For delay change, use a line chart with chronological month on the horizontal axis and mean delay in minutes on the vertical axis, with a selected route or clearly distinguished series. Ordered connected positions support reading change. For the latest-month trip comparison, filter to that month and use sorted bars or dots on a shared trip-count scale. The first task concerns temporal change in delay; the second concerns an extreme of counts across categories. The common input table does not make their actions and targets identical.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Proposes an ordered time view of mean delay with its unit.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Proposes a latest-month cross-route count comparison.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Connects each encoding to the particular comparison it supports.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains the difference in action/target despite shared source data.",
+        "weight": 1
+      }
+    ],
+    "explanation": "The what constrains possible views, but the why determines which comparisons and attributes should be emphasized.",
+    "sources": [
+      {
+        "label": "W2, slide 32",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_795"
+      },
+      {
+        "label": "W8, slide 13",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p6"
+      },
+      {
+        "label": "W8, slide 15",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p5"
+      }
+    ]
+  },
+  {
+    "id": "t01-34",
+    "topic": "t01",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Interpreting the lesson of Anscombe's quartet",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A colleague says: 'Since Anscombe's quartet has similar summaries but different plots, a plot should replace every numerical summary.' Explain two errors in that conclusion and propose a better analysis practice.",
+    "modelAnswer": "The quartet shows that summaries are incomplete, not that they are useless. Means, correlation and fitted lines can answer focused questions, while plots expose structures such as curvature, concentrated x-values and influential observations that those summaries may hide. A plot also depends on scales, aggregation and the displayed records and is not an automatic guarantee of a correct inference. Use summaries alongside plotted records, checking model assumptions and investigating observations that affect the result.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains that similar summaries do not imply similar geometric structure.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Preserves a valid role for numerical summaries.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains a limitation of plots or the need for interpretation and assumption checks.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes using summaries and inspection together with a concrete diagnostic concern.",
+        "weight": 1
+      }
+    ],
+    "explanation": "The methods supply complementary evidence. Rejecting one method entirely repeats the original mistake of relying on an incomplete view.",
+    "sources": [
+      {
+        "label": "W1, slide 22",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_171"
+      },
+      {
+        "label": "W2, slide 5",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_36"
+      }
+    ]
+  },
+  {
+    "id": "t01-35",
+    "topic": "t01",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Designing a test for an encoding threat",
+    "relatedTopics": [
+      "t04",
+      "t07"
+    ],
+    "prompt": "A team uses the heatmap below for a task requiring rapid identification of the single largest region-day count among the displayed cells. A reviewer suspects that scanning cells is slower than comparing a sorted list. The heatmap includes exact values and a shared sequential scale. Formulate the threat, design a fair task test, and state what its result would and would not establish.",
+    "modelAnswer": "The threat is that the heatmap arrangement may make global-maximum search slower or more error-prone than a sorted alternative, despite having correct values. Give representative users the same identify-the-maximum task with the same data in a heatmap and a sorted list or aligned bar view. Counterbalance order or use comparable datasets to reduce practice effects; measure accuracy and completion time. The maximum here is South on Wednesday, 26. A result can compare performance for this task and audience under the tested conditions. It cannot show that heatmaps are universally bad or establish whether maximum search is the user's most valuable task.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "States a specific encoding-related performance threat without calling it proven.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Specifies a comparison holding the task and data comparable, with a reasonable order/practice control.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Uses task accuracy and completion time or similarly relevant performance measures.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Limits the inference to the tested task, audience and conditions rather than universal usefulness.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Evidence must address the suspected mechanism. Preference alone would not establish whether a layout supports faster or more accurate maximum search.",
+    "sources": [
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "W8, slide 11",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_305"
+      }
+    ],
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "Case counts by region and weekday",
+      "columns": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "rowLabels": [
+        "North",
+        "South",
+        "West"
+      ],
+      "values": [
+        [
+          12,
+          20,
+          16
+        ],
+        [
+          18,
+          14,
+          26
+        ],
+        [
+          22,
+          19,
+          17
+        ]
+      ],
+      "legendLabel": "Cases (count)",
+      "note": "Synthetic daily counts for the three displayed weekdays, using one common case definition."
+    }
+  },
+  {
+    "id": "t01-36",
+    "topic": "t01",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Tracing an aggregation assumption through the model",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "The stated goal is the proportion of all eligible records that passed. A specification tells the developer to average the two group percentages equally, and the developer follows it exactly. Calculate that result and the pooled proportion. Diagnose the primary failure and propose a targeted check.",
+    "modelAnswer": "An equal average is (90% + 50%)/2 = 70%. The pooled proportion is (9 + 45)/(10 + 90) = 54%. The specification wrongly gives the small and large groups equal influence when the target is the proportion of all records. This is primarily a data/task abstraction failure, not proof of an implementation error: the code follows the wrong rule. Check the denominator and aggregation with representative unequal-size examples, then update the specification and correctness tests.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Calculates the equal group mean as 70%.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Calculates the pooled proportion as 54%.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Locates the main error in the aggregation specification/data-task abstraction.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes a denominator/unequal-group scenario review followed by an appropriate corrected test.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Different aggregation rules answer different questions. The level of failure depends on whether the rule was chosen incorrectly or implemented incorrectly.",
+    "sources": [
+      {
+        "label": "W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Group pass results",
+      "columns": [
+        "Group",
+        "Passed",
+        "Eligible"
+      ],
+      "rows": [
+        [
+          "Small",
+          9,
+          10
+        ],
+        [
+          "Large",
+          45,
+          90
+        ]
+      ],
+      "note": "Synthetic data. Groups are disjoint and together contain all eligible records; the outcome is binary."
+    }
+  },
+  {
+    "id": "t01-37",
+    "topic": "t01",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Meaningful task abstraction without losing semantics",
+    "relatedTopics": [
+      "t02",
+      "t03"
+    ],
+    "prompt": "A housing analyst asks which buildings have the most complaints per occupied unit. A designer abstracts this as 'find the maximum quantitative attribute' and discards the words 'per occupied unit' from every specification and label. Explain what the abstraction usefully preserves, what the deletion loses, and how to keep both. State one additional interpretation limit of this event rate.",
+    "modelAnswer": "The abstraction usefully identifies an extreme-finding task over quantitative values indexed by buildings. But removing the denominator can turn a rate comparison into a count comparison or leave users unable to interpret it. Keep a linked domain definition: complaint events in a stated period divided by occupied units measured under a stated convention. Retain that definition and unit in metadata, labels or supporting documentation while using the abstract action and target to reason about encodings. Complaint events per unit also need not be the proportion of households that complained because units may generate repeat events.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies the reusable maximum/extreme comparison over quantitative values by category.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains why the denominator and observation period remain necessary.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes maintaining the domain definition alongside the reusable abstraction.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Distinguishes an event rate from a unique-household probability or supplies another valid semantic caveat.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Abstraction supports transfer; it should not erase the definitions required to answer the domain question correctly.",
+    "sources": [
+      {
+        "label": "W2, slide 23",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_314"
+      },
+      {
+        "label": "W2, slide 27",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_406"
+      },
+      {
+        "label": "W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      }
+    ]
+  },
+  {
+    "id": "t01-38",
+    "topic": "t01",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Interpreting mixed interaction evidence",
+    "relatedTopics": [
+      "t09",
+      "t07"
+    ],
+    "prompt": "In a pilot, experienced analysts value a filter-rich dashboard, while occasional users fail to discover the main comparison. Both groups need the same initial summary; only analysts need detailed subsets. Propose a revision and a validation plan that responds to both findings without claiming that one group's preference settles the design.",
+    "modelAnswer": "Make the shared summary informative on first load with a clear comparison and labels. Keep discoverable filters or a detail path for analysts who need subsets, reducing unnecessary setup for occasional users. Test whether each group can perform its relevant tasks: the initial comparison for both, and subset investigation for analysts. Measure completion, errors and effort as well as feedback. The pilot supports different interaction needs; it does not prove that every control should be removed or that expert preference validates novice usability.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Provides a useful initial summary for the shared task.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Retains a justified path to subset/detail tasks for experienced users.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Tests the relevant tasks with both groups using performance evidence.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains the limits of preference and pilot generalization.",
+        "weight": 1
+      }
+    ],
+    "explanation": "The user population and task mix matter. Interaction should support additional questions while keeping the common task accessible.",
+    "sources": [
+      {
+        "label": "W1, slide 37",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_277"
+      },
+      {
+        "label": "W2, slide 6",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_20"
+      },
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, section 1.7",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ]
+  },
+  {
+    "id": "t01-39",
+    "topic": "t01",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "End-to-end reasoning from intervals to a decision",
+    "relatedTopics": [
+      "t02",
+      "t03",
+      "t11"
+    ],
+    "prompt": "A desk manager needs extra support when at least three visits overlap. Use the half-open intervals [start, end) shown below: a visit ending at a time is absent at that time. Identify the period meeting the threshold. Then specify a what/why/how chain and one check at each of the data/task, encoding and algorithm levels.",
+    "modelAnswer": "The intervals overlap three at a time only from minute 15 inclusive to minute 20 exclusive: A, B and C are present. The what is a table of visit intervals in elapsed minutes, from which concurrent-visit counts can be derived. The why is to identify intervals reaching a threshold of three for a staffing decision. A timeline can expose overlap, or a step plot of concurrency can expose the threshold directly. At the data/task level, check that concurrency is the agreed workload proxy and that interval boundaries match policy. At the encoding level, test whether the manager identifies the correct busy interval. At the algorithm level, test boundary cases: count 3 at minute 15 and count 2 at minute 20.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies [15,20) minutes and the count of three with correct boundary reasoning.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Provides a coherent what/why/how chain tied to the staffing threshold.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Specifies a data/task check and a user-performance encoding check at their respective levels.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Specifies an algorithm test including a correct boundary or overlap result.",
+        "weight": 1
+      }
+    ],
+    "explanation": "The question links a decision to a derived temporal measure and then to a representation. A correct interval computation alone does not validate concurrency as the right staffing measure.",
+    "sources": [
+      {
+        "label": "W2, slide 37",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_0"
+      },
+      {
+        "label": "W2, slide 32",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_795"
+      },
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      }
+    ],
+    "stimulus": {
+      "kind": "timeline",
+      "title": "Visit intervals",
+      "events": [
+        {
+          "label": "A",
+          "start": 0,
+          "end": 20
+        },
+        {
+          "label": "B",
+          "start": 10,
+          "end": 30
+        },
+        {
+          "label": "C",
+          "start": 15,
+          "end": 25
+        },
+        {
+          "label": "D",
+          "start": 30,
+          "end": 40
+        }
+      ],
+      "xLabel": "Elapsed time since opening (minutes)",
+      "note": "Synthetic complete visit records for minutes 0 through 40. Use the interval convention in the prompt."
+    }
+  },
+  {
+    "id": "t01-40",
+    "topic": "t01",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "A layered validation argument",
+    "relatedTopics": [
+      "t07"
+    ],
+    "prompt": "A tool's developer claims, 'All unit tests pass, users liked the demo, and one manager found a useful insight; therefore the design is fully validated.' Give a more defensible assessment and propose one concrete unresolved check for each of the four nested levels.",
+    "modelAnswer": "The supplied evidence is encouraging but limited: unit tests cover specified implementation cases, liking a demo measures preference, and one useful insight is an example rather than comprehensive evidence. At the domain level, observe representative users' decisions to verify that the tool addresses a recurrent need. At the data/task level, review representative scenarios and measure definitions, including denominator and granularity choices. At the encoding/interaction level, test whether users can perform the intended comparisons accurately with acceptable effort. At the algorithm level, check untested boundary cases and performance at realistic data sizes. Report the conditions and limits of the evidence rather than a universal verdict.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Assesses the existing evidence's limited scope and proposes a concrete domain/workflow check.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Proposes a concrete data/task scenario or measure-definition check.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes a task-based encoding/interaction performance check.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes an implementation boundary/correctness/performance check beyond the existing tests.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Validation is a collection of claims supported by appropriate evidence. Positive evidence at one level neither substitutes for the others nor eliminates uncertainty.",
+    "sources": [
+      {
+        "label": "W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "W8, slide 11",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_305"
+      }
+    ]
+  }
+]

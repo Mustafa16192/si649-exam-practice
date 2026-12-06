@@ -1,0 +1,2037 @@
+[
+  {
+    "id": "t07-01",
+    "topic": "t07",
+    "difficulty": "foundation",
+    "concept": "Counts and rates answer different tasks",
+    "relatedTopics": [
+      "t02",
+      "t03"
+    ],
+    "prompt": "An advising director wants to compare the chance that a student remains enrolled across programs of very different sizes. All programs use the same cohort definition and follow-up period. Which measure directly answers this question?",
+    "explanation": "The denominator must match the population whose outcome is being compared. Counts can support workload decisions, while comparable cohort rates support this probability-style comparison.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retained students divided by eligible entering students in each program",
+        "explanation": "This estimates the retained share within each comparable cohort."
+      },
+      {
+        "id": "b",
+        "text": "The number of retained students in each program",
+        "explanation": "Counts reflect both program size and retention, so they do not isolate the within-program share."
+      },
+      {
+        "id": "c",
+        "text": "Each program's retained students divided by all retained students at the university",
+        "explanation": "This describes each program's share of retained students, not its retention rate."
+      },
+      {
+        "id": "d",
+        "text": "The number of programs that retained at least one student",
+        "explanation": "This discards the student-level denominator and does not compare program rates."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t07-02",
+    "topic": "t07",
+    "difficulty": "foundation",
+    "concept": "Percentage points versus percent change",
+    "relatedTopics": [],
+    "prompt": "A completion rate moves from 72% to 78%. Which statement correctly describes the absolute change on the percentage scale?",
+    "explanation": "Use percentage points for subtraction between percentages. Relative percent change instead divides that difference by the original rate.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 18",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "The rate rose by 6% relative to its original value",
+        "explanation": "Six is the difference in percentage points; the relative increase is 6/72, approximately 8.33%."
+      },
+      {
+        "id": "b",
+        "text": "The rate rose by 6 percentage points",
+        "explanation": "Subtracting 72% from 78% gives a six-percentage-point increase."
+      },
+      {
+        "id": "c",
+        "text": "The rate rose by 78 percentage points",
+        "explanation": "The final level is 78%; it is not the change."
+      },
+      {
+        "id": "d",
+        "text": "The rate rose by 72/78 percentage points",
+        "explanation": "A ratio of the levels does not calculate an absolute difference."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t07-03",
+    "topic": "t07",
+    "difficulty": "foundation",
+    "concept": "Validation versus evaluation",
+    "relatedTopics": [
+      "t01",
+      "t03"
+    ],
+    "prompt": "A team asks advisors whether comparing retention rates, rather than retained counts, matches the decision they need to make. What is this primarily checking?",
+    "explanation": "Validation asks whether the design choices fit the problem. Confirming the relevant measure is a task and data-abstraction check, before testing how quickly people can read it.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W8, slide 31",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_781"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rendering performance",
+        "explanation": "No frame time, query time or implementation benchmark is being measured."
+      },
+      {
+        "id": "b",
+        "text": "Whether viewers prefer the palette",
+        "explanation": "The question concerns the measure and intended decision, not preference."
+      },
+      {
+        "id": "c",
+        "text": "Whether the data and task abstraction fit the intended problem",
+        "explanation": "This is validation of a design choice against the users' actual need."
+      },
+      {
+        "id": "d",
+        "text": "Whether one chart produces faster correct answers than another",
+        "explanation": "That would require performance evidence from a task comparison."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t07-04",
+    "topic": "t07",
+    "difficulty": "foundation",
+    "concept": "Task-based usability evaluation",
+    "relatedTopics": [],
+    "prompt": "A prototype has been built. The team wants to learn where intended users hesitate, misread labels, or ask for clarification while identifying the lowest rates. Which method most directly supplies that evidence?",
+    "explanation": "The evidence needed is behavioral and interpretive. A realistic task with an observable answer makes user difficulties visible.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 28",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W8, slide 29",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p17"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "A unit test that verifies arithmetic",
+        "explanation": "It can check computed values but cannot reveal human interpretation difficulties."
+      },
+      {
+        "id": "b",
+        "text": "A count of available chart types",
+        "explanation": "Inventorying chart types does not observe users performing a task."
+      },
+      {
+        "id": "c",
+        "text": "An interview about the organization's budget with no prototype use",
+        "explanation": "It may provide domain context but does not directly expose reading problems in the prototype."
+      },
+      {
+        "id": "d",
+        "text": "A task-based usability session with intended users",
+        "explanation": "Observing people complete the target task reveals errors, hesitations and reasoning."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t07-05",
+    "topic": "t07",
+    "difficulty": "foundation",
+    "concept": "Expressiveness and unintended ordering",
+    "relatedTopics": [
+      "t02",
+      "t04"
+    ],
+    "prompt": "Four unordered academic departments are assigned positions on an unlabeled low-to-high scale that is presented as department rank, although no ranking variable exists. What is the central integrity concern?",
+    "explanation": "Expressiveness includes avoiding unsupported implications. Category placement can be convenient, but a claimed ranking needs an actual ranking attribute.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 16",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p7"
+      },
+      {
+        "label": "SI 649 W9, slide 5",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.h7a42f33f40651c3d_1_30"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "The encoding introduces an order that the data do not contain",
+        "explanation": "A claimed low-to-high ranking is unsupported for these nominal categories."
+      },
+      {
+        "id": "b",
+        "text": "The chart has too few colors to represent four departments",
+        "explanation": "Distinct colors are not required when departments can be identified by labels."
+      },
+      {
+        "id": "c",
+        "text": "The rendering algorithm is necessarily too slow",
+        "explanation": "No performance evidence is provided."
+      },
+      {
+        "id": "d",
+        "text": "Any display that places categories in a sequence is invalid",
+        "explanation": "A layout may order categories for convenience; the problem is claiming a substantive rank without data."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t07-06",
+    "topic": "t07",
+    "difficulty": "foundation",
+    "concept": "Data-ink and useful context",
+    "relatedTopics": [],
+    "prompt": "A designer is simplifying a chart of appointment counts. Which edit best follows the lecture's guidance on data-ink and context?",
+    "explanation": "Simplification should reduce visual obstacles while keeping semantic and comparison cues. The smallest amount of ink is not automatically the most useful display.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 26",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p10"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Delete the unit and period because neither is a data mark",
+        "explanation": "Units and period are necessary to interpret what the counts mean."
+      },
+      {
+        "id": "b",
+        "text": "Remove a decorative background while retaining the measure, baseline and labels",
+        "explanation": "This removes distraction while preserving information needed for the task."
+      },
+      {
+        "id": "c",
+        "text": "Hide all values and category labels to maximize white space",
+        "explanation": "Removing essential labels obstructs interpretation rather than improving it."
+      },
+      {
+        "id": "d",
+        "text": "Replace the chart with an unlabeled icon because it uses less ink",
+        "explanation": "Less ink alone is not the objective; the representation must remain interpretable."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t07-07",
+    "topic": "t07",
+    "difficulty": "foundation",
+    "concept": "Confidence is a separate evaluation measure",
+    "relatedTopics": [],
+    "prompt": "Participants confidently choose the wrong program as having the lowest retention. What should the team conclude about its confidence measure?",
+    "explanation": "Define and report accuracy and confidence separately. Confident mistakes can reveal an especially important interpretation problem.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 30",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p18"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "High confidence proves that the chart is effective",
+        "explanation": "Confidence does not establish correctness."
+      },
+      {
+        "id": "b",
+        "text": "Accuracy should be omitted because it conflicts with confidence",
+        "explanation": "The conflict is useful evidence of a potentially persuasive misunderstanding."
+      },
+      {
+        "id": "c",
+        "text": "Confidence captures self-reported certainty and must be interpreted alongside accuracy",
+        "explanation": "A user can be certain and incorrect, so these are distinct measures."
+      },
+      {
+        "id": "d",
+        "text": "Confidence measures how quickly the chart rendered",
+        "explanation": "Rendering latency is an implementation measure, not a self-report."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t07-08",
+    "topic": "t07",
+    "difficulty": "foundation",
+    "concept": "Comparable denominators and periods",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "Two departments publish a 'retention rate.' One follows all entering students for one year; the other follows only full-time students for two years. Which action should precede a direct department ranking?",
+    "explanation": "A shared metric name is insufficient. Population, period and eligibility rules determine what a rate represents.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sort the percentages numerically and label the larger one better",
+        "explanation": "Sorting does not repair different populations and follow-up periods."
+      },
+      {
+        "id": "b",
+        "text": "Replace percentages with brighter colors",
+        "explanation": "Color cannot make unlike measures comparable."
+      },
+      {
+        "id": "c",
+        "text": "Average the two percentages to remove the definition difference",
+        "explanation": "Averaging incompatible rates preserves the mismatch."
+      },
+      {
+        "id": "d",
+        "text": "Align the eligible cohorts and follow-up periods, or explicitly limit the comparison",
+        "explanation": "Comparable definitions are necessary for a defensible direct ranking."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t07-09",
+    "topic": "t07",
+    "difficulty": "foundation",
+    "concept": "Mechanism-based critique of truncated bars",
+    "relatedTopics": [
+      "t04",
+      "t05"
+    ],
+    "prompt": "The chart compares three programs' retention in the same year using comparable cohorts. Critique the visual comparison, propose a concrete correction, and identify one useful feature to retain.",
+    "explanation": "A critique should link a specific feature to the inference it invites, then offer a repair that preserves useful information.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 18",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W8, slide 32",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p21"
+      }
+    ],
+    "stimulus": {
+      "kind": "bars",
+      "title": "Program retention",
+      "xLabel": "Retention (%)",
+      "yLabel": "Program",
+      "values": [
+        {
+          "label": "Alder",
+          "value": 58
+        },
+        {
+          "label": "Birch",
+          "value": 62
+        },
+        {
+          "label": "Cedar",
+          "value": 66
+        }
+      ],
+      "baseline": 50,
+      "domainMax": 70,
+      "note": "Synthetic data. The three programs use comparable cohorts and the same one-year follow-up."
+    },
+    "type": "written",
+    "modelAnswer": "The bars begin at 50%, so their visible lengths are 8, 12 and 16 percentage points. Cedar looks twice as long as Alder although 66/58 is only about 1.14. Use a zero baseline for bars, or explicitly labeled dots on a restricted scale if small differences are the task. Retain the program labels and the reported rates. The chart shows outcomes, not their causes.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies the 50% baseline and explains how omitted length exaggerates proportional comparisons.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Proposes zero-based bars or a clearly labeled restricted-range position encoding with a task-based reason.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Identifies a useful feature to preserve, such as program labels, rate labels or consistent orientation.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t07-10",
+    "topic": "t07",
+    "difficulty": "foundation",
+    "concept": "Choosing measures for audience decisions",
+    "relatedTopics": [
+      "t02",
+      "t03"
+    ],
+    "prompt": "Use the table to advise two users: one wants to compare the share of requests that remain unresolved; the other wants to allocate staff to handle the current unresolved requests. Calculate the relevant comparisons, explain why the rankings differ, and state the workload assumption needed for the staffing comparison.",
+    "explanation": "A denominator is chosen to answer a particular question. Normalization can improve a relative comparison while removing the volume information a staffing decision needs.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Service requests in one month",
+      "columns": [
+        "Branch",
+        "Unresolved requests",
+        "All requests"
+      ],
+      "rows": [
+        [
+          "North",
+          30,
+          100
+        ],
+        [
+          "South",
+          90,
+          600
+        ]
+      ],
+      "note": "Synthetic data. Both branches use the same request and unresolved-status definitions at month end."
+    },
+    "type": "written",
+    "modelAnswer": "North has 30/100 = 30% unresolved, while South has 90/600 = 15%. North has the higher unresolved share. South has more unresolved requests, 90 versus 30, so it has the larger current volume for a staffing task, assuming requests require comparable effort. Rates compare outcomes relative to incoming volume; counts describe the backlog to handle.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes North's 30% and South's 15% unresolved rates and ranks North higher.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Ranks South higher for unresolved volume using 90 versus 30.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains the denominator distinction and states the comparable-effort assumption for staffing.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t07-11",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Pooled rates and the unit of averaging",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "What is the overall completion rate when each eligible learner in the table receives equal weight?",
+    "explanation": "Pool compatible numerators and denominators to weight individuals equally. Averaging group percentages equally answers a different question.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Workshop completion",
+      "columns": [
+        "Workshop",
+        "Completed",
+        "Eligible learners"
+      ],
+      "rows": [
+        [
+          "A",
+          72,
+          90
+        ],
+        [
+          "B",
+          18,
+          30
+        ]
+      ],
+      "note": "Synthetic data. Each learner belongs to exactly one workshop; the same completion rule and observation period apply to both workshops."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "75%",
+        "explanation": "There are 90 completions among 120 learners, so 90/120 = 75%."
+      },
+      {
+        "id": "b",
+        "text": "70%",
+        "explanation": "This is the unweighted mean of the two program rates, 80% and 60%, which weights programs equally."
+      },
+      {
+        "id": "c",
+        "text": "90%",
+        "explanation": "Ninety is the number of completions, not the percentage of eligible learners who completed."
+      },
+      {
+        "id": "d",
+        "text": "60%",
+        "explanation": "This is Workshop B's rate alone, excluding Workshop A."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t07-12",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Normalization can change the decision",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "A maintenance team must plan the number of repairs it can perform next week. East has 400 faulty units among 20,000 installed; West has 80 among 2,000. Assume one repair requires the same effort everywhere. Which initial display best supports workload allocation?",
+    "explanation": "The appropriate measure follows the task. Counts support absolute workload here; a reliability comparison would use the stated denominators.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only failure percentages, because normalization is always preferable",
+        "explanation": "Rates compare relative failure frequency but omit the 400-versus-80 workload."
+      },
+      {
+        "id": "b",
+        "text": "Faulty-unit counts, with rates available as separate context",
+        "explanation": "The immediate capacity task concerns the number of repairs; rates can answer a different reliability question."
+      },
+      {
+        "id": "c",
+        "text": "Only installed-unit counts, because larger sites always need more repairs",
+        "explanation": "The known faulty counts provide more direct workload evidence than the total installed base."
+      },
+      {
+        "id": "d",
+        "text": "The unweighted average of the sites' failure percentages",
+        "explanation": "One average hides the site-level workloads that staff must address."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t07-13",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Relative change in a rate",
+    "relatedTopics": [],
+    "prompt": "A success rate rises from 40% to 50%. Which paired description is correct?",
+    "explanation": "The absolute difference on the percentage scale is 10 points. The relative increase uses 40 as the original baseline.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 18",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "A 25-percentage-point rise and a 10% relative rise",
+        "explanation": "These switch and mislabel the difference and the relative change."
+      },
+      {
+        "id": "b",
+        "text": "A 10-percentage-point rise and a 20% relative rise",
+        "explanation": "Twenty percent divides the difference by the new rate instead of the old rate."
+      },
+      {
+        "id": "c",
+        "text": "A 10-percentage-point rise and a 25% relative rise",
+        "explanation": "50 - 40 = 10 points, and 10/40 = 25%."
+      },
+      {
+        "id": "d",
+        "text": "A 50-percentage-point rise and a 125% relative rise",
+        "explanation": "Fifty is the final rate; 125% is the new level as a percentage of the old, not the increase."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t07-14",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Lie factor with explicitly defined graphical lengths",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "Using relative increases, compute the lie factor as graphical change divided by data change. For this intentionally truncated bar chart, visible bar length is value minus 30. What is the factor?",
+    "explanation": "Specify both effects before dividing. The truncated baseline turns a 25% data increase into a 100% visible-length increase.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 18",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W8, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_569"
+      }
+    ],
+    "stimulus": {
+      "kind": "bars",
+      "title": "Completed sessions in two periods",
+      "xLabel": "Sessions (count)",
+      "yLabel": "Period",
+      "values": [
+        {
+          "label": "Earlier",
+          "value": 40
+        },
+        {
+          "label": "Later",
+          "value": 50
+        }
+      ],
+      "baseline": 30,
+      "domainMax": 55,
+      "note": "Synthetic data. Both periods have equal duration."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "0.25",
+        "explanation": "This reverses the ratio, dividing the 25% data increase by the 100% graphical increase."
+      },
+      {
+        "id": "b",
+        "text": "1",
+        "explanation": "A factor of one would mean the graphical and data relative changes match."
+      },
+      {
+        "id": "c",
+        "text": "2",
+        "explanation": "Two is the ratio of visible lengths, 20/10; the formula uses relative changes rather than level ratios."
+      },
+      {
+        "id": "d",
+        "text": "4",
+        "explanation": "The data increase is (50-40)/40 = 25%; visible lengths rise from 10 to 20, a 100% increase; 100/25 = 4."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t07-15",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Restricted ranges depend on the mark and task",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "An analyst needs to compare small differences among rates near 90%. Which redesign can emphasize those differences while avoiding a misleading comparison of bar lengths?",
+    "explanation": "The zero-baseline concern is particularly important for length encodings. A restricted position scale can be defensible when its range and the size of the differences remain clear.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 16",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p7"
+      },
+      {
+        "label": "SI 649 W8, slide 18",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p8"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use a dot plot with a clearly labeled restricted quantitative axis and explicit rate labels",
+        "explanation": "Dots encode position, so a disclosed restricted range can support close comparisons without implying lengths from an omitted zero."
+      },
+      {
+        "id": "b",
+        "text": "Keep truncated bars but remove the axis ticks",
+        "explanation": "Removing the ticks hides the truncation and makes the comparison less transparent."
+      },
+      {
+        "id": "c",
+        "text": "Multiply each rate by a different constant so the marks spread out",
+        "explanation": "Different transformations destroy the common scale."
+      },
+      {
+        "id": "d",
+        "text": "Use perspective 3D bars because depth guarantees more precise comparison",
+        "explanation": "Perspective adds comparison difficulties and does not solve the omitted-baseline problem."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t07-16",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Order effects in repeated-measures evaluation",
+    "relatedTopics": [],
+    "prompt": "Every participant first solves a ranking task with Design A, then solves the same task with Design B. B is faster. Which change most directly addresses learning and order as alternative explanations?",
+    "explanation": "Repeated exposure can improve speed independently of design. Comparable tasks and varied order help make the performance comparison interpretable.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 28",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W8, slide 30",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p18"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask only whether participants like B",
+        "explanation": "Preference does not isolate the cause of faster task performance."
+      },
+      {
+        "id": "b",
+        "text": "Counterbalance design order and use comparable task instances",
+        "explanation": "This distributes order effects and reduces the benefit of remembering an identical answer."
+      },
+      {
+        "id": "c",
+        "text": "Replace all intended users with the designer",
+        "explanation": "A single expert designer is not a remedy for learning effects."
+      },
+      {
+        "id": "d",
+        "text": "Remove the first attempt from the record without changing the procedure",
+        "explanation": "Discarding evidence does not create a fair comparison of the two designs."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t07-17",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Isolating a design change",
+    "relatedTopics": [
+      "t06"
+    ],
+    "prompt": "A team attributes better accuracy to a new palette, but the new version also has larger labels, a different chart type and easier data. Which follow-up most directly tests the palette claim?",
+    "explanation": "Controlled comparisons need comparable conditions. A bundled redesign can be evaluated as a bundle, but its result does not isolate one component's contribution.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 28",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W8, slide 30",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p18"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compare the two bundled versions again with the same easy dataset only in the new version",
+        "explanation": "The confounding differences would remain."
+      },
+      {
+        "id": "b",
+        "text": "Ask users which palette looks more professional",
+        "explanation": "That measures preference, not the palette's effect on accuracy."
+      },
+      {
+        "id": "c",
+        "text": "Compare palettes while holding the task, data and other design choices comparable",
+        "explanation": "This isolates the palette contrast sufficiently to test the stated performance claim."
+      },
+      {
+        "id": "d",
+        "text": "Conclude the palette caused the improvement because it was changed deliberately",
+        "explanation": "Deliberately changing several things does not identify which one caused the improvement."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t07-18",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Operationalizing task completion time",
+    "relatedTopics": [],
+    "prompt": "Which definition makes task-completion time reproducible for a study asking users to identify two programs?",
+    "explanation": "Measures need operational definitions established before inspecting results. A consistent timing rule makes comparisons interpretable.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 30",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p18"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Time until the researcher feels the participant understands",
+        "explanation": "This has an undefined and observer-dependent endpoint."
+      },
+      {
+        "id": "b",
+        "text": "The participant's estimate of how fast the chart felt",
+        "explanation": "This is a self-report rather than an elapsed task time."
+      },
+      {
+        "id": "c",
+        "text": "The sum of all timestamps stored by the browser",
+        "explanation": "A sum of timestamps has no task-performance interpretation."
+      },
+      {
+        "id": "d",
+        "text": "Elapsed seconds from displaying the task prompt to submitting the two-program answer",
+        "explanation": "This specifies units and clear start and end events."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t07-19",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Expert inspection versus intended-user evidence",
+    "relatedTopics": [],
+    "prompt": "An expert finds no obvious encoding violations in a prototype. What conclusion is justified?",
+    "explanation": "Match the conclusion to the evidence. Inspection can identify risks, while intended-user studies supply behavioral evidence about actual use.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W8, slide 28",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p16"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "The inspection found no obvious issues under its criteria, but user task performance remains to be tested",
+        "explanation": "Expert reasoning is useful evidence with a limited scope."
+      },
+      {
+        "id": "b",
+        "text": "All intended users will interpret every label correctly",
+        "explanation": "Expert inspection cannot guarantee every user's understanding."
+      },
+      {
+        "id": "c",
+        "text": "The prototype is validated for any decision using the same dataset",
+        "explanation": "Task fit is specific to a problem and audience, not inherited by all possible uses."
+      },
+      {
+        "id": "d",
+        "text": "No further evidence can change the design decision",
+        "explanation": "Later user or field evidence may expose problems missed in inspection."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t07-20",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Exposure-adjusted comparisons",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "Under the same incident definition, what does the table show about incidents per million vehicle-kilometers after the change?",
+    "explanation": "Counts and exposure-adjusted rates can move in opposite directions. This comparison describes recorded rates and does not by itself establish why they changed.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      },
+      {
+        "label": "SI 649 W8, slide 24",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_597"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Road incidents and traffic exposure",
+      "columns": [
+        "Period",
+        "Recorded incidents",
+        "Million vehicle-kilometers"
+      ],
+      "rows": [
+        [
+          "Before",
+          18,
+          6
+        ],
+        [
+          "After",
+          24,
+          12
+        ]
+      ],
+      "note": "Synthetic data. Both periods cover one year and use the same incident and exposure definitions."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "The rate rose by one third because incident counts rose from 18 to 24",
+        "explanation": "That calculation ignores the doubled exposure."
+      },
+      {
+        "id": "b",
+        "text": "The rate fell from 3 to 2, a decrease of about 33.3%",
+        "explanation": "18/6 = 3 and 24/12 = 2 incidents per million vehicle-kilometers; (2-3)/3 = -1/3."
+      },
+      {
+        "id": "c",
+        "text": "The rate fell by 50% because vehicle-kilometers doubled",
+        "explanation": "Doubling the denominator would halve the rate only if the numerator stayed fixed."
+      },
+      {
+        "id": "d",
+        "text": "The rate stayed constant because both columns increased",
+        "explanation": "The numerator and denominator increased by different proportions."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t07-21",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Integrity of a restricted line-chart axis",
+    "relatedTopics": [
+      "t04",
+      "t11"
+    ],
+    "prompt": "An analyst proposes redrawing the displayed trend with a clearly labeled 96-100% vertical range to inspect small month-to-month differences. Which critique of the proposed redraw is most defensible?",
+    "explanation": "Evaluate the mark, scale, labeling and claim together. A restricted range is defensible for close trend inspection when its numerical meaning remains explicit.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 16",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p7"
+      },
+      {
+        "label": "SI 649 W8, slide 18",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W8, slide 19",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p11"
+      }
+    ],
+    "stimulus": {
+      "kind": "lines",
+      "title": "Monthly completion rate",
+      "xLabel": "Months since start (months)",
+      "yLabel": "Completion (%)",
+      "series": [
+        {
+          "name": "Completion",
+          "values": [
+            {
+              "x": 0,
+              "y": 97
+            },
+            {
+              "x": 1,
+              "y": 98
+            },
+            {
+              "x": 2,
+              "y": 99
+            }
+          ]
+        }
+      ],
+      "note": "Synthetic data with comparable monthly cohorts. The prompt describes a proposed redraw on a 96-100% y-axis."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Every line chart must start at zero, whatever the task",
+        "explanation": "A line chart primarily supports position and change comparisons; zero is not an unconditional requirement."
+      },
+      {
+        "id": "b",
+        "text": "The rate approximately doubles because the rise fills much of the panel",
+        "explanation": "The numerical change is small; screen height on a restricted scale is not a ratio of rates."
+      },
+      {
+        "id": "c",
+        "text": "The restricted range can support close comparison, but the display must disclose it and describe the actual 2-point rise",
+        "explanation": "This preserves the intended change task without turning visual span into a claim of a large proportional effect."
+      },
+      {
+        "id": "d",
+        "text": "Removing the percentage unit makes the pattern more objective",
+        "explanation": "Deleting units makes the values harder to interpret."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t07-22",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Evaluating accuracy and time jointly",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "In a preliminary study, Design A has 95% accuracy and a median task time of 24 seconds; Design B has 80% accuracy and a median of 16 seconds. No uncertainty estimates are available. Which statement stays within this evidence?",
+    "explanation": "Several measures can matter at once. A decision needs explicit task priorities and evidence appropriate to the intended claim.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 28",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W8, slide 30",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p18"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "B is universally superior because it is faster",
+        "explanation": "The reported speed advantage comes with lower accuracy and does not establish superiority for every task."
+      },
+      {
+        "id": "b",
+        "text": "A is universally superior because speed never matters",
+        "explanation": "The relative cost of time and errors depends on the intended task."
+      },
+      {
+        "id": "c",
+        "text": "The two designs must be equivalent because their metrics disagree",
+        "explanation": "Disagreeing metrics reveal a tradeoff, not equivalence."
+      },
+      {
+        "id": "d",
+        "text": "The observed results show a speed-accuracy tradeoff; judge it using the task's priorities and collect adequate evidence",
+        "explanation": "This reports the observed differences without claiming universal or statistically established superiority."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t07-23",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Designing an observable evaluation task",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "An advising dashboard claims to make it easier to find programs with low retention. Propose one concrete task, an accuracy rule, a timing rule, and one kind of qualitative observation.",
+    "explanation": "An evaluation task should produce interpretable evidence about the claimed benefit. Preference alone would not test correct identification.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 29",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p17"
+      },
+      {
+        "label": "SI 649 W8, slide 30",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p18"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Ask an advisor to identify the two lowest one-year retention rates in a supplied comparable-cohort dataset. Score accuracy as both correct program names, allowing either answer order. Measure seconds from showing the prompt to answer submission. Record whether the advisor compares counts instead of rates, hesitates at labels, or explains a mistaken denominator. These observations help identify the source of errors.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Defines a concrete task tied to identifying low retention in a comparable dataset.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Defines a checkable accuracy rule using a known correct answer or explicit coding scheme.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Defines a timing measure with units and clear start/end events.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Names a specific qualitative observation and explains what misunderstanding it could reveal.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t07-24",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Diagnosing a failure at the right design level",
+    "relatedTopics": [
+      "t01",
+      "t02"
+    ],
+    "prompt": "A perfectly responsive dashboard ranks programs by retained-student count. Advisors need to know which programs have the lowest retained share. A developer proposes optimizing the rendering code further. Explain the primary mismatch and a better next step.",
+    "explanation": "Nested design checks address different risks. Correct and efficient code can faithfully implement an unsuitable measure.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 9",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_260"
+      },
+      {
+        "label": "SI 649 W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "The primary failure is the data/task abstraction: retained counts combine program size and retention, while advisors need a cohort rate. Faster rendering does not repair the wrong measure. Verify the advisors' decision and define compatible cohorts, then calculate retained/eligible and present rates with denominators. Test whether advisors can identify the lowest rates; keep performance checks for the implementation layer.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies the count-versus-share mismatch as a data/task-abstraction problem.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Explains why faster rendering cannot repair the mismatch.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes confirming the decision and denominator, then checking performance on the relevant rate-comparison task.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t07-25",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Weighted and unweighted rates",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "Compute the overall pass rate across students and the unweighted mean of the class pass rates. Explain which answers 'What proportion of these students passed?' and why the other value differs.",
+    "explanation": "Both summaries can be mathematically valid. Their meanings differ because they weight different units equally.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Pass outcomes",
+      "columns": [
+        "Class",
+        "Passed",
+        "Enrolled"
+      ],
+      "rows": [
+        [
+          "P",
+          9,
+          10
+        ],
+        [
+          "Q",
+          30,
+          50
+        ]
+      ],
+      "note": "Synthetic data. Each student belongs to exactly one of the two classes. Both classes use the same pass definition and follow-up period; all enrolled students have an observed outcome."
+    },
+    "type": "written",
+    "modelAnswer": "Class P has 9/10 = 90%, and Class Q has 30/50 = 60%. Across students, 39/60 = 65% passed. The unweighted mean is (90% + 60%)/2 = 75%, which gives each class equal influence despite different enrollment. The 65% rate answers the student-level question.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Calculates the class rates as 90% and 60%.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Calculates the pooled student rate as 65% using 39/60.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Calculates the unweighted class mean as 75%.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains the student-versus-class unit of weighting and selects 65% for the stated question.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t07-26",
+    "topic": "t07",
+    "difficulty": "intermediate",
+    "concept": "Validating workflow fit",
+    "relatedTopics": [
+      "t01",
+      "t03"
+    ],
+    "prompt": "A chart performs well in a short laboratory ranking task, but a field team seldom opens it because its work starts from individual cases rather than group rankings. Explain what the laboratory result does and does not establish, and propose a suitable next investigation.",
+    "explanation": "Performance evidence is conditional on who was studied and what they did. Field inquiry can expose a problem definition that a successful laboratory task misses.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W8, slide 28",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p16"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "The laboratory result supports performance on the tested ranking task under those conditions. It does not establish that ranking groups fits the field team's actual workflow. Observe intended users handling cases and interview them about decisions and constraints. Use that evidence to revise the task abstraction or entry point, then evaluate realistic case-based tasks.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Limits the laboratory result to the tested task and conditions.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Identifies the possible workflow or user-need mismatch.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes field observation or interviews focused on actual decisions and constraints.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Connects the findings to a revised task or design and a realistic follow-up evaluation.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t07-27",
+    "topic": "t07",
+    "difficulty": "difficult",
+    "concept": "Relative change from a zero baseline",
+    "relatedTopics": [],
+    "prompt": "Recorded failures rise from 0 to 6. A report uses 100 × (new - old) / old for percent change. Which replacement is mathematically and communicatively sound?",
+    "explanation": "When the original value is zero, the stated relative-change formula is undefined. Preserve the starting level and absolute difference instead of inventing a percentage.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 18",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Report an increase of 6 failures and say relative percent change is undefined under that formula",
+        "explanation": "The formula divides by zero; the absolute change remains meaningful."
+      },
+      {
+        "id": "b",
+        "text": "Report a 600% increase because the final count is 6",
+        "explanation": "This silently substitutes one for the actual starting value of zero."
+      },
+      {
+        "id": "c",
+        "text": "Report a 0% increase because division by zero returns zero",
+        "explanation": "Division by zero does not equal zero, and the count did increase."
+      },
+      {
+        "id": "d",
+        "text": "Report a 100% increase because all six failures are new",
+        "explanation": "The fraction of final events that are new is not the stated old-baseline change formula."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t07-28",
+    "topic": "t07",
+    "difficulty": "difficult",
+    "concept": "Filtering changes a percentage's denominator",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A dashboard initially reports 120 unresolved cases among 600 cases. After a category filter, it reports 60 unresolved among 150 displayed cases. The chart labels both states only 'Unresolved: 20%' and 'Unresolved: 40%'. What is the key repair?",
+    "explanation": "Interactive state is part of quantitative context. Changing the represented population can change the rate even when no underlying case changes.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      },
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the 600-case denominator in the filtered view without changing its definition",
+        "explanation": "That would report the filtered cases' contribution to the original total, not the within-subset unresolved share."
+      },
+      {
+        "id": "b",
+        "text": "Show the active subset and denominator so the two percentages cannot be mistaken for the same population",
+        "explanation": "The rate is 20% overall and 40% within a selected subset; the population has changed."
+      },
+      {
+        "id": "c",
+        "text": "Describe the filter as causing unresolved cases to double",
+        "explanation": "The filter changes which cases are represented; it does not create new unresolved cases."
+      },
+      {
+        "id": "d",
+        "text": "Hide the filter controls after selection",
+        "explanation": "This would make the denominator change even harder to detect."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t07-29",
+    "topic": "t07",
+    "difficulty": "difficult",
+    "concept": "Absolute versus relative growth under unequal baselines",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "The team must estimate additional units of demand, assuming each observed request takes equal effort. Which statement correctly interprets the table for that task?",
+    "explanation": "Relative growth and added volume answer different questions. For equal-effort workload, compare the count differences while retaining starting levels for context.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 18",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Request counts in equal-duration periods",
+      "columns": [
+        "Site",
+        "Earlier requests",
+        "Later requests"
+      ],
+      "rows": [
+        [
+          "A",
+          4,
+          8
+        ],
+        [
+          "B",
+          400,
+          440
+        ]
+      ],
+      "note": "Synthetic data. Request definitions and observation periods are comparable."
+    },
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Site A has the larger increase in workload because its growth is 100%",
+        "explanation": "A's larger relative percentage comes from a small baseline and corresponds to only four additional requests."
+      },
+      {
+        "id": "b",
+        "text": "The sites have equal increases because both counts rise",
+        "explanation": "Positive direction does not imply equal magnitude."
+      },
+      {
+        "id": "c",
+        "text": "Site B adds 40 requests versus A's 4, despite B's smaller 10% relative increase",
+        "explanation": "B has the greater added volume, while A has the greater relative growth."
+      },
+      {
+        "id": "d",
+        "text": "Site B's increase is 40%, and Site A's is 4%",
+        "explanation": "Those are the absolute count differences mislabeled as percentages."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t07-30",
+    "topic": "t07",
+    "difficulty": "difficult",
+    "concept": "Limits of a descriptive ranking",
+    "relatedTopics": [],
+    "prompt": "Two programs show retention rates of 76% and 84%, with cohort sizes displayed but no causal study or uncertainty analysis. Which conclusion is supported?",
+    "explanation": "Rates can flag concerns. Explaining causes, assessing uncertainty and forecasting require additional evidence and assumptions.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W8, slide 32",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p21"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "The lower rate proves its advisors caused worse outcomes",
+        "explanation": "A descriptive rate does not identify causal mechanisms."
+      },
+      {
+        "id": "b",
+        "text": "The 8-point gap must be statistically distinguishable because both cohorts have known sizes",
+        "explanation": "Cohort sizes alone are not a reported uncertainty analysis."
+      },
+      {
+        "id": "c",
+        "text": "The lower rate proves that exactly the same gap will recur next year",
+        "explanation": "One observed comparison does not establish future values."
+      },
+      {
+        "id": "d",
+        "text": "The observed gap is 8 percentage points and can motivate investigation",
+        "explanation": "This describes the available evidence without adding causal, inferential or predictive certainty."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t07-31",
+    "topic": "t07",
+    "difficulty": "difficult",
+    "concept": "Useful redundancy and data-ink",
+    "relatedTopics": [
+      "t04",
+      "t05"
+    ],
+    "prompt": "A design team proposes removing direct rate labels because every value is already encoded by bar length. The task requires distinguishing 81% from 82% precisely. Which response best balances simplification and effectiveness?",
+    "explanation": "The task determines which elements earn their space. Direct values can support precise comparisons even when length already conveys approximate magnitude.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 16",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p7"
+      },
+      {
+        "label": "SI 649 W8, slide 26",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p10"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retain readable value labels because they support the precise task; remove unrelated decoration instead",
+        "explanation": "The labels provide useful quantitative detail rather than merely redundant clutter."
+      },
+      {
+        "id": "b",
+        "text": "Remove the labels because any repeated information violates data-ink guidance",
+        "explanation": "Useful context and redundancy can improve interpretation; repetition is not automatically harmful."
+      },
+      {
+        "id": "c",
+        "text": "Replace the bar lengths with decorative textures to recover the saved space",
+        "explanation": "Textures do not directly support the precise numerical comparison."
+      },
+      {
+        "id": "d",
+        "text": "Make the labels intentionally faint so that they cannot influence answers",
+        "explanation": "Reducing legibility obstructs the stated task."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t07-32",
+    "topic": "t07",
+    "difficulty": "difficult",
+    "concept": "A lie factor below one",
+    "relatedTopics": [],
+    "prompt": "A designer measures an illustrated effect as a 25% increase in visible length. The corresponding data increase is 100%. Using graphical relative change divided by data relative change, what is the lie factor and interpretation?",
+    "explanation": "The ratio can identify understatement as well as exaggeration. It describes the selected graphical and data effects, not a universal score of chart quality.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 18",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W8, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_569"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "4, so the illustration exaggerates the relative increase",
+        "explanation": "Four is the inverse ratio, data change divided by graphical change."
+      },
+      {
+        "id": "b",
+        "text": "0.25, so the illustrated relative increase is one quarter of the data increase",
+        "explanation": "25%/100% = 0.25, indicating understatement under this definition."
+      },
+      {
+        "id": "c",
+        "text": "0.75, so the illustration is 75% accurate",
+        "explanation": "A difference of percentages is not the lie-factor ratio, and accuracy is not defined this way."
+      },
+      {
+        "id": "d",
+        "text": "1.25, so the illustration is acceptably proportional",
+        "explanation": "Adding the percentages does not compare the effects; proportional effects would give one."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t07-33",
+    "topic": "t07",
+    "difficulty": "difficult",
+    "concept": "Designing a fair controlled comparison",
+    "relatedTopics": [
+      "t03",
+      "t04"
+    ],
+    "prompt": "A team wants to compare grouped bars with another design for identifying the smallest value in each category. Outline a controlled comparison that can support a claim about task performance. Include participants, conditions, measures and a validity threat.",
+    "explanation": "A controlled study can supply comparative performance evidence when its task, conditions and measures match the claim. It does not automatically establish usefulness in every workflow.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 28",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W8, slide 30",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W8, slide 31",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_781"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Recruit intended users or explain how the sample differs. Give each design comparable data and tasks while holding unrelated features such as label wording consistent. If the same users try both designs, vary their order and use different but comparable task instances to reduce learning. Predefine correctness and task time, and collect explanations of errors. A limitation is that a brief artificial task may not represent real work; field validation would test that.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Uses intended users or explicitly addresses the sample's relevance.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Makes tasks and data comparable and addresses order/practice or group-comparability confounds.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Defines interpretable performance measures, including accuracy and timing, before results.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "States a concrete remaining validity threat and how it limits the claim.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t07-34",
+    "topic": "t07",
+    "difficulty": "difficult",
+    "concept": "Association, visual comparison and causal explanation",
+    "relatedTopics": [
+      "t13"
+    ],
+    "prompt": "A retention chart shows one program's observed rate below the others. A draft caption says, 'Its advising policy caused the lower retention, so replace the policy immediately.' Write a defensible replacement and identify two kinds of additional evidence needed before adopting the causal recommendation.",
+    "explanation": "A design can faithfully show a descriptive difference while a caption overstates what the evidence supports. Evaluation and integrity include reviewing the inference, not just the marks.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W8, slide 32",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p21"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "A defensible caption is: 'This program has the lowest displayed retention rate, which warrants checking the comparison and investigating further.' The prompt does not establish a particular follow-up period or comparable cohorts: check those definitions, missing outcomes and how retention was measured. Then investigate alternative explanations and evidence about the policy, such as timing, baseline differences and a suitable comparison design. The chart alone does not isolate the policy's effect or establish that replacing it improves outcomes.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Replaces the causal caption with an accurate descriptive comparison or conditional investigation claim.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Identifies a specific data-definition, comparability or missingness check.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Identifies evidence about alternative explanations or a defensible comparison design for the policy effect.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explicitly separates a low observed rate from proof of cause and from proof that the proposed intervention will help.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t07-35",
+    "topic": "t07",
+    "difficulty": "difficult",
+    "concept": "Reconciling evaluation methods",
+    "relatedTopics": [
+      "t01",
+      "t02"
+    ],
+    "prompt": "Experts report that a redesigned dashboard has clearer labels. A task test finds repeated errors about the rate denominator, and field interviews show users need to compare a different cohort. Explain how to act on all three findings without treating one method as a universal verdict.",
+    "explanation": "Higher-level mismatches can coexist with lower-level improvements. Match each finding to the design decision it informs.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 9",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_260"
+      },
+      {
+        "label": "SI 649 W8, slide 10",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W8, slide 28",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p16"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Preserve the clearer labels as a useful improvement. Investigate the field evidence first to confirm the actual comparison and define the appropriate cohort; correct the measure or task if needed. Use the denominator errors to revise explanations and labels for that measure, then retest with intended users on realistic tasks. Expert inspection, task testing and field inquiry examine different risks, so their findings need not conflict.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Acknowledges the expert finding as scoped evidence about labels rather than complete validation.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Prioritizes verifying the real cohort/task mismatch before polishing the encoding.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Uses observed denominator errors to propose a concrete design or explanation change.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes a relevant follow-up user task and explains why the methods provide complementary evidence.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t07-36",
+    "topic": "t07",
+    "difficulty": "difficult",
+    "concept": "Cross-period comparability after normalization",
+    "relatedTopics": [
+      "t06",
+      "t08",
+      "t11"
+    ],
+    "prompt": "The heatmap contains per-column normalized values. Earlier rates were normalized using a raw domain of 0-100 requests per 1,000 eligible residents; later rates used 100-200 requests per 1,000 eligible residents. Both columns use z = (x - minimum)/(maximum - minimum). Does Harbor's equal shading establish an unchanged raw rate? Recover its two raw rates and their change, then propose a clearer design for comparing periods.",
+    "explanation": "A shared color mapping for normalized numbers does not restore raw comparability after separate transformations. The transformations must be part of the interpretation.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 19",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p11"
+      },
+      {
+        "label": "SI 649 W9, slide 29",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "Normalized request rates",
+      "columns": [
+        "Earlier",
+        "Later"
+      ],
+      "rowLabels": [
+        "Harbor",
+        "Hill"
+      ],
+      "values": [
+        [
+          0.8,
+          0.8
+        ],
+        [
+          0.2,
+          0.4
+        ]
+      ],
+      "legendLabel": "Per-column normalized rate",
+      "note": "Synthetic data. Each period covers one year and uses the same request and resident-eligibility definitions. The prompt specifies the two raw normalization domains."
+    },
+    "type": "written",
+    "modelAnswer": "No. Harbor's earlier rate is 0 + 0.8 × 100 = 80 requests per 1,000 eligible residents; its later rate is 100 + 0.8 × 100 = 180 requests per 1,000 eligible residents. The normalized values are equal but the raw rate rises by 100 requests per 1,000 eligible residents. Use a shared raw-value color domain, or an explicitly labeled change view, with comparable denominator and time definitions. Retain the exact raw values for precise reading.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains why equal normalized values need not mean equal raw values across different domains.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Recovers the earlier value as 80 and later value as 180 requests per 1,000 eligible residents.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "States the raw increase as 100 requests per 1,000 eligible residents.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes a shared raw-value scale or clearly defined change view with units and denominator context.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t07-37",
+    "topic": "t07",
+    "difficulty": "challenge",
+    "concept": "Channel-specific graphical effect",
+    "relatedTopics": [
+      "t04",
+      "t05"
+    ],
+    "prompt": "A hypothetical infographic shows output increasing from 8 to 27 units using two solid circular marks whose radii are 2 cm and 3 cm. For this audit, explicitly define graphical effect as relative change in circle AREA, not radius. What is the lie factor?",
+    "explanation": "The chosen visual quantity matters. With area defined as the effect, the factor is (5/4)/(19/8) = 10/19. Using radius would answer a different audit question.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 18",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p8"
+      },
+      {
+        "label": "SI 649 W8, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_569"
+      },
+      {
+        "label": "SI 649 W9, slide 12",
+        "url": "https://docs.google.com/presentation/d/1ebnbwEoGXaPclfbM003MedLdl6BLCNTL2hNP8FqnuRI/edit#slide=id.p7"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "3.375, because 27/8 is the ratio of output levels",
+        "explanation": "The output-level ratio is neither the graphical relative change nor their quotient."
+      },
+      {
+        "id": "b",
+        "text": "0.211, because the radius rises 50% while output rises 237.5%",
+        "explanation": "That uses radius, contrary to the stipulated area-based graphical effect."
+      },
+      {
+        "id": "c",
+        "text": "About 0.526, because area rises 125% while output rises 237.5%",
+        "explanation": "Circle areas are proportional to 4 and 9; (9-4)/4 divided by (27-8)/8 = 10/19, about 0.526."
+      },
+      {
+        "id": "d",
+        "text": "1, because both radii and output increase",
+        "explanation": "Matching direction is insufficient; proportional changes must also match."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t07-38",
+    "topic": "t07",
+    "difficulty": "challenge",
+    "concept": "Recovering a pooled rate from incomplete summaries",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "A report lists three department retention percentages, rounded to whole percentages, but provides no cohort sizes or retained counts. A reviewer needs the exact proportion retained across all students. Which conclusion is justified?",
+    "explanation": "Two distinct information losses matter: absent cohort weights and rounded percentages. Original compatible counts support an exact pooled calculation.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 2",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      }
+    ],
+    "type": "mcq",
+    "options": [
+      {
+        "id": "a",
+        "text": "The unweighted mean of the displayed rates is necessarily the exact pooled rate",
+        "explanation": "Equal weighting assumes equal denominators, and rounding can still prevent exact recovery."
+      },
+      {
+        "id": "b",
+        "text": "Weighting the displayed percentages by their rank reconstructs the pooled rate",
+        "explanation": "Rank is unrelated to cohort size and cannot supply the missing denominators."
+      },
+      {
+        "id": "c",
+        "text": "The largest displayed rate is the pooled rate because it represents the best outcome",
+        "explanation": "The pooled proportion combines all cohorts and is not generally the maximum."
+      },
+      {
+        "id": "d",
+        "text": "The exact pooled rate is not recoverable; obtain compatible numerator and denominator counts",
+        "explanation": "The missing sizes determine weights, and rounded rates may have lost additional information."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t07-39",
+    "topic": "t07",
+    "difficulty": "challenge",
+    "concept": "Composition changes and aggregate trends",
+    "relatedTopics": [
+      "t02",
+      "t08",
+      "t11"
+    ],
+    "prompt": "Compute each pathway's success rate in each year, the pooled rate for each year, and the pooled percentage-point change. The report claims that the pooled decline proves both pathways worsened. Evaluate that claim and explain how to display the result honestly.",
+    "explanation": "A pooled rate weights groups by their sizes. Changing those weights can reverse an aggregate trend even when every group's rate moves the other way.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      },
+      {
+        "label": "SI 649 W8, slide 32",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p21"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Success by pathway and year",
+      "columns": [
+        "Year",
+        "Pathway",
+        "Successful",
+        "Eligible"
+      ],
+      "rows": [
+        [
+          "Year 1",
+          "A",
+          90,
+          100
+        ],
+        [
+          "Year 1",
+          "B",
+          10,
+          20
+        ],
+        [
+          "Year 2",
+          "A",
+          19,
+          20
+        ],
+        [
+          "Year 2",
+          "B",
+          60,
+          100
+        ]
+      ],
+      "note": "Synthetic data. Each eligible student belongs to exactly one pathway within each year. Pathway definitions, eligibility and follow-up are comparable across years."
+    },
+    "type": "written",
+    "modelAnswer": "Pathway A rises from 90/100 = 90% to 19/20 = 95%. Pathway B rises from 10/20 = 50% to 60/100 = 60%. Yet the pooled rate falls from 100/120 = 83.33% to 79/120 = 65.83%, a 17.5-percentage-point decline. More of Year 2's students are in the lower-rate pathway, so the changing mixture can reverse the pooled direction. Show subgroup rates and cohort sizes beside the aggregate, with consistent definitions and scales. Neither summary proves a causal improvement or deterioration.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes A's 90% to 95% and B's 50% to 60% improvements.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Computes pooled rates of approximately 83.33% and 65.83% and the 17.5-point decline.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains the shift toward the lower-rate pathway and rejects the claim that both pathways worsened.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes showing aggregate and subgroup rates with cohort sizes and limits causal interpretation.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t07-40",
+    "topic": "t07",
+    "difficulty": "challenge",
+    "concept": "Auditing task fit before interpreting a study win",
+    "relatedTopics": [
+      "t01",
+      "t03"
+    ],
+    "prompt": "A director needs to identify the two programs with the lowest retention rates. Design A displays counts; Design B displays rates and cohort sizes. In a study, A's users answer 'Which program retains the most students?' while B's users answer 'Which has the lowest retention rate?' A has faster median responses, so the team declares A the better design for the director. Diagnose the claim and design the next comparison.",
+    "explanation": "A performance comparison is meaningful only when its conditions address the intended claim. Task validation comes before treating a faster result as evidence of a better solution.",
+    "sources": [
+      {
+        "label": "SI 649 W8, slide 9",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_260"
+      },
+      {
+        "label": "SI 649 W8, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p9"
+      },
+      {
+        "label": "SI 649 W8, slide 28",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p16"
+      },
+      {
+        "label": "SI 649 W8, slide 30",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p18"
+      },
+      {
+        "label": "SI 649 W8, slide 31",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_781"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "The study compares different tasks, and A's count task does not match the director's rate-comparison need. Faster responses on that task cannot establish superiority for the intended decision. First ensure both candidates expose compatible rates and denominators, then have intended users identify the same kind of two-lowest-rate target on comparable datasets. Predefine correctness, timing and interpretation checks; counterbalance order if users see both versions. Report the result as evidence for that task and sample, with workflow limitations.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies both the different task demands and A's mismatch with the director's decision.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains why the observed speed comparison does not establish superiority for the intended task.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes comparable rate-based tasks/data and an order or participant-comparability control.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Specifies accuracy and timing/interpretation evidence and scopes the conclusion to the tested conditions.",
+        "weight": 1
+      }
+    ]
+  }
+]

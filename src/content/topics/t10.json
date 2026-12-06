@@ -1,0 +1,2459 @@
+[
+  {
+    "id": "t10-01",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Single-parent rooted trees",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "Which condition must hold in a rooted tree representing a single-parent hierarchy?",
+    "explanation": "A rooted tree expresses one-parent containment or ancestry. The root has no parent; internal nodes may have different numbers of children, and leaves may occur at different depths.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 5",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p5"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Every node must have exactly two children.",
+        "explanation": "Binary branching is one possible tree structure, not a requirement for rooted trees."
+      },
+      {
+        "id": "b",
+        "text": "Every non-root node has exactly one parent, and there are no cycles.",
+        "explanation": "These constraints permit a unique ancestry chain back to the root."
+      },
+      {
+        "id": "c",
+        "text": "Every pair of nodes must have a direct edge.",
+        "explanation": "A tree represents parent-child relations without requiring all-to-all connections."
+      },
+      {
+        "id": "d",
+        "text": "Every leaf must be at the same depth.",
+        "explanation": "A hierarchy may have branches of different depths."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t10-02",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Depth and ancestry",
+    "relatedTopics": [],
+    "prompt": "Treat arrows in this diagram as parent-to-child links and set the depth of Root to 0. What is the depth of Item?",
+    "explanation": "Depth requires a stated convention. Under the edge-count convention, each parent-to-child step increases depth by one.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 5",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p5"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Synthetic catalog hierarchy",
+      "nodes": [
+        {
+          "id": "r",
+          "label": "Root",
+          "x": 50,
+          "y": 10
+        },
+        {
+          "id": "s",
+          "label": "Section",
+          "x": 35,
+          "y": 35
+        },
+        {
+          "id": "o",
+          "label": "Other",
+          "x": 80,
+          "y": 35
+        },
+        {
+          "id": "h",
+          "label": "Shelf",
+          "x": 35,
+          "y": 60
+        },
+        {
+          "id": "i",
+          "label": "Item",
+          "x": 35,
+          "y": 85
+        }
+      ],
+      "edges": [
+        {
+          "from": "r",
+          "to": "s"
+        },
+        {
+          "from": "r",
+          "to": "o"
+        },
+        {
+          "from": "s",
+          "to": "h"
+        },
+        {
+          "from": "h",
+          "to": "i"
+        }
+      ],
+      "directed": true,
+      "note": "Synthetic hierarchy. Arrows indicate parent-to-child relationships."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "2.",
+        "explanation": "This omits one edge in the root-to-item chain."
+      },
+      {
+        "id": "b",
+        "text": "4.",
+        "explanation": "Four nodes occur on the chain, but depth here counts edges with the root at 0."
+      },
+      {
+        "id": "c",
+        "text": "1.",
+        "explanation": "Item has one immediate parent, but depth counts the entire path from the root."
+      },
+      {
+        "id": "d",
+        "text": "3.",
+        "explanation": "The ancestry chain Root → Section → Shelf → Item contains three edges."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t10-03",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Treemap encodings",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "A treemap uses nested rectangles for a folder hierarchy, rectangle area for file bytes, and color for file type. What does a larger leaf rectangle indicate under these encodings?",
+    "explanation": "Read the stated mapping of each channel. Treemaps combine hierarchical containment with a magnitude encoding, and those meanings should not be interchanged.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 8",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.h6045ae6c6da71e30_0_62"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A file with more bytes.",
+        "explanation": "The stated area mapping encodes the quantitative size of a file."
+      },
+      {
+        "id": "b",
+        "text": "A file deeper in the folder hierarchy.",
+        "explanation": "Depth is expressed by nesting, not necessarily by a larger area."
+      },
+      {
+        "id": "c",
+        "text": "A file with more parent folders.",
+        "explanation": "A rooted single-parent hierarchy gives each non-root node one immediate parent."
+      },
+      {
+        "id": "d",
+        "text": "A file type with a stronger semantic relationship to the root.",
+        "explanation": "Color identifies file type; no strength-of-relationship encoding is specified."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t10-04",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Hierarchy view selected by task",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "An auditor's primary task is tracing the successive managers between a named employee and the head of a large organization. Which view is the strongest starting point?",
+    "explanation": "Data structure narrows the possible representations, but the task determines which relationships should be made easy to inspect.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 6",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p6"
+      },
+      {
+        "label": "SI 649 W11, slide 10",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p9"
+      },
+      {
+        "label": "SI 649 W11, slide 55",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p38"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "An unlabeled treemap optimized only for department budget area.",
+        "explanation": "That emphasizes magnitude and does not make the successive reporting links explicit."
+      },
+      {
+        "id": "b",
+        "text": "A bar chart of total employees per department.",
+        "explanation": "Counts do not encode the employee's ancestry chain."
+      },
+      {
+        "id": "c",
+        "text": "A node-link tree with search and visible parent-child paths.",
+        "explanation": "Explicit links support tracing a chain of ancestors, while search helps locate the employee."
+      },
+      {
+        "id": "d",
+        "text": "A scatterplot of salary against tenure without reporting links.",
+        "explanation": "The measured attributes do not reveal parent-child relationships."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t10-05",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Icicle depth bands",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "In an icicle plot, each successive horizontal band represents another hierarchy depth and partition width represents an additive amount. What can moving one band deeper reveal?",
+    "explanation": "An icicle organizes nested structure into bands. The layout's depth dimension and its quantitative span dimension have different roles.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 9",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p8"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The next chronological time interval, regardless of the data.",
+        "explanation": "Depth is not time unless the chart explicitly defines that mapping."
+      },
+      {
+        "id": "b",
+        "text": "A greater measured amount for every category in that band.",
+        "explanation": "Depth does not imply magnitude; width carries the amount here."
+      },
+      {
+        "id": "c",
+        "text": "A geographic region farther south.",
+        "explanation": "Screen orientation does not make a hierarchy geographic."
+      },
+      {
+        "id": "d",
+        "text": "A partition of a parent into its child categories.",
+        "explanation": "Depth bands reveal successive levels of nested structure."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t10-06",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Network layout is not measured distance",
+    "relatedTopics": [
+      "t12"
+    ],
+    "prompt": "The diagram is a layout of direct collaborations. No coordinates were derived from geography or a measured similarity. What does the short screen distance between A and B establish?",
+    "explanation": "Network positions often organize relationships for readability. Nearby marks need not encode geographic proximity, strength, or quantitative similarity.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 3",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p3"
+      },
+      {
+        "label": "SI 649 W11, slide 12",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p11"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Synthetic collaboration layout",
+      "nodes": [
+        {
+          "id": "A",
+          "label": "A",
+          "x": 15,
+          "y": 25
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "x": 30,
+          "y": 25
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "x": 80,
+          "y": 70
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "x": 30,
+          "y": 80
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "C"
+        },
+        {
+          "from": "B",
+          "to": "D"
+        },
+        {
+          "from": "C",
+          "to": "D"
+        }
+      ],
+      "directed": false,
+      "note": "Synthetic network. Edges represent direct collaborations; coordinates are arbitrary layout positions."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "They work in offices closer together than A and C.",
+        "explanation": "Geographic distance is not encoded."
+      },
+      {
+        "id": "b",
+        "text": "Only that the layout places them near each other; an edge must be checked for a direct collaboration.",
+        "explanation": "Uncalibrated position does not establish a measured relationship."
+      },
+      {
+        "id": "c",
+        "text": "Their collaboration is stronger than any longer edge.",
+        "explanation": "No edge weight or calibrated distance scale is supplied."
+      },
+      {
+        "id": "d",
+        "text": "They have identical collaborators.",
+        "explanation": "Neighborhood equality must be checked from connections, not proximity."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t10-07",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Direction and weight are different attributes",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "A data record states 'warehouse A sends goods to warehouse B; weekly volume = 30 tonnes.' How should this relationship be modeled?",
+    "explanation": "Nodes represent entities and edges represent relationships. Direction and weight answer different questions and must be grounded in the recorded edge meaning.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 11",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p10"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "An undirected edge with node A's geographic position set to 30.",
+        "explanation": "This loses direction and assigns the volume to an unrelated positional attribute."
+      },
+      {
+        "id": "b",
+        "text": "Two equal directed edges A → B and B → A.",
+        "explanation": "The record supplies no evidence of reverse shipments."
+      },
+      {
+        "id": "c",
+        "text": "A directed edge A → B with an edge attribute of 30 tonnes per week.",
+        "explanation": "The edge's orientation describes who sends to whom; its weight describes shipment volume."
+      },
+      {
+        "id": "d",
+        "text": "A node attribute of 30 on every warehouse.",
+        "explanation": "The volume belongs to a particular relationship, not every entity."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t10-08",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Symmetry of undirected adjacency matrices",
+    "relatedTopics": [],
+    "prompt": "A simple undirected graph has no self-loops. Its binary adjacency matrix uses the same node order on rows and columns. Which property should hold?",
+    "explanation": "An undirected connection from A to B is the same relation as B to A. With matched ordering this produces mirrored cell values; the no-self-loop assumption sets the diagonal to zero.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 13",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p12"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The matrix is symmetric across the diagonal, and its diagonal is zero.",
+        "explanation": "Each undirected connection appears in both endpoint orders; no node connects to itself."
+      },
+      {
+        "id": "b",
+        "text": "Only cells above the diagonal can be 1 in the full matrix.",
+        "explanation": "A triangular display can suppress duplicates, but a full adjacency matrix contains both entries."
+      },
+      {
+        "id": "c",
+        "text": "Every row has the same number of 1s.",
+        "explanation": "Different nodes may have different numbers of neighbors."
+      },
+      {
+        "id": "d",
+        "text": "The diagonal must be 1 because each node exists.",
+        "explanation": "The matrix encodes connections, not node existence."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t10-09",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Directed path tracing",
+    "relatedTopics": [],
+    "prompt": "Following arrow directions, what is the minimum number of edges needed to travel from S to T?",
+    "explanation": "Path tracing must respect the meaning and direction of each edge. Layout distance is irrelevant to the number of links.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 11",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W11, slide 16",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p15"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Synthetic one-way service links",
+      "nodes": [
+        {
+          "id": "S",
+          "label": "S",
+          "x": 10,
+          "y": 50
+        },
+        {
+          "id": "A",
+          "label": "A",
+          "x": 35,
+          "y": 20
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "x": 65,
+          "y": 20
+        },
+        {
+          "id": "T",
+          "label": "T",
+          "x": 90,
+          "y": 50
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "x": 50,
+          "y": 80
+        }
+      ],
+      "edges": [
+        {
+          "from": "S",
+          "to": "A"
+        },
+        {
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "from": "B",
+          "to": "T"
+        },
+        {
+          "from": "S",
+          "to": "C"
+        },
+        {
+          "from": "T",
+          "to": "C"
+        }
+      ],
+      "directed": true,
+      "note": "Synthetic graph. Each arrow is a traversable one-way link; every link counts as one hop."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "3, using S → A → B → T.",
+        "explanation": "This is a valid three-edge route; no two-edge directed route from S reaches T."
+      },
+      {
+        "id": "b",
+        "text": "2, using S → C → T.",
+        "explanation": "The edge between C and T points from T to C, so it cannot be traversed C to T."
+      },
+      {
+        "id": "c",
+        "text": "1, because S and T are both in the same diagram.",
+        "explanation": "Sharing a diagram does not create a direct edge."
+      },
+      {
+        "id": "d",
+        "text": "No directed route exists.",
+        "explanation": "S → A → B → T is a directed route."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t10-10",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Comparing neighbor sets in a matrix",
+    "relatedTopics": [],
+    "prompt": "A value of 1 means an undirected direct connection. Exclude the queried nodes themselves when naming neighbors. Which node is a direct neighbor of both A and B?",
+    "explanation": "Aligned rows expose neighbor-set intersections. A shared neighbor corresponds to a column with a connection in both queried rows.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 13",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W11, slide 14",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p13"
+      }
+    ],
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "Synthetic undirected adjacency matrix",
+      "columns": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rowLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "values": [
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "legendLabel": "Direct connection (1 = present, 0 = absent)",
+      "note": "Synthetic graph. Row and column orders match; self-loops are absent."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "D only.",
+        "explanation": "D connects to B but not A."
+      },
+      {
+        "id": "b",
+        "text": "C and D.",
+        "explanation": "A-D is 0, so D is not shared."
+      },
+      {
+        "id": "c",
+        "text": "C only.",
+        "explanation": "Column C has value 1 in both the A and B rows; the other columns do not."
+      },
+      {
+        "id": "d",
+        "text": "A and B.",
+        "explanation": "A and B connect to one another, but neither is its own neighbor in this graph."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t10-11",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Multiple parents require a modeling choice",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "A product belongs to both 'Outdoor' and 'Emergency' categories. A diagram keeps one product node and draws a parent link from each category to it. Is this a simple rooted single-parent tree?",
+    "explanation": "A general hierarchy need not be a simple rooted tree. Converting multiple membership to a tree requires a declared rule, such as duplicated references or one chosen primary category.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 5",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p5"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Yes, because every node is drawn as a circle.",
+        "explanation": "Mark shape does not determine graph structure."
+      },
+      {
+        "id": "b",
+        "text": "Yes, provided the product has no children.",
+        "explanation": "A leaf can still violate the one-parent constraint."
+      },
+      {
+        "id": "c",
+        "text": "No, because a tree is forbidden from having more than two branches.",
+        "explanation": "Trees may have many branches; the issue is multiple parents for one node."
+      },
+      {
+        "id": "d",
+        "text": "No; the product has two parents, so the representation requires a more general model or an explicit duplication choice.",
+        "explanation": "Multiple parentage violates the single-parent tree constraint."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t10-12",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Avoiding double-counted hierarchy totals",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "Each internal total is the sum of its disjoint leaf descendants. What is the total number of files in this hierarchy?",
+    "explanation": "Parent totals and descendant totals describe overlapping sets. Use one complete, non-overlapping level or the leaf records to compute the overall total.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 5",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p5"
+      },
+      {
+        "label": "SI 649 W11, slide 8",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.h6045ae6c6da71e30_0_62"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Synthetic file hierarchy",
+      "columns": [
+        "Node",
+        "Parent",
+        "Files in subtree"
+      ],
+      "rows": [
+        [
+          "Root",
+          "None",
+          90
+        ],
+        [
+          "Archive",
+          "Root",
+          60
+        ],
+        [
+          "Current",
+          "Root",
+          30
+        ],
+        [
+          "Old",
+          "Archive",
+          20
+        ],
+        [
+          "Recent",
+          "Archive",
+          40
+        ]
+      ],
+      "note": "Synthetic hierarchy. Current, Old, and Recent are leaves; their file sets are disjoint."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "240.",
+        "explanation": "Summing every displayed row counts root, branches, and leaves repeatedly."
+      },
+      {
+        "id": "b",
+        "text": "90.",
+        "explanation": "The root already summarizes the leaves; 20 + 40 + 30 also gives 90."
+      },
+      {
+        "id": "c",
+        "text": "150.",
+        "explanation": "Adding the Archive parent total to the root duplicates those 60 files."
+      },
+      {
+        "id": "d",
+        "text": "60.",
+        "explanation": "This is the Archive subtotal and omits the 30 files in Current."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t10-13",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Hierarchy drill-down with context",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A treemap replaces the whole organization with one selected department's contents. The department now fills the view. Which addition most directly preserves hierarchical orientation?",
+    "explanation": "Drill-down gives detail but changes the current scope. A breadcrumb or overview preserves the relationship between the focused subtree and the larger hierarchy.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 7",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p7"
+      },
+      {
+        "label": "SI 649 W11, slide 10",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p9"
+      },
+      {
+        "label": "SI 649 W10, slide 13",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p12"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A new random color for every file each time the view changes.",
+        "explanation": "Changing identity cues does not reveal ancestry."
+      },
+      {
+        "id": "b",
+        "text": "A label saying only '100%' with no reference set.",
+        "explanation": "The percentage omits which parent now defines the whole."
+      },
+      {
+        "id": "c",
+        "text": "A breadcrumb naming the selected department's ancestors and a route back to the overview.",
+        "explanation": "It communicates the current containment path and supports recovery."
+      },
+      {
+        "id": "d",
+        "text": "Removing all parent labels to maximize the apparent area of leaves.",
+        "explanation": "This sacrifices the context needed to interpret drill-down."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t10-14",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Sunburst area versus angular span",
+    "relatedTopics": [
+      "t05",
+      "t04"
+    ],
+    "prompt": "A sunburst uses equal-width rings for hierarchy depth and angular span for magnitude. Two sectors at different depths have the same angular span. The outer sector has greater filled area. What follows?",
+    "explanation": "In radial hierarchy views, depth changes geometry. Compare the intended quantitative channel rather than treating all filled areas across rings as directly comparable magnitudes.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 9",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p8"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Equal angular spans encode equal magnitudes under this stated scale; the area difference can result from the radii.",
+        "explanation": "An outer annular sector covers more area for the same angle and ring thickness."
+      },
+      {
+        "id": "b",
+        "text": "The outer sector must encode a greater magnitude because it covers more pixels.",
+        "explanation": "The specified value channel is angular span, not cross-depth filled area."
+      },
+      {
+        "id": "c",
+        "text": "The outer sector must have more direct children.",
+        "explanation": "Ring position and area do not establish child count."
+      },
+      {
+        "id": "d",
+        "text": "The outer sector represents a later date.",
+        "explanation": "The rings encode depth, not time."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t10-15",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Dense graphs and task-specific representation",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "A dense communication network has many edge crossings. Analysts mostly check whether named pairs communicate and compare two people's contact sets. Which redesign best fits those tasks?",
+    "explanation": "A matrix can improve dense-graph connection lookup, although tiny cells and ordering remain constraints. The choice should follow the task rather than a rule that one representation is always superior.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 13",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W11, slide 14",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p13"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A node-link graph with more curved edges but unchanged density.",
+        "explanation": "Curvature alone does not remove the lookup ambiguity caused by many overlapping links."
+      },
+      {
+        "id": "b",
+        "text": "An adjacency matrix with readable labels and a useful ordering.",
+        "explanation": "Cells avoid crossings and aligned rows support connection and neighborhood comparison."
+      },
+      {
+        "id": "c",
+        "text": "A treemap sized by message count that omits connections.",
+        "explanation": "A treemap cannot answer pairwise connectivity if edges are discarded."
+      },
+      {
+        "id": "d",
+        "text": "A geographic map even though location is irrelevant to the task.",
+        "explanation": "Giving position to geography need not improve contact-set comparison."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t10-16",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Tracing paths through adjacency cells",
+    "relatedTopics": [],
+    "prompt": "Rows are sources and columns are destinations. Which is a valid directed path from A to D using the displayed matrix?",
+    "explanation": "A matrix represents the same relationships as a node-link graph, but a multistep path requires repeated cell lookups while preserving direction.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 13",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W11, slide 14",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p13"
+      },
+      {
+        "label": "SI 649 W11, slide 11",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p10"
+      }
+    ],
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "Synthetic directed adjacency matrix",
+      "columns": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "rowLabels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "values": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "legendLabel": "Directed link (1 = present, 0 = absent)",
+      "note": "Synthetic graph. Read each cell as a connection from its row node to its column node."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "A → B → D.",
+        "explanation": "The A-B cell is 0, so the first step is absent."
+      },
+      {
+        "id": "b",
+        "text": "A → C → D.",
+        "explanation": "The C-D cell is 0, so the proposed path cannot take its second step."
+      },
+      {
+        "id": "c",
+        "text": "A → D directly.",
+        "explanation": "The A-D cell is 0, so no direct connection from A to D is represented."
+      },
+      {
+        "id": "d",
+        "text": "A → C → B → D.",
+        "explanation": "The cells A-C, C-B, and B-D each equal 1."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t10-17",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Edge bundling and inspectable evidence",
+    "relatedTopics": [],
+    "prompt": "A bundled network clearly shows that many links pass between two departments, but individual strands cannot be followed reliably to their endpoint employees. What is the defensible assessment?",
+    "explanation": "Visual simplification changes what can be inspected. Apparent clarity at the group level does not guarantee precise endpoint tracing.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 15",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p14"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Every employee in one department must connect to every employee in the other.",
+        "explanation": "A visible bundle does not establish all possible individual connections."
+      },
+      {
+        "id": "b",
+        "text": "Bundling proves that the links are directional.",
+        "explanation": "Direction needs an explicit encoding or definition."
+      },
+      {
+        "id": "c",
+        "text": "The graph must have fewer edges because fewer curves are distinguishable.",
+        "explanation": "The display may bundle the same underlying edges without deleting them."
+      },
+      {
+        "id": "d",
+        "text": "Bundling helps reveal group-level structure but needs an unbundled or lookup view for exact endpoints.",
+        "explanation": "The simplification improves one task while making another harder."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t10-18",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Collapsed branches are not absent data",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "An organizational tree shows a collapsed Research node. A user concludes that Research has no employees because no employee nodes are visible beneath it. What should the interface communicate?",
+    "explanation": "Expand/collapse helps with depth and fan-out but requires context. Users need a clear distinction between a leaf and an internal node whose branch is hidden.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 6",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p6"
+      },
+      {
+        "label": "SI 649 W10, slide 21",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p20"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "All hidden employees have been deleted from the organization.",
+        "explanation": "Collapse is a display operation, not evidence of deletion."
+      },
+      {
+        "id": "b",
+        "text": "The branch is collapsed, its descendants remain in the data, and it can be expanded.",
+        "explanation": "This distinguishes hidden structure from actual absence."
+      },
+      {
+        "id": "c",
+        "text": "Research must be a leaf because no child marks are currently drawn.",
+        "explanation": "A collapsed internal node can hide descendants."
+      },
+      {
+        "id": "d",
+        "text": "The absence of visible employees proves the headcount is zero.",
+        "explanation": "Display visibility alone does not determine the underlying count."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t10-19",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Connected components and isolated nodes",
+    "relatedTopics": [],
+    "prompt": "Ignoring screen proximity, how many connected components does this undirected graph contain? Every node and edge in the dataset is shown.",
+    "explanation": "A component consists of nodes connected by paths. An isolated node forms a single-node component, and layout position does not supply missing connections.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 11",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W11, slide 12",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p11"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Synthetic full undirected network",
+      "nodes": [
+        {
+          "id": "A",
+          "label": "A",
+          "x": 10,
+          "y": 20
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "x": 35,
+          "y": 20
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "x": 35,
+          "y": 55
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "x": 70,
+          "y": 25
+        },
+        {
+          "id": "E",
+          "label": "E",
+          "x": 85,
+          "y": 60
+        },
+        {
+          "id": "F",
+          "label": "F",
+          "x": 55,
+          "y": 85
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "from": "B",
+          "to": "C"
+        },
+        {
+          "from": "D",
+          "to": "E"
+        }
+      ],
+      "directed": false,
+      "note": "Synthetic undirected network. All nodes and edges in the dataset are shown."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "3.",
+        "explanation": "A-B-C form one component, D-E form another, and isolated F is a component by itself."
+      },
+      {
+        "id": "b",
+        "text": "2.",
+        "explanation": "This overlooks isolated F, which still belongs to the graph."
+      },
+      {
+        "id": "c",
+        "text": "4.",
+        "explanation": "A, B, and C are connected through paths and belong to one component."
+      },
+      {
+        "id": "d",
+        "text": "1.",
+        "explanation": "Nearby placement does not connect separate groups without edges."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t10-20",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Matrix ordering changes visibility, not topology",
+    "relatedTopics": [
+      "t04"
+    ],
+    "prompt": "A binary adjacency matrix is reordered by group, applying the same permutation to rows and columns. Blocks of connections become easier to see. Which statement is correct?",
+    "explanation": "Matrix ordering matters because it can reveal neighborhoods or blocks. The topology remains the same when the labels and cells are permuted consistently.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 13",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p12"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The reordering necessarily creates new within-group edges.",
+        "explanation": "A permutation does not change the recorded adjacency values."
+      },
+      {
+        "id": "b",
+        "text": "Shorter screen distance between two cells proves a shorter path between their nodes.",
+        "explanation": "Matrix cell proximity is not graph path length."
+      },
+      {
+        "id": "c",
+        "text": "The represented graph is unchanged, but the arrangement supports different visual comparisons.",
+        "explanation": "Reordering labels and their associated cells preserves connections while changing pattern visibility."
+      },
+      {
+        "id": "d",
+        "text": "The graph becomes a hierarchy because groups are adjacent.",
+        "explanation": "Grouping an ordering does not impose single-parent structure."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t10-21",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Changing reference totals in treemap drill-down",
+    "relatedTopics": [
+      "t07",
+      "t09"
+    ],
+    "prompt": "A file occupies 10% of a whole-drive treemap. Its folder contains 25% of the drive's bytes. After drilling into that folder, the file occupies 40% of the focused treemap. Which conclusion is warranted?",
+    "explanation": "A treemap's area proportions depend on the current whole. Drill-down must identify that reference total to avoid confusing a scope change with a data change.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 7",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p7"
+      },
+      {
+        "label": "SI 649 W11, slide 8",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.h6045ae6c6da71e30_0_62"
+      },
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The file grew by 30% of its original byte size.",
+        "explanation": "The change in displayed share does not establish any change in bytes."
+      },
+      {
+        "id": "b",
+        "text": "Its byte size can be unchanged; the reference total is now the folder.",
+        "explanation": "10% of the drive divided by 25% of the drive equals 40% of the folder."
+      },
+      {
+        "id": "c",
+        "text": "The folder must now contain all files on the drive.",
+        "explanation": "Filling the focused view changes the visible scope, not the folder's membership."
+      },
+      {
+        "id": "d",
+        "text": "The file's byte size quadrupled because its visible share quadrupled.",
+        "explanation": "A relative-area change across different denominators cannot establish absolute growth."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t10-22",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Spanning trees discard alternative routes",
+    "relatedTopics": [],
+    "prompt": "The full undirected graph has the four edges of a cycle. A simplification retains A-B, B-C, and C-D and removes D-A. What can the simplified spanning tree still establish, and what can it no longer display?",
+    "explanation": "A spanning tree keeps a connected structure without cycles by removing edges. It is not a complete account of the original graph's routes.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 15",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p14"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Synthetic full cycle before simplification",
+      "nodes": [
+        {
+          "id": "A",
+          "label": "A",
+          "x": 20,
+          "y": 20
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "x": 80,
+          "y": 20
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "x": 80,
+          "y": 80
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "x": 20,
+          "y": 80
+        }
+      ],
+      "edges": [
+        {
+          "from": "A",
+          "to": "B"
+        },
+        {
+          "from": "B",
+          "to": "C"
+        },
+        {
+          "from": "C",
+          "to": "D"
+        },
+        {
+          "from": "D",
+          "to": "A"
+        }
+      ],
+      "directed": false,
+      "note": "Synthetic network. The diagram shows the full graph; the prompt specifies which edge the simplification removes."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "It still connects all four nodes, but no longer displays the cycle or the direct A-D alternative.",
+        "explanation": "A spanning tree can preserve reachability while discarding redundancy."
+      },
+      {
+        "id": "b",
+        "text": "It preserves every route because all nodes remain.",
+        "explanation": "Retaining nodes does not retain all paths or edges."
+      },
+      {
+        "id": "c",
+        "text": "It proves that the original graph had no cycle.",
+        "explanation": "The cycle is visible in the full graph and was removed by simplification."
+      },
+      {
+        "id": "d",
+        "text": "It makes D unreachable from A.",
+        "explanation": "A-B-C-D remains a valid path, so removing the direct edge does not make D unreachable."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t10-23",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Fewest hops versus minimum travel time",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "These are all available directed links. Travel times add along a route, with no waiting or transfer delay. Which route from S to T is fastest, and how does it compare in hops to the alternative?",
+    "explanation": "Hop count minimizes the number of edges. Fastest travel under the stated assumptions minimizes the sum of travel-time weights; the objectives can disagree.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 11",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W11, slide 16",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p15"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Synthetic directed route data",
+      "columns": [
+        "From",
+        "To",
+        "Travel time (minutes)"
+      ],
+      "rows": [
+        [
+          "S",
+          "A",
+          7
+        ],
+        [
+          "A",
+          "T",
+          7
+        ],
+        [
+          "S",
+          "B",
+          3
+        ],
+        [
+          "B",
+          "C",
+          3
+        ],
+        [
+          "C",
+          "T",
+          3
+        ]
+      ],
+      "note": "Synthetic graph with exactly the listed directed edges; times are fixed."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "S → A → T is fastest because it uses only 2 hops.",
+        "explanation": "Its 7 + 7 = 14 minutes exceeds the other route's 3 + 3 + 3 = 9."
+      },
+      {
+        "id": "b",
+        "text": "Both take the same time because they connect the same endpoints.",
+        "explanation": "Common endpoints do not imply equal weighted path lengths."
+      },
+      {
+        "id": "c",
+        "text": "S → B → C → T takes 9 minutes and 3 hops; S → A → T takes 14 minutes and 2 hops.",
+        "explanation": "The longer route in edge count has the lower sum of travel-time weights."
+      },
+      {
+        "id": "d",
+        "text": "S → B → C → T takes 3 minutes because each edge is labeled 3.",
+        "explanation": "The route traverses three edges, so their times must be added."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t10-24",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Aggregation can imply a route that individuals lack",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "In a full graph, the only undirected edges are A-B1 and B2-C. A group-level view merges B1 and B2 into one node B and displays A-B-C. What is the correct conclusion?",
+    "explanation": "Aggregating nodes can reveal group-level relations while hiding endpoint compatibility. Paths in the aggregated display need not be valid paths through the original individuals.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 15",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W11, slide 11",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p10"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "A must reach C because group B has a link on each side.",
+        "explanation": "Aggregation can hide whether the endpoints within B connect."
+      },
+      {
+        "id": "b",
+        "text": "B1 and B2 must be directly connected because they share a group.",
+        "explanation": "Group membership does not imply an edge unless the data define one."
+      },
+      {
+        "id": "c",
+        "text": "The original graph contains a four-node cycle.",
+        "explanation": "The stated graph contains only two disconnected edges."
+      },
+      {
+        "id": "d",
+        "text": "The group-level path does not establish an individual-node path from A to C.",
+        "explanation": "The two group edges may involve disconnected members B1 and B2."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t10-25",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Node attributes do not determine edge properties",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "A logistics graph labels each warehouse with its storage capacity. Its edges indicate whether a direct route exists, but carry no travel-time or throughput data. Which conclusion is supported?",
+    "explanation": "A network's node and edge attributes refer to different units. Read the meaning of a connection before inferring weight, strength, or speed.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 11",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W11, slide 16",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p15"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "The graph supports checking direct route existence, but not ranking routes by speed or volume.",
+        "explanation": "The available edge meaning establishes connectivity only; node capacity answers a different question."
+      },
+      {
+        "id": "b",
+        "text": "A route leaving the largest warehouse must be the fastest.",
+        "explanation": "Storage capacity does not specify travel time."
+      },
+      {
+        "id": "c",
+        "text": "Every route between two large warehouses has high throughput.",
+        "explanation": "Endpoint attributes do not establish the relationship's weight."
+      },
+      {
+        "id": "d",
+        "text": "The node with the greatest capacity must have the most neighbors.",
+        "explanation": "Capacity and number of connections are distinct attributes."
+      }
+    ],
+    "correctOptionId": "a"
+  },
+  {
+    "id": "t10-26",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Stable layout for temporal network comparison",
+    "relatedTopics": [
+      "t09",
+      "t11"
+    ],
+    "prompt": "Two monthly network snapshots contain the same people. An unconstrained layout rearranges every node even when most edges are unchanged. The task is identifying newly formed collaborations. Which design best supports it?",
+    "explanation": "When the task is tracking entities across states, stable positions reduce layout-induced confusion. Changes in relations should be distinguished from changes in layout.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 12",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p11"
+      },
+      {
+        "label": "SI 649 W10, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p22"
+      },
+      {
+        "label": "SI 649 W11, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p24"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Interpret each node's movement as a change in real-world location.",
+        "explanation": "The layout does not encode geography."
+      },
+      {
+        "id": "b",
+        "text": "Use fresh random positions to emphasize that it is a new month.",
+        "explanation": "Random movement makes persistent identities harder to follow."
+      },
+      {
+        "id": "c",
+        "text": "Keep node identities at stable positions and explicitly encode or list added and removed edges.",
+        "explanation": "This reduces unnecessary tracking while exposing the relationships that changed."
+      },
+      {
+        "id": "d",
+        "text": "Hide all unchanged nodes and omit any indication of the removed context.",
+        "explanation": "This can make the changed edges harder to relate to the complete network."
+      }
+    ],
+    "correctOptionId": "c"
+  },
+  {
+    "id": "t10-27",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Projected affiliation paths and relationship semantics",
+    "relatedTopics": [
+      "t02",
+      "t13"
+    ],
+    "prompt": "Build a person-only graph by connecting two people exactly when they share at least one lab in the table. A story traces a shortest path from Q to S and describes what it demonstrates. Which result and interpretation are both justified?",
+    "explanation": "Projection changes the representation, so its edge rule must be explicit. A path can join a sequence of different affiliations without implying direct shared membership or the stronger relationship of coauthorship.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 11",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W11, slide 3",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p3"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Synthetic person-lab memberships",
+      "columns": [
+        "Person",
+        "Lab memberships"
+      ],
+      "rows": [
+        [
+          "P",
+          "L1, L2"
+        ],
+        [
+          "Q",
+          "L1"
+        ],
+        [
+          "R",
+          "L2, L3"
+        ],
+        [
+          "S",
+          "L3"
+        ]
+      ],
+      "note": "Synthetic complete membership data for the same observation period."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Q → R → S uses 2 edges; Q and R share a lab because each connects indirectly through P.",
+        "explanation": "Q and R share no listed lab; an indirect connection cannot be inserted as a direct projected edge."
+      },
+      {
+        "id": "b",
+        "text": "Q → P → R → S uses 3 edges; all four people must share one lab because the path is connected.",
+        "explanation": "Each projected edge can arise from a different lab. No single lab contains all four people."
+      },
+      {
+        "id": "c",
+        "text": "Q → S uses 1 edge; connecting all people in the same component preserves the shared-lab relation.",
+        "explanation": "Turning a component into a clique creates direct edges unsupported by shared membership."
+      },
+      {
+        "id": "d",
+        "text": "Q → P → R → S uses 3 edges; it is a chain of shared affiliations, not proof that Q and S share a lab or coauthor work.",
+        "explanation": "The projected edges are P-Q, P-R, and R-S. Shared affiliation at each step does not give endpoints a direct shared membership or establish coauthorship."
+      }
+    ],
+    "correctOptionId": "d"
+  },
+  {
+    "id": "t10-28",
+    "topic": "t10",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Overlapping hierarchy membership and additive areas",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "A museum has 100 distinct objects. Categories A and B contain 70 and 50 objects respectively, with 20 objects in both and no objects outside their union. A single-parent treemap should represent each distinct object exactly once while category areas still equal those membership counts. Which assessment is correct?",
+    "explanation": "Single-parent area partitions assume a non-overlapping allocation at each level. Multiple membership and distinct-object totals require explicit treatment rather than silently double-counting shared members.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 5",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p5"
+      },
+      {
+        "label": "SI 649 W11, slide 8",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.h6045ae6c6da71e30_0_62"
+      }
+    ],
+    "options": [
+      {
+        "id": "a",
+        "text": "Use sibling areas of 70 and 50 and label the root 100; the hierarchy remains additive.",
+        "explanation": "The children would sum to 120, contradicting the claimed additive root total."
+      },
+      {
+        "id": "b",
+        "text": "Those requirements conflict: disjoint sibling areas cannot simultaneously sum to 100 and encode counts summing to 120.",
+        "explanation": "Overlapping membership needs a declared modeling change, such as exclusive categories, references, or a different view."
+      },
+      {
+        "id": "c",
+        "text": "Use areas of 70 and 30 while claiming both are the original membership counts.",
+        "explanation": "B's area would no longer encode its stated count of 50."
+      },
+      {
+        "id": "d",
+        "text": "Duplicate the shared objects but still claim each distinct object appears exactly once.",
+        "explanation": "Duplication explicitly violates the once-per-object requirement."
+      }
+    ],
+    "correctOptionId": "b"
+  },
+  {
+    "id": "t10-29",
+    "topic": "t10",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Specifying a network's data semantics",
+    "relatedTopics": [
+      "t02"
+    ],
+    "prompt": "You are given a table of emails with sender, recipient, and timestamp. Design a network for the question 'Who sent email to whom during October?' Define nodes, edges, direction, and one meaningful edge weight.",
+    "explanation": "A network is useful only when its entities and relationships are defined. Direction and weight should represent the available observations, not stronger social interpretations.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 11",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p10"
+      }
+    ],
+    "modelAnswer": "Nodes represent people or email accounts, with the chosen identity unit stated. An edge represents at least one observed message from its sender to its recipient during the specified October window, directed from sender to recipient. A meaningful weight is the number of messages for that directed pair in that window; it does not imply friendship or message importance.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Defines an appropriate node identity and a sender-to-recipient directed edge.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Defines a meaningful edge weight and restricts it to the stated time window.",
+        "weight": 2
+      }
+    ]
+  },
+  {
+    "id": "t10-30",
+    "topic": "t10",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Hierarchy and network answer different questions",
+    "relatedTopics": [
+      "t03"
+    ],
+    "prompt": "A university stores both a single reporting manager for each employee and a list of employees who collaborate on projects. Explain why one rooted organizational tree cannot faithfully answer both 'Who is this employee's manager?' and 'Which collaboration routes connect two employees?'",
+    "explanation": "A visualization's structure and edge semantics constrain which questions it can answer. Organizational ancestry is not a substitute for collaboration connectivity.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 5",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p5"
+      },
+      {
+        "label": "SI 649 W11, slide 11",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W11, slide 4",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p4"
+      }
+    ],
+    "modelAnswer": "The reporting structure can be a rooted tree if it has one root, one parent for each other employee, and no cycles. Collaboration is a different relationship and may cross reporting branches, form cycles, or connect many peers. A tree of reporting edges answers management ancestry but omits collaboration edges; use a separate collaboration graph or an explicitly distinguished relation view for those routes.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Relates the reporting hierarchy to the single-parent, acyclic tree assumptions.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Explains that collaboration has different edges and can require a general graph, proposing a suitable separate or distinguished representation.",
+        "weight": 2
+      }
+    ]
+  },
+  {
+    "id": "t10-31",
+    "topic": "t10",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Complementary hierarchy views",
+    "relatedTopics": [
+      "t03",
+      "t05"
+    ],
+    "prompt": "An editor needs to trace the ancestors of a document, compare total storage by folder, and distinguish two files whose sizes are very close. Propose a view or companion view for each task and explain one tradeoff.",
+    "explanation": "No single layout optimizes ancestry tracing, compact nested totals, and precise value comparison. Companion views can expose the needed property for each task.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 6",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p6"
+      },
+      {
+        "label": "SI 649 W11, slide 8",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.h6045ae6c6da71e30_0_62"
+      },
+      {
+        "label": "SI 649 W11, slide 10",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p9"
+      }
+    ],
+    "modelAnswer": "Use a searchable node-link tree for tracing the document's parent chain. Use a treemap for compact folder and file storage totals. Add a common-scale bar chart or numeric table for the two similar file sizes, since close area comparisons in a treemap are difficult. The tree consumes space with depth and fan-out, while the treemap's tiny leaves can be hard to label.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Chooses a node-link tree or equivalent explicit ancestry representation for the parent chain.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Chooses a treemap or another justified nested-total view for storage.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Adds a precise comparison view such as common-scale bars or a table for similar file sizes.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains a task-relevant limitation of the proposed hierarchy views.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t10-32",
+    "topic": "t10",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Counting undirected edges from a matrix",
+    "relatedTopics": [],
+    "prompt": "Count the distinct undirected edges in the matrix and explain your counting rule. Then identify every node tied for the most direct neighbors and state their neighbor count.",
+    "explanation": "An undirected adjacency matrix contains duplicate representations of each edge. Row sums count direct neighbors when the diagonal is zero, and ties must be retained.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 13",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p12"
+      }
+    ],
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "Synthetic five-node adjacency matrix",
+      "columns": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "rowLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "values": [
+        [
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "legendLabel": "Direct connection (1 = present, 0 = absent)",
+      "note": "Synthetic undirected graph with no self-loops. Rows and columns use the same order."
+    },
+    "modelAnswer": "There are 6 distinct edges: A-B, A-C, A-E, B-C, C-D, and D-E. The matrix contains 12 ones, but every undirected edge appears twice and the diagonal is zero, so 12/2 = 6. C has three neighbors A, B, and D, and A also has three neighbors B, C, and E; they tie for the largest count at 3.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Counts 6 distinct edges.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains the symmetric double entries, using one triangle or dividing the off-diagonal total by two.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Identifies both A and C as tied for the largest neighbor count.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Correctly gives their count of 3 and supports it from the row entries or neighbor names.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t10-33",
+    "topic": "t10",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Interpreting radial hierarchy geometry",
+    "relatedTopics": [
+      "t04",
+      "t05"
+    ],
+    "prompt": "A hypothetical sunburst uses a shared global angular scale for magnitude. Two sectors each span 30 degrees. The inner sector lies between radii 1 and 2; the outer sector lies between radii 2 and 3, in arbitrary drawing units. Using sector area = (angle/360) × π × (outer radius² − inner radius²), calculate their area ratio and explain why it does not indicate a difference in encoded magnitude.",
+    "explanation": "Sunburst depth affects geometry. The quantitative encoding must be read through its declared channel rather than through another geometrical property that also changes with depth.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 9",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p8"
+      }
+    ],
+    "modelAnswer": "The inner sector area is (30/360)π(4−1) = π/4. The outer sector area is (30/360)π(9−4) = 5π/12. The outer-to-inner ratio is (5π/12)/(π/4) = 5/3, about 1.67. Both have the same encoded magnitude under the stated shared angular scale because both span 30 degrees; the greater outer area comes from the ring radii.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes inner area π/4 or an equivalent expression.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Computes outer area 5π/12 or an equivalent expression.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Obtains outer-to-inner area ratio 5/3, approximately 1.67.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Separates equal angular magnitude from radius-induced filled-area differences.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t10-34",
+    "topic": "t10",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Matrix scalability and ordering",
+    "relatedTopics": [
+      "t09"
+    ],
+    "prompt": "A team replaces a dense node-link view with a 2,000-by-2,000 adjacency matrix and says it has solved all readability problems because edges cannot cross. Identify two remaining limitations and propose two task-relevant improvements for comparing the neighbors of two named nodes.",
+    "explanation": "Matrices avoid edge crossings but still consume space quadratically in node count and depend on readable labels and ordering. Interaction should improve the actual lookup task.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 13",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W11, slide 14",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p13"
+      },
+      {
+        "label": "SI 649 W10, slide 11",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p10"
+      }
+    ],
+    "modelAnswer": "At this size, cells and labels can be too small to read, and an unhelpful ordering can scatter the neighborhoods across the matrix. Provide search with row/column highlighting or a focused view for the two named nodes. Use a consistent, interpretable ordering and a companion neighbor list or a way to inspect exact cell values. Preserve the selected node identities and scope while focusing.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies tiny cells or unreadable labels as a scale limitation.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Identifies the importance of ordering for pattern or neighborhood inspection.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Provides search or focused row/column inspection for the named nodes.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Provides a justified additional aid such as consistent ordering, exact lookup, or a companion neighbor list.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t10-35",
+    "topic": "t10",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Faithful representation of multiple membership",
+    "relatedTopics": [
+      "t02",
+      "t07"
+    ],
+    "prompt": "The diagram shows original item identities. Item X belongs to both collections A and B; item Y belongs only to A. A proposal duplicates X in a single-parent tree and then counts all displayed leaves as distinct items. Critique that count and propose a faithful alternative that still lets users inspect membership.",
+    "explanation": "Turning a multiple-parent relation into a tree is a modeling decision. A display duplicate need not be a new entity, so totals must respect the chosen unit.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 5",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p5"
+      },
+      {
+        "label": "SI 649 W11, slide 8",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.h6045ae6c6da71e30_0_62"
+      },
+      {
+        "label": "SI 649 W10, slide 17",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p16"
+      }
+    ],
+    "stimulus": {
+      "kind": "network",
+      "title": "Synthetic collection memberships",
+      "nodes": [
+        {
+          "id": "r",
+          "label": "Catalog",
+          "x": 50,
+          "y": 10
+        },
+        {
+          "id": "A",
+          "label": "Collection A",
+          "x": 25,
+          "y": 40
+        },
+        {
+          "id": "B",
+          "label": "Collection B",
+          "x": 75,
+          "y": 40
+        },
+        {
+          "id": "X",
+          "label": "Item X",
+          "x": 50,
+          "y": 80
+        },
+        {
+          "id": "Y",
+          "label": "Item Y",
+          "x": 15,
+          "y": 80
+        }
+      ],
+      "edges": [
+        {
+          "from": "r",
+          "to": "A"
+        },
+        {
+          "from": "r",
+          "to": "B"
+        },
+        {
+          "from": "A",
+          "to": "X"
+        },
+        {
+          "from": "B",
+          "to": "X"
+        },
+        {
+          "from": "A",
+          "to": "Y"
+        }
+      ],
+      "directed": true,
+      "note": "Synthetic catalog. Arrows mean contains; X and Y are item identities."
+    },
+    "modelAnswer": "There are two distinct item identities, X and Y, but three collection-item memberships: A-X, A-Y, and B-X. Duplicating X can make a tree-shaped display, but counting its two appearances as separate items yields three and double-counts X. Keep the multiple-parent graph, or display duplicate references clearly tied to the same stable X identity. Report membership counts and distinct-item totals separately, with deduplication for the latter.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Distinguishes 2 distinct items from 3 memberships.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains why duplicated X appearances cannot be counted as separate distinct items.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes a faithful multiple-parent or clearly labeled reference representation.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Keeps identity and aggregation rules explicit, separating membership from distinct-item totals.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t10-36",
+    "topic": "t10",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Interpreting reachability under incomplete views",
+    "relatedTopics": [
+      "t09",
+      "t02"
+    ],
+    "prompt": "A filtered directed network shows no route from P to Q. A colleague concludes that no such route exists in the underlying system. Give four checks or clarifications needed before accepting the conclusion.",
+    "explanation": "Reachability is a claim about a specified graph with specified edge semantics. Display simplification, filtering, direction, and missing records can all affect the inference.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 11",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W11, slide 15",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W11, slide 16",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "modelAnswer": "Check which nodes and edges the active filters hide, including the time window. Check whether bundling, aggregation, or collapsed detail prevents individual paths from being inspected. Verify direction and the definition of a traversable edge, since a reverse link may not permit travel from P to Q. Check the completeness of the underlying data or missing links. A lack of a route in the visible subgraph alone is insufficient for a system-wide claim.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Checks active exclusions or time-window scope.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Checks hidden structure from aggregation, bundling, or collapsed detail.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Checks edge direction and connection meaning.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Checks completeness or missing links and limits the inference to available evidence.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t10-37",
+    "topic": "t10",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Validating a simplification for exact lookup",
+    "relatedTopics": [
+      "t03",
+      "t07",
+      "t09"
+    ],
+    "prompt": "A bundled affiliation view looks clearer than an unbundled view, but the intended task is deciding whether a named person belongs to a named organization. Propose a concrete task-based check, a success measure, and a companion representation if bundling obscures endpoints.",
+    "explanation": "A simplification should be judged by what users need to inspect. A visually tidy overview is not sufficient evidence that exact relationships remain readable.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 13",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W11, slide 14",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p13"
+      },
+      {
+        "label": "SI 649 W11, slide 15",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W8, slide 16",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p7"
+      }
+    ],
+    "modelAnswer": "Ask representative readers to decide whether several specified person-organization pairs are connected, including both present and absent links, using known records as the answer key. Measure connection-lookup accuracy and, secondarily, time or uncertainty. If endpoint tracing is unreliable, provide an adjacency matrix, searchable membership table, or a focused unbundled neighborhood. Keep exact node identities and edge meanings visible so the check measures the intended affiliation relation.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Defines an exact pairwise membership task using known present and absent links.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Measures accuracy against the data, optionally with time or confidence.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes an exact lookup companion such as a matrix, table, or unbundled focus.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains why endpoint ambiguity matters for this task despite the overview's visual clarity.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t10-38",
+    "topic": "t10",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Separating layout changes from relationship changes",
+    "relatedTopics": [
+      "t11",
+      "t09"
+    ],
+    "prompt": "A network animation uses a different unconstrained layout every month. The author claims that two people moving closer on screen proves their collaboration strengthened. Explain the problem and specify a better way to show changing collaboration strength while preserving identities.",
+    "explanation": "Position, edge existence, and edge weight are different aspects of a network. Temporal comparison requires knowing which of them changed and which simply reflects the layout algorithm.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 11",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p10"
+      },
+      {
+        "label": "SI 649 W11, slide 12",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p11"
+      },
+      {
+        "label": "SI 649 W10, slide 23",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p22"
+      },
+      {
+        "label": "SI 649 W11, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p24"
+      }
+    ],
+    "modelAnswer": "Screen proximity is a layout result unless distance is explicitly calibrated to a measured relationship. The movement alone does not establish stronger collaboration. Define a measurable edge weight, such as coauthored outputs per month, and encode or label it consistently across months. Keep persistent nodes at stable positions where possible, preserve edge and node identities, and provide pause or a reference view so actual weight changes can be compared.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Rejects uncalibrated screen distance as evidence of measured strength.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Defines a meaningful measured relationship weight.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Encodes or labels that weight consistently with clear units across months.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Preserves identity and supports stable comparison through layout stability, pause, or a reference view.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t10-39",
+    "topic": "t10",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "Deriving faithful hierarchical magnitudes",
+    "relatedTopics": [
+      "t02",
+      "t07",
+      "t09"
+    ],
+    "prompt": "A museum hierarchy partitions objects into rooms within wings. The table gives disjoint object sets with observed loan-event counts. Design a treemap for distinct objects, compute the two wing totals and one appropriate root total, then explain what must change if a control switches the measure to loan events. Include how an unloaned room should be handled.",
+    "explanation": "Hierarchical totals are meaningful only for an explicit additive measure and non-overlapping units. Changing that measure changes area meaning; a zero-valued leaf must not silently become evidence that the entity does not exist.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 8",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.h6045ae6c6da71e30_0_62"
+      },
+      {
+        "label": "SI 649 W11, slide 10",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p9"
+      },
+      {
+        "label": "SI 649 W10, slide 16",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W10, slide 22",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p21"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Synthetic museum hierarchy",
+      "columns": [
+        "Wing",
+        "Room",
+        "Distinct objects",
+        "Loan events"
+      ],
+      "rows": [
+        [
+          "East",
+          "East-1",
+          30,
+          60
+        ],
+        [
+          "East",
+          "East-2",
+          20,
+          10
+        ],
+        [
+          "West",
+          "West-1",
+          10,
+          20
+        ],
+        [
+          "West",
+          "West-2",
+          40,
+          0
+        ]
+      ],
+      "note": "Synthetic data. Every object belongs to exactly one room and wing. Loan events are observed during one shared period and can repeat for the same object; zero is observed, not missing."
+    },
+    "modelAnswer": "For distinct objects, East has 30+20 = 50, West has 10+40 = 50, and the root has 100; room areas encode the four object counts. If the control switches to loan events, East becomes 60+10 = 70, West becomes 20+0 = 20, and the root becomes 90. Label the changed measure and units, update all parent totals, and preserve the hierarchy context. West-2 has zero loan-event area but still exists and contains 40 objects; keep it findable through a list, label, or explicit zero-loan feedback rather than implying the room disappeared from the data.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes object totals East 50, West 50, root 100 without double-counting.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Computes loan-event totals East 70, West 20, root 90.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains that switching measure changes the area encoding and parent totals and must be visibly labeled.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Distinguishes West-2's zero loan events from absent objects or a missing room and supplies an inspection route.",
+        "weight": 1
+      }
+    ]
+  },
+  {
+    "id": "t10-40",
+    "topic": "t10",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "Choosing faithful network views for different route questions",
+    "relatedTopics": [
+      "t03",
+      "t09"
+    ],
+    "prompt": "A planner must answer both 'Which destinations are directly connected to S?' and 'What is the fastest directed route from S to T?' using the table. Compute both answers. Propose coordinated overview and detail views, and explain why replacing the full graph with an arbitrary spanning tree could invalidate the analysis. Assume edge times add, no waiting, and exactly the listed edges.",
+    "explanation": "A view that simplifies a graph may discard exactly the edges a query requires. Different tasks can benefit from linked matrix and node-link views, but both must remain faithful to direction and weights.",
+    "sources": [
+      {
+        "label": "SI 649 W11, slide 13",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p12"
+      },
+      {
+        "label": "SI 649 W11, slide 14",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p13"
+      },
+      {
+        "label": "SI 649 W11, slide 15",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p14"
+      },
+      {
+        "label": "SI 649 W11, slide 16",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p15"
+      },
+      {
+        "label": "SI 649 W11, slide 54",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p37"
+      }
+    ],
+    "stimulus": {
+      "kind": "table",
+      "title": "Synthetic directed service network",
+      "columns": [
+        "From",
+        "To",
+        "Travel time (minutes)"
+      ],
+      "rows": [
+        [
+          "S",
+          "A",
+          5
+        ],
+        [
+          "A",
+          "T",
+          8
+        ],
+        [
+          "S",
+          "B",
+          4
+        ],
+        [
+          "B",
+          "T",
+          15
+        ],
+        [
+          "B",
+          "A",
+          2
+        ],
+        [
+          "S",
+          "T",
+          20
+        ]
+      ],
+      "note": "Synthetic graph. The table is complete and contains fixed directed travel times."
+    },
+    "modelAnswer": "S has direct outgoing connections to A, B, and T. Candidate routes include S-T at 20 minutes, S-A-T at 5+8 = 13, S-B-T at 4+15 = 19, and S-B-A-T at 4+2+8 = 14, so S-A-T is fastest at 13 minutes even though S-T uses one hop. Use a directed adjacency matrix or connection table for neighbor lookup and a linked node-link detail for tracing a selected route, preserving IDs, direction, edge times, and active filters. An arbitrary spanning tree removes edges and alternatives, potentially deleting the fastest route or direct connections needed by the tasks.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies S's outgoing neighbors as A, B, and T.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Finds S-A-T at 13 minutes and distinguishes fastest time from the one-hop direct route.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes task-suited linked lookup and path views with consistent identities and edge semantics.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains that an arbitrary spanning tree can discard task-critical connections or routes.",
+        "weight": 1
+      }
+    ]
+  }
+]

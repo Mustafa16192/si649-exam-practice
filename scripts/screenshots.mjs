@@ -1,0 +1,11 @@
+import { chromium } from "@playwright/test";
+import { mkdir } from "node:fs/promises";
+await mkdir("qa", { recursive: true });
+const browser = await chromium.launch({ channel: "chrome" });
+const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+await page.goto("http://127.0.0.1:5173/si649-exam-practice/");
+await page.getByRole("heading", { name: /Practice the thinking/ }).waitFor();
+await page.screenshot({ path: "qa/home-desktop.png", fullPage: true });
+await page.setViewportSize({ width: 390, height: 844 });
+await page.screenshot({ path: "qa/home-mobile.png", fullPage: true });
+await browser.close();

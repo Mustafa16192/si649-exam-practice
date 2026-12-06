@@ -1,0 +1,1763 @@
+[
+  {
+    "id": "t11-01",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Instant events",
+    "relatedTopics": ["t02"],
+    "prompt": "A log records the moment each elevator alarm was triggered. It contains no alarm-clearance times. What temporal interpretation is justified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Each record is an instant event at its trigger time.",
+        "explanation": "A timestamp locates an occurrence without specifying its duration."
+      },
+      {
+        "id": "b",
+        "text": "Each alarm lasted until the next recorded alarm.",
+        "explanation": "The next trigger does not supply the previous alarm's ending time."
+      },
+      {
+        "id": "c",
+        "text": "Each alarm is a continuous measurement of elevator condition.",
+        "explanation": "An event log records occurrences, not continuous condition samples."
+      },
+      {
+        "id": "d",
+        "text": "Each alarm is a cycle with a known period.",
+        "explanation": "Repeated occurrences do not establish a regular cycle."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The data model determines the supported question: these records answer when an alarm occurred, but cannot establish how long it lasted.",
+    "sources": [
+      {
+        "label": "W11 slide 17: temporal data models",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p16"
+      }
+    ]
+  },
+  {
+    "id": "t11-02",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Interval data requirements",
+    "relatedTopics": [],
+    "prompt": "A facilities team wants to compare how long repairs lasted and whether repairs overlapped. Beyond the repair identifier, which fields are sufficient for that temporal comparison?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Start time and technician name",
+        "explanation": "Technician identity does not specify the repair's end or duration."
+      },
+      {
+        "id": "b",
+        "text": "Repair order and priority rank",
+        "explanation": "Order alone supplies neither elapsed time nor overlap."
+      },
+      {
+        "id": "c",
+        "text": "Start and end timestamps on a common time basis",
+        "explanation": "These define the interval's position and length, permitting overlap comparisons."
+      },
+      {
+        "id": "d",
+        "text": "Duration and repair category, with no dates",
+        "explanation": "Duration permits length comparison but cannot locate intervals relative to one another."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Intervals require temporal extent and placement. Start and end timestamps provide both; duration alone does not establish simultaneous activity.",
+    "sources": [
+      {
+        "label": "W11 slide 25: events and durations",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p21"
+      }
+    ]
+  },
+  {
+    "id": "t11-03",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Calendar organization",
+    "relatedTopics": ["t04"],
+    "prompt": "A library wants to inspect whether borrowing tends to be low on the same weekdays across many weeks. Which organization most directly exposes this repetition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sort all dates from highest borrowing to lowest",
+        "explanation": "Sorting by magnitude removes the weekday alignment needed for this task."
+      },
+      {
+        "id": "b",
+        "text": "Use weekday columns and week rows, with borrowing encoded in each cell",
+        "explanation": "Repeated weekdays align, supporting comparison across weeks."
+      },
+      {
+        "id": "c",
+        "text": "Use one pie slice for each date",
+        "explanation": "Part-to-whole sectors do not provide a useful repeated calendar structure."
+      },
+      {
+        "id": "d",
+        "text": "Show only an annual borrowing total",
+        "explanation": "An annual total removes the within-week variation being investigated."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Calendar structure makes repeated temporal phases directly comparable. Color or another magnitude encoding must still communicate the measured value.",
+    "sources": [
+      {
+        "label": "W11 slide 24: calendar heatmaps",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p20"
+      }
+    ]
+  },
+  {
+    "id": "t11-04",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Stacked-area component encoding",
+    "relatedTopics": ["t04"],
+    "prompt": "In a conventional stacked-area chart of three nonnegative categories, what encodes the value of the middle category at a particular time?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The height of its top boundary above zero",
+        "explanation": "That height includes the category stacked beneath it."
+      },
+      {
+        "id": "b",
+        "text": "Its horizontal width",
+        "explanation": "Horizontal position and extent represent time, not the category's value at one time."
+      },
+      {
+        "id": "c",
+        "text": "The sum of all three band thicknesses",
+        "explanation": "That sum is the total across categories."
+      },
+      {
+        "id": "d",
+        "text": "The vertical thickness between its lower and upper boundaries",
+        "explanation": "Subtracting the lower cumulative boundary isolates this component."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Stacking adds component values cumulatively. Interior bands have moving baselines, which makes precise component trends harder to compare.",
+    "sources": [
+      {
+        "label": "W11 slide 23: stacked areas and streamgraphs",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p19"
+      }
+    ]
+  },
+  {
+    "id": "t11-05",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Connected-scatterplot time semantics",
+    "relatedTopics": ["t08"],
+    "prompt": "A connected scatterplot places monthly energy use on x and monthly output on y. Successive monthly observations are connected. Where is time represented?",
+    "options": [
+      {
+        "id": "a",
+        "text": "On the x-axis, because all connected plots put time horizontally",
+        "explanation": "The stated x-axis encodes energy use."
+      },
+      {
+        "id": "b",
+        "text": "In the ordering of the path, with dates and direction needing additional cues",
+        "explanation": "Both axes encode measures, so sequence rather than axis position carries time."
+      },
+      {
+        "id": "c",
+        "text": "In the distance of each point from the origin",
+        "explanation": "That distance depends on energy and output, not the observation's date."
+      },
+      {
+        "id": "d",
+        "text": "In the slope, which directly gives output change per month",
+        "explanation": "Slope relates changes in the two measured variables, not elapsed months."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A connected scatterplot relates two measures while preserving temporal order. Arrows, dates, or annotations help readers follow that order.",
+    "sources": [
+      {
+        "label": "W11 slide 28: connected scatterplots",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p22"
+      }
+    ]
+  },
+  {
+    "id": "t11-06",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Shared scales in temporal small multiples",
+    "relatedTopics": ["t05"],
+    "prompt": "Two panels show daily deliveries for different depots. The reader must compare delivery magnitudes directly. Which setup best supports this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shared date axes and identical delivery-axis domains",
+        "explanation": "Equal positions then represent equal dates and delivery counts across panels."
+      },
+      {
+        "id": "b",
+        "text": "A separate delivery-axis domain fitted tightly to each depot",
+        "explanation": "Independent domains can make different magnitudes look similar."
+      },
+      {
+        "id": "c",
+        "text": "Different date intervals in each panel, with the labels removed",
+        "explanation": "Neither timing nor magnitude can then be compared reliably."
+      },
+      {
+        "id": "d",
+        "text": "Normalize each depot to its own maximum and label the result as delivery counts",
+        "explanation": "Normalization changes the measure and cannot retain a count interpretation."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Common scales support perceptual comparisons of magnitude. Independent scales can serve other tasks, but require explicit interpretation and are unsuitable for this direct comparison.",
+    "sources": [
+      {
+        "label": "W11 slide 22: shared axes in small multiples",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p18"
+      }
+    ]
+  },
+  {
+    "id": "t11-07",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Cyclic and chronological time",
+    "relatedTopics": [],
+    "prompt": "A dashboard groups readings by hour of day, combining the 09:00 readings from many different dates. What aspect of time is it emphasizing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A branching history of alternative outcomes",
+        "explanation": "Grouping by hour does not introduce alternative histories."
+      },
+      {
+        "id": "b",
+        "text": "The duration of each individual reading",
+        "explanation": "The grouping does not supply start and end times for readings."
+      },
+      {
+        "id": "c",
+        "text": "The complete chronological order of individual observations",
+        "explanation": "Combining dates at the same hour removes their full chronological separation."
+      },
+      {
+        "id": "d",
+        "text": "Phase within a repeating daily cycle",
+        "explanation": "Hour of day identifies a recurring position within each day."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A cycle and a linear chronology answer different questions. Aggregating by phase helps find daily repetition while sacrificing some date-specific context.",
+    "sources": [
+      {
+        "label": "W11 slide 17: temporal distinctions",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p16"
+      }
+    ]
+  },
+  {
+    "id": "t11-08",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Branching temporal histories",
+    "relatedTopics": ["t10"],
+    "prompt": "A planning simulation produces two possible futures after each decision. The analyst must trace which decisions led to each future. What representation fits this temporal structure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One line connecting every outcome in file order",
+        "explanation": "This invents a single succession between mutually alternative outcomes."
+      },
+      {
+        "id": "b",
+        "text": "A calendar containing only the final dates",
+        "explanation": "Final dates do not preserve the decision ancestry."
+      },
+      {
+        "id": "c",
+        "text": "A branching diagram with decision links and temporal labels",
+        "explanation": "Branches preserve alternative paths and their ancestry; labels supply timing."
+      },
+      {
+        "id": "d",
+        "text": "A stacked area treating each alternative as part of one realized total",
+        "explanation": "Mutually alternative futures are not necessarily additive components."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Time need not be one realized sequence. Branching histories combine temporal ordering with relationships that a single chronological line cannot preserve.",
+    "sources": [
+      {
+        "label": "W11 slide 17: branching temporal structure",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p16"
+      },
+      {
+        "label": "W11 slide 5: parent-child structure",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p5"
+      }
+    ]
+  },
+  {
+    "id": "t11-09",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Irregular sampling and rate of change",
+    "relatedTopics": ["t07"],
+    "prompt": "The chart connects three measurements at their actual elapsed times. Which interval has the larger average increase per hour? Treat each segment only as an endpoint-based average, not proof of continuous change.",
+    "stimulus": {
+      "kind": "lines",
+      "title": "Storage meter observations",
+      "xLabel": "Elapsed time (hours)",
+      "yLabel": "Stored water (liters)",
+      "series": [
+        {
+          "name": "Tank",
+          "values": [
+            { "x": 0, "y": 10 },
+            { "x": 1, "y": 20 },
+            { "x": 5, "y": 30 }
+          ]
+        }
+      ],
+      "note": "Synthetic measurements. Samples were taken only at the three plotted times."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "The intervals tie because both gains are 10 liters",
+        "explanation": "Equal gains over unequal durations do not imply equal hourly rates."
+      },
+      {
+        "id": "b",
+        "text": "Hours 1 to 5, because its ending value is largest",
+        "explanation": "The ending level is not the rate of change."
+      },
+      {
+        "id": "c",
+        "text": "Hours 0 to 1: 10 liters/hour versus 2.5 liters/hour",
+        "explanation": "The gains are divided by durations of one hour and four hours respectively."
+      },
+      {
+        "id": "d",
+        "text": "Hours 1 to 5: 40 liters/hour versus 10 liters/hour",
+        "explanation": "Multiplying the second gain by duration reverses the required division."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Average change per hour is change in value divided by elapsed hours: 10/1 = 10 and 10/4 = 2.5. Equal spacing of the samples would distort this comparison.",
+    "sources": [
+      {
+        "label": "W11 slide 21: irregular sampling",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p17"
+      }
+    ]
+  },
+  {
+    "id": "t11-10",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Missing temporal observations",
+    "relatedTopics": ["t02"],
+    "prompt": "A sensor reports 12 degrees at 08:00 and 18 degrees at 14:00, with no readings in between because of an outage. The purpose is to show observed conditions. Which treatment is most defensible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Show the observations and explicitly mark the unsampled gap",
+        "explanation": "This distinguishes recorded evidence from unobserved conditions."
+      },
+      {
+        "id": "b",
+        "text": "Insert zero-degree readings for every missing hour",
+        "explanation": "Missing observations are not evidence of a zero value."
+      },
+      {
+        "id": "c",
+        "text": "Draw a smooth curve with an unlabeled noon peak",
+        "explanation": "The peak would be invented by the display rather than observed."
+      },
+      {
+        "id": "d",
+        "text": "Connect the endpoints and describe every intermediate value as measured",
+        "explanation": "A line can interpolate, but interpolation does not create measurements."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A gap or clearly labeled interpolation communicates the evidence boundary. For a display of observed conditions, missingness should remain visible.",
+    "sources": [
+      {
+        "label": "W11 slide 21: gaps and interpolation",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p17"
+      }
+    ]
+  },
+  {
+    "id": "t11-11",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Duration and overlap",
+    "relatedTopics": [],
+    "prompt": "For how many minutes are both jobs active? Use the intervals shown; shared endpoints alone would contribute no duration.",
+    "stimulus": {
+      "kind": "timeline",
+      "title": "Two maintenance jobs",
+      "xLabel": "Minutes since 08:00",
+      "events": [
+        { "label": "Job A", "start": 30, "end": 150 },
+        { "label": "Job B", "start": 90, "end": 210 }
+      ],
+      "note": "Synthetic schedule. Each segment spans the job's start and end."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "120 minutes",
+        "explanation": "That is each individual job's duration, not their intersection."
+      },
+      {
+        "id": "b",
+        "text": "180 minutes",
+        "explanation": "That is the duration from the first start to the last end."
+      },
+      {
+        "id": "c",
+        "text": "30 minutes",
+        "explanation": "That is Job A's start offset, not an overlap duration."
+      },
+      {
+        "id": "d",
+        "text": "60 minutes",
+        "explanation": "Both are active from minute 90 until minute 150."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "The intersection starts at the later start, 90, and ends at the earlier end, 150. Its duration is 150 - 90 = 60 minutes.",
+    "sources": [
+      {
+        "label": "W11 slide 25: comparing interval overlap",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p21"
+      }
+    ]
+  },
+  {
+    "id": "t11-12",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Temporal exposure normalization",
+    "relatedTopics": ["t07"],
+    "prompt": "The shop was open every day in both periods. Which statement correctly distinguishes total workload from average daily workload?",
+    "stimulus": {
+      "kind": "table",
+      "title": "Two reporting periods",
+      "columns": ["Period", "Days open", "Orders"],
+      "rows": [
+        ["P", 28, 2800],
+        ["Q", 31, 3100]
+      ],
+      "note": "Synthetic complete order counts for periods of different lengths."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Q has a higher daily average because it has more orders",
+        "explanation": "This ignores Q's additional days of exposure."
+      },
+      {
+        "id": "b",
+        "text": "Q has more total orders; both average 100 orders per day",
+        "explanation": "2800/28 and 3100/31 are both 100."
+      },
+      {
+        "id": "c",
+        "text": "P has more total orders after normalization",
+        "explanation": "Normalization produces a rate, not a revised total."
+      },
+      {
+        "id": "d",
+        "text": "The periods cannot be compared for any purpose",
+        "explanation": "Totals compare workload and daily averages compare intensity when clearly defined."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Different period lengths can explain different totals. A daily average answers an intensity question while total orders answer an overall workload question.",
+    "sources": [
+      {
+        "label": "W11 slide 17: defining the temporal measure",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p16"
+      },
+      {
+        "label": "W11 slide 37: counts and denominators answer different questions",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      }
+    ]
+  },
+  {
+    "id": "t11-13",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Recovering an interior stacked component",
+    "relatedTopics": [],
+    "prompt": "The table gives cumulative boundaries of one interior band in a hypothetical stacked-area chart. How did the component itself change?",
+    "stimulus": {
+      "kind": "table",
+      "title": "Band boundaries",
+      "columns": ["Week", "Lower boundary (units)", "Upper boundary (units)"],
+      "rows": [
+        [1, 20, 50],
+        [2, 50, 70]
+      ],
+      "note": "Synthetic boundary coordinates, not separate component measurements."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "It increased by 20 units",
+        "explanation": "That compares upper boundaries without subtracting the lower band."
+      },
+      {
+        "id": "b",
+        "text": "It decreased by 10 units",
+        "explanation": "Thickness changes from 50 - 20 = 30 to 70 - 50 = 20."
+      },
+      {
+        "id": "c",
+        "text": "It increased by 30 units",
+        "explanation": "That is the lower boundary's movement, which belongs to components below."
+      },
+      {
+        "id": "d",
+        "text": "It stayed at 50 units",
+        "explanation": "A boundary value at one time is not a constant band thickness."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "An upper boundary can rise while its component falls. The relevant values are band thicknesses, 30 and 20 units.",
+    "sources": [
+      {
+        "label": "W11 slide 23: thickness represents a component",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p19"
+      }
+    ]
+  },
+  {
+    "id": "t11-14",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Event-relative time",
+    "relatedTopics": ["t09"],
+    "prompt": "Customers started onboarding on different dates. A team aligns each journey at account creation and plots days since creation. Which question becomes easier, and what context should remain available?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Which calendar holiday affected everyone; hide the original dates",
+        "explanation": "Event alignment separates journeys from shared calendar dates and can obscure holidays."
+      },
+      {
+        "id": "b",
+        "text": "Which customer is oldest; retain only journey lengths",
+        "explanation": "Journey time is not customer age."
+      },
+      {
+        "id": "c",
+        "text": "Which signup date had the most traffic; discard individual starts",
+        "explanation": "Counting calendar-day signups requires the original dates, not just aligned trajectories."
+      },
+      {
+        "id": "d",
+        "text": "How behavior differs at the same journey stage; retain original dates and the alignment event",
+        "explanation": "Relative time supports stage comparison, while dates preserve calendar context."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Alignment changes the temporal reference, not the underlying observations. Readers need to know what zero means and how it relates to calendar time.",
+    "sources": [
+      {
+        "label": "W11 slide 29: alignment and preserved context",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p24"
+      }
+    ]
+  },
+  {
+    "id": "t11-15",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Interpreting repeated calendar patterns",
+    "relatedTopics": ["t06"],
+    "prompt": "Which observation is supported by this calendar-style view, without adding a causal explanation?",
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "Study-room bookings",
+      "columns": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      "rowLabels": ["Week 1", "Week 2", "Week 3"],
+      "values": [
+        [30, 28, 31, 29, 24, 8, 7],
+        [32, 30, 33, 31, 26, 9, 8],
+        [29, 27, 30, 28, 23, 7, 6]
+      ],
+      "legendLabel": "Bookings per day",
+      "note": "Synthetic complete daily counts. Every cell uses the same sequential value scale."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Both weekend days have fewer bookings than every weekday in each displayed week",
+        "explanation": "The cell values support that repeated within-week pattern."
+      },
+      {
+        "id": "b",
+        "text": "Weekend demand is lower because students leave town",
+        "explanation": "The chart contains bookings, not evidence about students' reasons or unmet demand."
+      },
+      {
+        "id": "c",
+        "text": "Week 2 has no bookings on Sunday",
+        "explanation": "Its Sunday cell is 8, which is a low observed count, not zero or missing."
+      },
+      {
+        "id": "d",
+        "text": "The pattern proves all future weekends will be quieter",
+        "explanation": "Three displayed weeks do not guarantee future behavior."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Calendar alignment supports a repeated-pattern observation. Shared color scales aid comparison, while visible values distinguish low counts from absence.",
+    "sources": [
+      {
+        "label": "W11 slide 24: weekday heatmaps",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p20"
+      },
+      {
+        "label": "W12 slide 17: observation and interpretation",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      }
+    ]
+  },
+  {
+    "id": "t11-16",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Time-filter state and claim scope",
+    "relatedTopics": ["t09", "t07"],
+    "prompt": "Dragging a time brush changes a dashboard from a full year to a three-day window. The headline still says 'Annual activity' and the included-record count is hidden. What is the most consequential repair?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increase the animation speed",
+        "explanation": "Speed does not communicate which observations support the headline."
+      },
+      {
+        "id": "b",
+        "text": "Hide the brush after it is released",
+        "explanation": "This removes rather than preserves the selected-window context."
+      },
+      {
+        "id": "c",
+        "text": "Display the selected endpoints, update the headline, and show the included count",
+        "explanation": "These make the filter's effect and the scope of the resulting claim visible."
+      },
+      {
+        "id": "d",
+        "text": "Keep the annual headline because the underlying file still contains a year",
+        "explanation": "A claim must describe the represented subset, not merely the available source file."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A time brush can change the evidence behind a claim. Visible state must distinguish the available dataset from the currently included records.",
+    "sources": [
+      {
+        "label": "W11 slide 29: time brushing and included observations",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p24"
+      }
+    ]
+  },
+  {
+    "id": "t11-17",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Absolute and relative temporal change",
+    "relatedTopics": ["t13", "t07"],
+    "prompt": "Which headline accurately distinguishes growth in counts from percentage growth between weeks 1 and 4?",
+    "stimulus": {
+      "kind": "lines",
+      "title": "Weekly repair requests",
+      "xLabel": "Week number",
+      "yLabel": "Requests",
+      "series": [
+        {
+          "name": "East",
+          "values": [
+            { "x": 1, "y": 40 },
+            { "x": 4, "y": 60 }
+          ]
+        },
+        {
+          "name": "West",
+          "values": [
+            { "x": 1, "y": 200 },
+            { "x": 4, "y": 250 }
+          ]
+        }
+      ],
+      "note": "Synthetic endpoint observations; connecting segments summarize endpoint change."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "East adds more requests because it grows 50%",
+        "explanation": "East adds 20; West adds 50. Percentage growth does not determine absolute gain."
+      },
+      {
+        "id": "b",
+        "text": "West grows faster in percentage terms because it ends at 250",
+        "explanation": "West's percentage change is 50/200 = 25%, below East's 50%."
+      },
+      {
+        "id": "c",
+        "text": "Both grow by 50% because West adds 50 requests",
+        "explanation": "A count increase of 50 is not a percentage without its baseline."
+      },
+      {
+        "id": "d",
+        "text": "West adds more requests; East has the larger percentage increase",
+        "explanation": "West adds 50 versus 20, while East grows 50% versus 25%."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Absolute change is final minus initial. Relative change divides that difference by the initial value. Different starting sizes can reverse the growth ranking.",
+    "sources": [
+      {
+        "label": "W12 slides 15-16: absolute and relative growth",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1913"
+      }
+    ]
+  },
+  {
+    "id": "t11-18",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Streamgraph tradeoffs",
+    "relatedTopics": ["t03"],
+    "prompt": "An analyst uses a streamgraph for five music genres over time. A reviewer now needs the exact weekly trend of one interior genre. Which redesign most directly serves that revised task?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Recenter the streamgraph differently every week",
+        "explanation": "Additional baseline movement makes exact trend reading harder."
+      },
+      {
+        "id": "b",
+        "text": "Provide a line chart for the genre on a stable quantitative axis",
+        "explanation": "A stable positional scale makes its values and changes directly comparable."
+      },
+      {
+        "id": "c",
+        "text": "Remove the genre labels to create more space",
+        "explanation": "Removing identity does not solve the changing-baseline problem."
+      },
+      {
+        "id": "d",
+        "text": "Use the streamgraph's upper outline as the genre's time series",
+        "explanation": "That outline includes the baseline and other stacked components."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A streamgraph can emphasize overall composition and shape. A line chart or small multiple is a better starting point when the task shifts to precise component trends.",
+    "sources": [
+      {
+        "label": "W11 slide 23: streamgraphs and component comparisons",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p19"
+      }
+    ]
+  },
+  {
+    "id": "t11-19",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Observation versus temporal interpolation",
+    "relatedTopics": ["t07"],
+    "prompt": "A team replaces an hourly line with a smoothed curve. The curve suggests a brief turning point between two measurements. What should the analyst do before claiming a real reversal occurred?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Treat the turning point as a measurement because it is visible",
+        "explanation": "The display can introduce features that are not present in the observations."
+      },
+      {
+        "id": "b",
+        "text": "Delete the original samples so the curve is easier to interpret",
+        "explanation": "Hiding samples removes evidence needed to assess the interpolation."
+      },
+      {
+        "id": "c",
+        "text": "Check the observed samples and disclose the smoothing before making the claim",
+        "explanation": "This distinguishes a method-induced feature from evidence of a real reversal."
+      },
+      {
+        "id": "d",
+        "text": "Claim the reversal only if the curve uses a common y-axis",
+        "explanation": "A common axis improves scale comparability but does not validate an invented feature."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Interpolation and smoothing are modeling choices. Their visual features should not automatically be treated as observed temporal behavior.",
+    "sources": [
+      {
+        "label": "W11 slide 21: interpolation choices require explicit treatment",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p17"
+      }
+    ]
+  },
+  {
+    "id": "t11-20",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Spiral phase alignment",
+    "relatedTopics": [],
+    "prompt": "A proposed spiral places each successive year on a new turn and the twelve months at fixed angles. Which task best justifies this design, provided cycle length and direction are labeled?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inspect whether high values recur at a similar month across years",
+        "explanation": "A fixed monthly phase aligns recurring seasonal positions across turns."
+      },
+      {
+        "id": "b",
+        "text": "Read the exact difference between two annual totals",
+        "explanation": "A spiral makes exact aggregate magnitude comparisons less direct than aligned bars or a table."
+      },
+      {
+        "id": "c",
+        "text": "Determine a causal effect from the curve's shape alone",
+        "explanation": "Temporal repetition is not evidence sufficient for causality."
+      },
+      {
+        "id": "d",
+        "text": "Treat angle as exact elapsed time across the entire multiyear record",
+        "explanation": "The same angle repeats each year; turn identity is also needed for chronological location."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A spiral's benefit comes from recurring phase alignment. It trades straightforward chronological and magnitude reading for visibility of periodic structure.",
+    "sources": [
+      {
+        "label": "W11 slide 26: spiral visualization example",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.h6045ae6c6da71e30_0_393"
+      }
+    ]
+  },
+  {
+    "id": "t11-21",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Conditional event-time summaries",
+    "relatedTopics": ["t02", "t07"],
+    "prompt": "Eight visitors are observed for 60 minutes after arrival. Four purchase at the times listed; four have no recorded purchase by minute 60. Which summary is supported without assumptions about later behavior?",
+    "stimulus": {
+      "kind": "table",
+      "title": "Observed purchase times",
+      "columns": ["Visitor", "Minutes from arrival to purchase"],
+      "rows": [
+        ["A", 5],
+        ["B", 15],
+        ["C", 20],
+        ["D", 40]
+      ],
+      "note": "Synthetic data. The other four visitors have no observed purchase within the 60-minute window."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "All eight visitors have a mean purchase time of 10 minutes",
+        "explanation": "Dividing the buyers' time sum by eight implicitly assigns zero time to nonbuyers."
+      },
+      {
+        "id": "b",
+        "text": "All eight visitors have a mean purchase time of 40 minutes",
+        "explanation": "Assigning minute 60 as a purchase time to the four nonbuyers invents events."
+      },
+      {
+        "id": "c",
+        "text": "Among the four observed buyers, mean time to purchase is 20 minutes",
+        "explanation": "The observed times sum to 80, and the mean is conditional on the four observed purchases."
+      },
+      {
+        "id": "d",
+        "text": "The four nonbuyers will never purchase",
+        "explanation": "No event during follow-up does not establish that the event never occurs."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "The estimand is the mean among observed buyers, 80/4 = 20 minutes. It is neither an all-visitor mean nor proof of permanent nonpurchase for the remaining visitors.",
+    "sources": [
+      {
+        "label": "W11 slide 29: event alignment and included observations",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p24"
+      },
+      {
+        "label": "W8 slide 2: cohort and rate definitions",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      }
+    ]
+  },
+  {
+    "id": "t11-22",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Temporal selection and narrative evidence",
+    "relatedTopics": ["t13", "t09"],
+    "prompt": "An analyst selects days 4-6 and writes 'Activity rose throughout the recorded period.' The full record appears below. Which revision best preserves what the evidence supports?",
+    "stimulus": {
+      "kind": "lines",
+      "title": "Daily activity",
+      "xLabel": "Day number",
+      "yLabel": "Completed sessions",
+      "series": [
+        {
+          "name": "Sessions",
+          "values": [
+            { "x": 1, "y": 100 },
+            { "x": 2, "y": 120 },
+            { "x": 3, "y": 50 },
+            { "x": 4, "y": 60 },
+            { "x": 5, "y": 70 },
+            { "x": 6, "y": 80 }
+          ]
+        }
+      ],
+      "note": "Synthetic complete daily observations for days 1-6."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the claim because the selected line slopes upward",
+        "explanation": "A selected subset cannot establish a claim about the whole recorded period."
+      },
+      {
+        "id": "b",
+        "text": "Replace it with 'Activity fell every day'",
+        "explanation": "Several adjacent days show increases, so this reverses one overstatement into another."
+      },
+      {
+        "id": "c",
+        "text": "Hide days 1-3 and label the remaining chart 'Complete record'",
+        "explanation": "This falsely represents the selected subset as all available evidence."
+      },
+      {
+        "id": "d",
+        "text": "Say activity rose on days 4-6, retain the full-period reference, and disclose the selection",
+        "explanation": "The narrower observation is supported, while the reference exposes the earlier decline and lower ending level."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Window selection changes the claim's scope. The full series contains a decline after day 2 and ends below day 1, despite the final recovery.",
+    "sources": [
+      {
+        "label": "W11 slide 29: time filters change claims",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p24"
+      },
+      {
+        "label": "W12 slide 47: misleading framing",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1360"
+      }
+    ]
+  },
+  {
+    "id": "t11-23",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Exposure-weighted temporal averages",
+    "relatedTopics": ["t07"],
+    "prompt": "A report combines two nonoverlapping periods: 200 jobs over 20 operating days and 400 jobs over 10 operating days. Every operating day has complete records. What is the mean number of jobs per operating day over the combined period?",
+    "options": [
+      {
+        "id": "a",
+        "text": "20 jobs/day, computed as 600 jobs divided by 30 days",
+        "explanation": "Pooling counts and exposure weights the period rates by their numbers of days."
+      },
+      {
+        "id": "b",
+        "text": "25 jobs/day, the unweighted mean of 10 and 40",
+        "explanation": "This gives equal weight to periods with unequal durations."
+      },
+      {
+        "id": "c",
+        "text": "30 jobs/day, the difference between the period rates",
+        "explanation": "A rate difference measures change, not the combined daily average."
+      },
+      {
+        "id": "d",
+        "text": "50 jobs/day, the sum of the period rates",
+        "explanation": "Rates from disjoint periods are not added to obtain a pooled average."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "The combined denominator is total operating days. Equivalently, (20 × 10 + 10 × 40)/30 = 20 jobs/day; an average of period averages needs duration weights.",
+    "sources": [
+      {
+        "label": "W11 slide 17: temporal measure definition",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p16"
+      },
+      {
+        "label": "W11 slide 37: meaningful denominators",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      }
+    ]
+  },
+  {
+    "id": "t11-24",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Space-time cube occlusion",
+    "relatedTopics": ["t12", "t05"],
+    "prompt": "A space-time cube places vehicle locations on two spatial dimensions and time vertically. Some trajectories disappear behind others in the current view. The task is to compare routes and revisit particular times. Which addition most directly addresses the interpretive problem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Treat all hidden trajectories as vehicles that stopped moving",
+        "explanation": "Occlusion is a display limitation, not evidence of stopped movement."
+      },
+      {
+        "id": "b",
+        "text": "Provide a coordinated 2D reference and controllable time selection",
+        "explanation": "These offer a less occluded route view and a recoverable temporal reference."
+      },
+      {
+        "id": "c",
+        "text": "Animate rotation continuously with no pause",
+        "explanation": "Uncontrolled motion adds memory demands and makes particular comparisons hard to revisit."
+      },
+      {
+        "id": "d",
+        "text": "Remove axis labels so the cube has more space",
+        "explanation": "This obscures the spatial and temporal semantics without revealing hidden trajectories."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Three-dimensional trajectories can reveal structure but also hide marks. Alternative views, pause, and time controls help users inspect evidence rather than infer from visibility alone.",
+    "sources": [
+      {
+        "label": "W11 slide 53: animation and space-time cubes",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p36"
+      }
+    ]
+  },
+  {
+    "id": "t11-25",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Repeated positions in paired temporal measures",
+    "relatedTopics": ["t08"],
+    "prompt": "These labeled observations will be connected in time order t1 → t2 → t3. Which interpretation is warranted?",
+    "stimulus": {
+      "kind": "scatter",
+      "title": "Three successive operating states",
+      "xLabel": "Energy use (kWh)",
+      "yLabel": "Output (units)",
+      "points": [
+        { "x": 10, "y": 20, "label": "t1" },
+        { "x": 30, "y": 25, "label": "t2" },
+        { "x": 10, "y": 40, "label": "t3" }
+      ],
+      "note": "Synthetic observations at consecutive one-hour intervals. The displayed points are labeled by temporal order."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Energy returns to its initial value while output ends higher",
+        "explanation": "t1 and t3 share x = 10, but their output values are 20 and 40."
+      },
+      {
+        "id": "b",
+        "text": "t1 and t3 are the same observation because their x-values match",
+        "explanation": "The dates and y-values differ; equal x does not imply identical states."
+      },
+      {
+        "id": "c",
+        "text": "Output falls after t2 because the path would move left",
+        "explanation": "Leftward movement means decreasing energy; output rises from 25 to 40."
+      },
+      {
+        "id": "d",
+        "text": "The path proves reducing energy caused output to increase",
+        "explanation": "Temporal paired change alone does not establish a causal mechanism."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Each axis retains its measured meaning. A returning x-coordinate can coexist with a different y-coordinate at a later time, which is one reason path direction needs explicit cues.",
+    "sources": [
+      {
+        "label": "W11 slide 28: paired change and temporal path order",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p22"
+      }
+    ]
+  },
+  {
+    "id": "t11-26",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Elapsed coverage versus summed durations",
+    "relatedTopics": ["t02"],
+    "prompt": "Two alarms concern the same system. The question is how long at least one alarm was active, counting simultaneous alarms only once. What is the answer?",
+    "stimulus": {
+      "kind": "timeline",
+      "title": "Overlapping system alarms",
+      "xLabel": "Minutes since monitoring began",
+      "events": [
+        { "label": "Alarm A", "start": 0, "end": 15 },
+        { "label": "Alarm B", "start": 5, "end": 20 }
+      ],
+      "note": "Synthetic alarm intervals for one monitored system."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "30 minutes",
+        "explanation": "Adding durations counts the 10-minute overlap twice."
+      },
+      {
+        "id": "b",
+        "text": "10 minutes",
+        "explanation": "That is the duration of simultaneous activity, not activity of at least one alarm."
+      },
+      {
+        "id": "c",
+        "text": "20 minutes",
+        "explanation": "The union runs continuously from minute 0 through minute 20."
+      },
+      {
+        "id": "d",
+        "text": "15 minutes",
+        "explanation": "That is the duration of either individual alarm and misses part of the union."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "The aggregation must match the question. Sum of alarm durations is 30 alarm-minutes, intersection is 10 minutes, and union is 30 - 10 = 20 elapsed minutes.",
+    "sources": [
+      {
+        "label": "W11 slide 25: temporal intervals and overlap",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p21"
+      }
+    ]
+  },
+  {
+    "id": "t11-27",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Temporal composition changes",
+    "relatedTopics": ["t07", "t08"],
+    "prompt": "Every visitor has the same complete seven-day follow-up. A dashboard reports an overall purchase percentage falling between periods. Which interpretation accounts for both the overall trend and the device-specific results?",
+    "stimulus": {
+      "kind": "table",
+      "title": "Visitors and purchases by period",
+      "columns": ["Period", "Device", "Visitors", "Buyers"],
+      "rows": [
+        ["Early", "Mobile", 10, 1],
+        ["Early", "Desktop", 90, 72],
+        ["Late", "Mobile", 90, 18],
+        ["Late", "Desktop", 10, 9]
+      ],
+      "note": "Synthetic disjoint visitor cohorts. Each visitor uses exactly one listed device category."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Both device-specific percentages fell, explaining the overall decline",
+        "explanation": "Mobile rises from 10% to 20%, and desktop from 80% to 90%."
+      },
+      {
+        "id": "b",
+        "text": "The overall percentage must have increased because both device percentages increased",
+        "explanation": "The device weights change substantially across periods."
+      },
+      {
+        "id": "c",
+        "text": "The discrepancy proves a calculation error; pooled and subgroup trends must agree",
+        "explanation": "Different subgroup weights can yield a pooled trend opposite to both subgroup trends."
+      },
+      {
+        "id": "d",
+        "text": "The overall percentage falls from 73% to 27% while both device percentages rise; the visitor mix shifts toward mobile",
+        "explanation": "Late visitors are mostly in the lower-rate device group, so the weighted aggregate falls despite within-group increases."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Early buyers total 1 + 72 = 73 of 100; late buyers total 18 + 9 = 27 of 100. Device-specific rates improve, but changing weights alter the pooled temporal comparison. No causal explanation is established.",
+    "sources": [
+      {
+        "label": "W8 slide 2: cohort and rate definitions",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "W11 slide 29: observations supporting temporal claims",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p24"
+      }
+    ]
+  },
+  {
+    "id": "t11-28",
+    "topic": "t11",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Choosing temporal references for competing explanations",
+    "relatedTopics": ["t09", "t13"],
+    "prompt": "Stores launch a promotion on different dates. Sales often rise near a shared holiday. An event-aligned average shows sales rising after launch, and a manager claims the promotion caused the rise. Which analysis design best addresses the unresolved temporal ambiguity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hide launch dates and retain only the average curve",
+        "explanation": "This conceals whether event-relative time overlaps shared calendar effects."
+      },
+      {
+        "id": "b",
+        "text": "Retain both event-relative and calendar-date views with consistent store inclusion, and examine suitable comparison stores before a causal claim",
+        "explanation": "The two references expose different timing patterns, while comparison evidence is needed to assess alternative explanations."
+      },
+      {
+        "id": "c",
+        "text": "Increase smoothing until the post-launch trend is clearer",
+        "explanation": "Smoothing cannot separate promotion effects from holiday timing."
+      },
+      {
+        "id": "d",
+        "text": "Stack all stores so that every launch shares a single calendar date",
+        "explanation": "Stores launched on different dates; stacking does not change that fact or establish causality."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Event alignment supports comparison around launch, but can obscure shared calendar influences and changing cohort composition. Keeping both references supports investigation; a descriptive aligned curve alone is insufficient for causality.",
+    "sources": [
+      {
+        "label": "W11 slide 29: alignment must preserve original dates",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p24"
+      },
+      {
+        "label": "W12 slide 17: observation versus causal interpretation",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      }
+    ]
+  },
+  {
+    "id": "t11-29",
+    "topic": "t11",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Marks for events and intervals",
+    "relatedTopics": ["t04"],
+    "prompt": "A timeline must show a power failure recorded at 10:12 and a repair from 10:20 to 11:05. Specify a suitable mark for each, explain what its position or extent represents, and state whether the failure timestamp establishes the outage's duration.",
+    "modelAnswer": "Use a point or event marker at 10:12 for the recorded failure. Use a segment from 10:20 to 11:05 for the repair, with horizontal extent representing its 45-minute duration. The failure timestamp alone gives an occurrence time, not the outage's ending time or duration.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Places a point or equivalent instant-event marker at 10:12.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Uses an interval mark spanning 10:20-11:05 and identifies its extent as repair duration (45 minutes).",
+        "weight": 2
+      },
+      {
+        "id": "c3",
+        "text": "States that outage duration cannot be inferred from the failure timestamp alone.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Instant events and intervals encode different temporal information. A later repair interval does not automatically define the complete outage interval.",
+    "sources": [
+      {
+        "label": "W11 slide 25: events and durations need different marks",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p21"
+      }
+    ]
+  },
+  {
+    "id": "t11-30",
+    "topic": "t11",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Temporal chart choice follows the task",
+    "relatedTopics": ["t03", "t04"],
+    "prompt": "A dataset contains daily museum visits for three complete years. Choose an initial view for each task: (1) inspect recurring weekday patterns and (2) compare the three annual totals. Justify each choice in terms of the comparison it enables.",
+    "modelAnswer": "For weekday patterns, use a calendar heatmap with weekday columns and week rows, or an equivalent view that aligns weekdays across weeks. For annual totals, aggregate visits by year and use bars with a common zero baseline or a table. Calendar alignment exposes repetition; aligned lengths or explicit numbers make total magnitudes easier to compare.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Chooses a view that aligns recurring weekdays and explains how that reveals repetition.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Aggregates by year and chooses aligned bars, dots, or a table with a valid justification for comparing totals.",
+        "weight": 2
+      }
+    ],
+    "explanation": "The same temporal data can require different aggregation levels and encodings. A calendar view is useful only when calendar structure contributes to the task.",
+    "sources": [
+      {
+        "label": "W11 slide 24: recurring weekday patterns",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p20"
+      },
+      {
+        "label": "W11 slide 32: task-based chart choice",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p26"
+      }
+    ]
+  },
+  {
+    "id": "t11-31",
+    "topic": "t11",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Timeline evidence and scheduling constraints",
+    "relatedTopics": [],
+    "prompt": "A single technician must perform both tasks and cannot work on two tasks simultaneously. Use the schedule to identify the conflict and its duration. Then explain whether the graphic alone establishes that Inspection depends on Setup.",
+    "stimulus": {
+      "kind": "timeline",
+      "title": "Proposed technician schedule",
+      "xLabel": "Minutes since 09:00",
+      "events": [
+        { "label": "Setup", "start": 0, "end": 80 },
+        { "label": "Inspection", "start": 60, "end": 100 }
+      ],
+      "note": "Synthetic proposed intervals. No dependency links are encoded."
+    },
+    "modelAnswer": "The tasks overlap from minute 60 to minute 80, a 20-minute conflict for the single technician. At least one task must be rescheduled or the staffing constraint changed. Their placement and names do not encode a dependency; an explicit dependency field or domain information is needed to assert that Inspection requires Setup.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies the overlap as minutes 60-80, lasting 20 minutes.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Explains the conflict using the stated single-technician constraint.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Rejects an inferred dependency without explicit dependency evidence.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A timeline establishes overlap and order, while resource and dependency constraints come from additional data or stated assumptions.",
+    "sources": [
+      {
+        "label": "W11 slide 25: timeline order, duration, and overlap",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p21"
+      }
+    ]
+  },
+  {
+    "id": "t11-32",
+    "topic": "t11",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Connected scatterplots versus aligned time series",
+    "relatedTopics": ["t08"],
+    "prompt": "A connected scatterplot shows temperature on x and electricity demand on y for successive hours. An analyst wants to know whether demand peaked before or after temperature. Explain the difficulty and propose a view that makes this task easier while preserving both variables.",
+    "modelAnswer": "Neither axis encodes time, so the reader must trace the path and recover dates or hours to compare peak timing. Use two line charts with the same hour axis, one for temperature and one for demand, with units on their own vertical axes. Aligned time positions reveal the temporal ordering of the peaks. If retaining the connected scatterplot, add time labels or direction cues as supplementary context.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains that time orders the connected path but is not an axis.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Proposes two time series with a common aligned time axis and separately identified measurement units.",
+        "weight": 2
+      },
+      {
+        "id": "c3",
+        "text": "Explains how aligned peak positions answer before/after without inferring causality.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A representation that supports paired-variable evolution may impose unnecessary effort on a question about temporal order. Separate aligned time series directly encode that order.",
+    "sources": [
+      {
+        "label": "W11 slide 28: connected scatterplots and aligned lines",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p22"
+      }
+    ]
+  },
+  {
+    "id": "t11-33",
+    "topic": "t11",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Observed zero versus missing temporal data",
+    "relatedTopics": ["t02", "t06"],
+    "prompt": "A calendar dashboard gives both a verified day with zero transactions and a day when logging failed the same pale fill and tooltip value '0'. Explain the interpretation problem and specify a repair that works without relying on color alone.",
+    "modelAnswer": "An observed zero means logging succeeded and no transactions occurred; logging failure means the count is unknown. Making them identical falsely turns missingness into inactivity. Reserve the quantitative scale and numeric 0 for verified zeros. Give missing dates a separate labeled state, such as an NA label or pattern plus a legend explanation, and expose the logging status in accessible details.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Distinguishes observed zero from unknown values caused by logging failure.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Proposes separate missing-data treatment and a non-color cue such as NA text or a pattern with a legend.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Keeps real zeros on the quantitative scale and avoids inserting false numeric measurements.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A consistent calendar scale cannot compensate for incorrect data semantics. Missingness must remain distinguishable from the smallest observed value.",
+    "sources": [
+      {
+        "label": "W11 slide 21: explicit handling of gaps",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p17"
+      },
+      {
+        "label": "W11 slide 24: calendar values and encoding",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p20"
+      }
+    ]
+  },
+  {
+    "id": "t11-34",
+    "topic": "t11",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Animation and visual memory",
+    "relatedTopics": ["t05", "t09"],
+    "prompt": "An animation cycles through twelve monthly maps. A planner must compare January with September precisely, but the animation has no controls and each frame disappears. Propose two concrete changes and explain the comparison problem each addresses.",
+    "modelAnswer": "Add pause and a scrubber or direct month selection so the planner can inspect and revisit the target dates. Add a persistent reference frame or side-by-side January and September maps, with consistent legends, so comparison does not depend on remembering a vanished frame. Small multiples of all months are another valid simultaneous alternative.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Adds pause plus a way to revisit a specific time and explains recoverable inspection.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Adds a persistent or simultaneous reference with consistent encodings and explains reduced memory burden.",
+        "weight": 2
+      }
+    ],
+    "explanation": "Animation makes sequence visible but shifts comparison into memory. Controls and simultaneous references support deliberate, repeatable comparisons.",
+    "sources": [
+      {
+        "label": "W11 slide 53: animation memory cost and reference views",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p36"
+      },
+      {
+        "label": "W11 slide 51: common bins across time",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p35"
+      }
+    ]
+  },
+  {
+    "id": "t11-35",
+    "topic": "t11",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Baseline choice and temporal comparisons",
+    "relatedTopics": ["t07", "t13"],
+    "prompt": "A seasonal business reports 100 orders in November and 120 in December this year. Last year it reported 90 in November and 135 in December. Compute each year's November-to-December percentage change. Explain why 'orders rose, so the new campaign worked' is not established, and propose a display for comparing the seasonal changes.",
+    "modelAnswer": "This year's increase is (120 - 100)/100 = 20%; last year's is (135 - 90)/90 = 50%. Orders rose in both years, with a smaller relative seasonal increase this year. These observations do not isolate a campaign effect because seasonality and other differences remain. Use aligned monthly lines or small multiples with common scales, retaining the year labels and original counts; percentage-change labels can supplement them.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Calculates 20% for this year and 50% for last year using the respective November baselines.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Identifies seasonality or other uncontrolled differences as preventing the causal conclusion.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Proposes an aligned comparison retaining time, year, units, and comparable scales.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A rise within one selected window is a descriptive result. A previous seasonal comparison supplies context but still does not by itself identify the campaign's causal effect.",
+    "sources": [
+      {
+        "label": "W12 slide 16: percentage change and baseline",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1913"
+      },
+      {
+        "label": "W11 slide 22: temporal small multiples",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p18"
+      },
+      {
+        "label": "W12 slide 17: causal limits",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      }
+    ]
+  },
+  {
+    "id": "t11-36",
+    "topic": "t11",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Comparable follow-up windows",
+    "relatedTopics": ["t02", "t07"],
+    "prompt": "A file ends on day 30. A dashboard compares 'purchase within seven elapsed days of signup' for users who signed up on day 10 and day 29. It counts every user without a recorded purchase as a seven-day nonbuyer. Explain the bias and specify a defensible inclusion rule and display disclosure. Assume continuous logging up to the cutoff.",
+    "modelAnswer": "Day-29 users have only one day of observed follow-up, so some have not had the opportunity to complete seven days. Classifying them as seven-day nonbuyers confounds outcome with observation length. For a simple complete-window comparison, include only users whose signup time plus seven days is no later than the cutoff, equivalent to signup by day 23 under these day coordinates. Show the seven-day definition, cutoff, eligible cohort count, and excluded incomplete-window count. A method that explicitly handles incomplete follow-up is also defensible if its assumptions are stated.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains unequal follow-up and why absence of an observed purchase is not a completed seven-day nonpurchase outcome.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Defines a complete seven-day eligibility rule or a clearly justified alternative handling incomplete follow-up.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Discloses cutoff/window definition and included or excluded cohort counts.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Alignment at signup does not create missing follow-up. Temporal comparison requires explicit observation windows and cohort definitions.",
+    "sources": [
+      {
+        "label": "W11 slide 29: temporal inclusion and event alignment",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p24"
+      },
+      {
+        "label": "W8 slide 2: cohort definition and size",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      }
+    ]
+  },
+  {
+    "id": "t11-37",
+    "topic": "t11",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Temporal aggregation hides peaks",
+    "relatedTopics": ["t09", "t07"],
+    "prompt": "The service has capacity for 40 jobs per day and cannot carry unfinished work into the next day. Calculate the weekly total and mean. Explain why displaying only the weekly mean would be inadequate for deciding whether daily capacity was sufficient, and propose a useful overview-detail design.",
+    "stimulus": {
+      "kind": "lines",
+      "title": "One week of daily jobs",
+      "xLabel": "Day number within week",
+      "yLabel": "Jobs requested",
+      "series": [
+        {
+          "name": "Daily jobs",
+          "values": [
+            { "x": 1, "y": 10 },
+            { "x": 2, "y": 10 },
+            { "x": 3, "y": 10 },
+            { "x": 4, "y": 80 },
+            { "x": 5, "y": 10 },
+            { "x": 6, "y": 10 },
+            { "x": 7, "y": 10 }
+          ]
+        }
+      ],
+      "note": "Synthetic complete daily requests. Each job requires one unit of the stated daily capacity."
+    },
+    "modelAnswer": "The total is 6 × 10 + 80 = 140 jobs and the daily mean is 140/7 = 20. Although the mean is below 40, day 4 requires 80 jobs, exceeding capacity by 40. With no carryover allowed, the mean cannot establish sufficiency. Retain an aggregate overview but link it to daily values, expose the aggregation level, and show or label the capacity threshold.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes total 140 jobs and mean 20 jobs/day.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Identifies day 4's 80 jobs and 40-job capacity excess under the no-carryover constraint.",
+        "weight": 2
+      },
+      {
+        "id": "c3",
+        "text": "Proposes visible daily detail linked to an overview with aggregation and capacity context.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Temporal aggregation can remove the variation that determines an operational decision. A suitable detail level depends on the task and capacity constraints.",
+    "sources": [
+      {
+        "label": "W11 slide 21: line charts expose temporal changes",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p17"
+      },
+      {
+        "label": "W10 slide 7: abstract and elaborate",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p6"
+      }
+    ]
+  },
+  {
+    "id": "t11-38",
+    "topic": "t11",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Preserving totals and component trends",
+    "relatedTopics": ["t04", "t09"],
+    "prompt": "A team tracks daily requests in six categories. Management needs total workload and composition, while category owners need precise comparisons of their own trends. Design coordinated views that address both tasks and explain one limitation of using only a stacked area or streamgraph.",
+    "modelAnswer": "Use a stacked area with a fixed zero baseline for nonnegative category counts to show total workload and composition. Pair it with aligned category line charts or small multiples using common time axes and comparable value scales. Link time selection and category identity across views. Interior stacked bands have moving baselines, and a streamgraph additionally moves the stack's baseline, so following a top boundary does not directly reveal a component's trend.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Provides an explicit total/composition view with valid nonnegative additive counts.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Provides a stable-baseline component view with comparable temporal axes/scales.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains the interior-band or streamgraph baseline limitation correctly.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Specifies consistent category identity and time selection across the views.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Complementary views can preserve useful aggregate structure while reducing the baseline problem for component comparisons.",
+    "sources": [
+      {
+        "label": "W11 slide 23: stacked-area tradeoffs",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p19"
+      },
+      {
+        "label": "W11 slide 54: coordinated identities and state",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p37"
+      }
+    ]
+  },
+  {
+    "id": "t11-39",
+    "topic": "t11",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "Temporal joins and measurement comparability",
+    "relatedTopics": ["t02", "t07"],
+    "prompt": "A dashboard overlays daily requests with a cumulative 'requests resolved since Monday' series. It claims that the service kept up each day whenever the cumulative resolved line is above daily requests. Explain why that comparison fails. Specify the transformation or additional data needed for a valid daily comparison, and state what else is needed to infer backlog.",
+    "modelAnswer": "Daily requests are a period count, while cumulative resolutions include work from previous days. Their heights do not represent comparable daily quantities. Convert cumulative resolutions to daily increments by differencing successive end-of-day totals, using the starting cumulative value and consistent day boundaries. Alternatively compare cumulative arrivals and cumulative resolutions with matching definitions. Backlog requires the starting backlog and compatible coverage of requests and resolutions; daily totals alone do not identify which jobs were completed or guarantee that newly arriving work was cleared that day.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies the mismatch between a daily count and a cumulative count.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Specifies correct differencing with a starting value and aligned time boundaries, or a valid matched cumulative comparison.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Requires starting backlog and compatible populations/definitions to compute remaining work.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Separates aggregate balance from evidence that particular new jobs were resolved the same day.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Sharing an axis does not make measures comparable. Temporal aggregation and record definitions must align before the visual comparison supports an operational claim.",
+    "sources": [
+      {
+        "label": "W11 slide 17: temporal measures support different questions",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p16"
+      },
+      {
+        "label": "W11 slide 54: shared units and identity",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p37"
+      }
+    ]
+  },
+  {
+    "id": "t11-40",
+    "topic": "t11",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "Comparable spatiotemporal rates",
+    "relatedTopics": ["t12", "t07", "t09"],
+    "prompt": "A transit dashboard compares monthly boardings by zone. Months have different numbers of service days, eligible populations differ, and each monthly map currently fits its own color scale. Users need to compare boardings per 1,000 eligible people per service day across both zones and months. Define the derived measure and design a defensible comparison, including one limit on interpreting it.",
+    "modelAnswer": "For each zone-month, compute boardings × 1000 / (eligible people × service days), assuming the eligible population is appropriate and stable within that month. Use repeated maps with a shared color domain or bins, or aligned temporal small multiples, and label the full unit. Keep month, zone, numerator, denominators, and active filters available. If population varies within a month, use a compatible exposure calculation rather than silently treating it as constant. Repeated boardings mean this rate is not the percentage of people who rode, and it does not alone establish service quality or unmet demand.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Defines boardings × 1000 / (eligible people × service days) with a compatible population/exposure assumption.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Uses common quantitative scales or map bins across the comparison.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Preserves full units, time/zone identity, denominators, and active selection context.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "States a valid limitation, such as repeated boardings not equaling unique-rider participation or a causal service-quality claim.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Temporal and geographic normalization can be combined, but the resulting measure must retain both denominators and stable visual semantics across views.",
+    "sources": [
+      {
+        "label": "W11 slide 37: normalized geographic measures",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      },
+      {
+        "label": "W11 slide 51: common scales across weeks",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p35"
+      },
+      {
+        "label": "W11 slide 29: visible time-filter state",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p24"
+      }
+    ]
+  }
+]

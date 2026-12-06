@@ -1,0 +1,1779 @@
+[
+  {
+    "id": "t12-01",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Geography as part of the analytical task",
+    "relatedTopics": ["t03"],
+    "prompt": "A dataset lists neighborhood names, facility locations, and visit counts. Which question most directly needs geographic position?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Which neighborhood has the highest visit count?",
+        "explanation": "Ranking counts is usually easier with aligned bars or a table; location is not essential."
+      },
+      {
+        "id": "b",
+        "text": "What is the total number of visits?",
+        "explanation": "A total can be calculated without a spatial layout."
+      },
+      {
+        "id": "c",
+        "text": "How strongly are visit counts associated with staffing hours?",
+        "explanation": "A scatterplot can assign both axes to the two measures."
+      },
+      {
+        "id": "d",
+        "text": "Where are neighborhoods far from any facility?",
+        "explanation": "This question depends on spatial location and distance context."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A map is justified when location contributes to the task. Place names alone do not require using positional channels for geography.",
+    "sources": [
+      {
+        "label": "W11 slide 32: when a map helps",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p26"
+      }
+    ]
+  },
+  {
+    "id": "t12-02",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Spatial data primitives",
+    "relatedTopics": ["t02"],
+    "prompt": "Which pairing correctly matches a spatial entity to a suitable representation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stops as points, routes as lines, service zones as polygons, and travel time across space as a field",
+        "explanation": "These distinguish locations, paths, bounded regions, and a continuously varying surface."
+      },
+      {
+        "id": "b",
+        "text": "Stops as fields and all travel-time surfaces as single points",
+        "explanation": "A field varies over space, while a single point cannot express that full surface."
+      },
+      {
+        "id": "c",
+        "text": "All four must be polygons because the display is a map",
+        "explanation": "Maps can combine different spatial structures; polygons are not mandatory for every entity."
+      },
+      {
+        "id": "d",
+        "text": "Routes as unrelated categorical values with no geometry or connections",
+        "explanation": "This loses the spatial path or connectivity needed to represent a route."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Spatial data has different structures, and those structures constrain appropriate marks and interpretations.",
+    "sources": [
+      {
+        "label": "W11 slide 31: points, lines, areas, and fields",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p25"
+      }
+    ]
+  },
+  {
+    "id": "t12-03",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Equal-area projections",
+    "relatedTopics": [],
+    "prompt": "A world map is intended to compare how much land area different regions occupy. Which projection property directly supports that comparison?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Preserving every pairwise distance everywhere",
+        "explanation": "No flat world map preserves every distance everywhere."
+      },
+      {
+        "id": "b",
+        "text": "Preserving local angles alone",
+        "explanation": "Conformality does not guarantee preservation of relative area."
+      },
+      {
+        "id": "c",
+        "text": "Preserving relative areas",
+        "explanation": "An equal-area projection maintains area ratios, which matches the stated task."
+      },
+      {
+        "id": "d",
+        "text": "Making the map rectangular",
+        "explanation": "The outer frame's shape does not establish which geographic properties are preserved."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Projection choice should preserve the property needed by the task. Equal-area does not imply distortion-free shape or distance.",
+    "sources": [
+      {
+        "label": "W11 slide 33: projection properties",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p27"
+      }
+    ]
+  },
+  {
+    "id": "t12-04",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Conformal projection limits",
+    "relatedTopics": [],
+    "prompt": "A map is described as conformal. Which conclusion follows from that description?",
+    "options": [
+      {
+        "id": "a",
+        "text": "All countries have their correct relative areas",
+        "explanation": "Conformality concerns local angles, not global area ratios."
+      },
+      {
+        "id": "b",
+        "text": "Local angles are preserved, but global area preservation is not guaranteed",
+        "explanation": "This is the relevant distinction between conformal and equal-area properties."
+      },
+      {
+        "id": "c",
+        "text": "Every straight map segment equals the corresponding real-world distance",
+        "explanation": "A global distance guarantee does not follow from conformality."
+      },
+      {
+        "id": "d",
+        "text": "No distortion occurs anywhere on the map",
+        "explanation": "Flattening the globe necessarily introduces distortion."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Projection names specify particular preservation properties. They should not be treated as claims of universal geographic accuracy.",
+    "sources": [
+      {
+        "label": "W11 slide 33: conformal versus equal-area",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p27"
+      }
+    ]
+  },
+  {
+    "id": "t12-05",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Choropleth denominators",
+    "relatedTopics": ["t07"],
+    "prompt": "District populations differ greatly. A map is meant to compare recorded library visits relative to resident population, rather than total workload. Which fill measure matches that task?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Recorded visits per 1,000 residents",
+        "explanation": "This normalizes the event count by the population named in the task."
+      },
+      {
+        "id": "b",
+        "text": "Total recorded visits only",
+        "explanation": "Totals answer a volume question and can mainly reflect population differences."
+      },
+      {
+        "id": "c",
+        "text": "District land area",
+        "explanation": "Land area is neither the visit count nor the requested population denominator."
+      },
+      {
+        "id": "d",
+        "text": "Alphabetical position of the district name",
+        "explanation": "An identifier ordering does not encode use intensity."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A meaningful denominator depends on the question. Visits per population measures event intensity and should not be mislabeled as the fraction of unique visitors.",
+    "sources": [
+      {
+        "label": "W11 slide 37: meaningful denominators",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      }
+    ]
+  },
+  {
+    "id": "t12-06",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Proportional-symbol area",
+    "relatedTopics": ["t04", "t05"],
+    "prompt": "A proportional-symbol map uses circle AREA to encode orders. A location with 100 orders gets a circle of radius 4 pixels. What radius should a location with 400 orders receive?",
+    "options": [
+      {
+        "id": "a",
+        "text": "16 pixels",
+        "explanation": "Multiplying radius by four multiplies area by sixteen, overstating the ratio."
+      },
+      {
+        "id": "b",
+        "text": "4 pixels",
+        "explanation": "Equal radii encode equal areas, not four times the orders."
+      },
+      {
+        "id": "c",
+        "text": "2 pixels",
+        "explanation": "Halving radius quarters the area and reverses the magnitude relationship."
+      },
+      {
+        "id": "d",
+        "text": "8 pixels",
+        "explanation": "Doubling radius multiplies area by four, matching 400/100."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Circle area is proportional to radius squared. Therefore radius scales with the square root of the data ratio: 4 × sqrt(400/100) = 8.",
+    "sources": [
+      {
+        "label": "W6 slide 109: sized geographic symbols",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_745"
+      },
+      {
+        "label": "W11 slide 48: proportional-symbol map example",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.h6045ae6c6da71e30_0_620"
+      }
+    ]
+  },
+  {
+    "id": "t12-07",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Cartogram semantics",
+    "relatedTopics": ["t04"],
+    "prompt": "A cartogram resizes regions so that displayed area represents eligible population. What does a region's displayed area now mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Its original physical land area",
+        "explanation": "The cartogram deliberately replaces geographic area with the thematic variable."
+      },
+      {
+        "id": "b",
+        "text": "Its eligible population, according to the cartogram's size scale",
+        "explanation": "The area encoding is now population, even though the shapes retain geographic references."
+      },
+      {
+        "id": "c",
+        "text": "Its exact distance from the capital",
+        "explanation": "Area does not encode distance, and cartogram layouts can distort distance."
+      },
+      {
+        "id": "d",
+        "text": "Its rate of service use, regardless of the data supplied",
+        "explanation": "The specified variable is population, not service use divided by population."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A cartogram exchanges some geographic fidelity for thematic emphasis. Its legend must make the area variable explicit.",
+    "sources": [
+      {
+        "label": "W11 slide 39: cartogram area and layout tradeoffs",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p31"
+      }
+    ]
+  },
+  {
+    "id": "t12-08",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "foundation",
+    "concept": "Geofacet layout",
+    "relatedTopics": ["t11"],
+    "prompt": "A designer places one small monthly line chart per region in a grid that roughly follows the regions' geographic arrangement. Which description best fits this view?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A conformal projection preserving all local angles",
+        "explanation": "A grid of charts does not provide that geographic projection guarantee."
+      },
+      {
+        "id": "b",
+        "text": "A choropleth whose exact boundaries encode monthly values",
+        "explanation": "Values are in repeated line charts, not region fills."
+      },
+      {
+        "id": "c",
+        "text": "A geofacet that trades exact geometry for repeated comparisons with approximate geographic context",
+        "explanation": "This describes the grid's spatial role and the small charts' comparison role."
+      },
+      {
+        "id": "d",
+        "text": "A route diagram that encodes transfers between regions",
+        "explanation": "Grid proximity does not establish a transport connection."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Geofacets preserve approximate spatial arrangement while making room for consistent small charts. Grid distance is not geographic distance.",
+    "sources": [
+      {
+        "label": "W11 slide 39: geographic small multiples",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p31"
+      }
+    ]
+  },
+  {
+    "id": "t12-09",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Schematic maps preserve connectivity selectively",
+    "relatedTopics": ["t10"],
+    "prompt": "This schematic encodes direct service links, without travel distances or times. Which statement is supported?",
+    "stimulus": {
+      "kind": "network",
+      "title": "Schematic service connections",
+      "nodes": [
+        { "id": "A", "label": "A", "x": 10, "y": 45 },
+        { "id": "B", "label": "B", "x": 40, "y": 45 },
+        { "id": "C", "label": "C", "x": 85, "y": 20 },
+        { "id": "D", "label": "D", "x": 60, "y": 80 }
+      ],
+      "edges": [
+        { "from": "A", "to": "B" },
+        { "from": "B", "to": "C" },
+        { "from": "B", "to": "D" }
+      ],
+      "directed": false,
+      "note": "Synthetic network. Coordinates are schematic; each edge means a direct bidirectional service connection."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "B-C takes longer than A-B because it is drawn longer",
+        "explanation": "Drawn length has no travel-time semantics in the stated schematic."
+      },
+      {
+        "id": "b",
+        "text": "Travel from A to C can follow A-B-C using two direct links",
+        "explanation": "Those two edges are explicitly represented."
+      },
+      {
+        "id": "c",
+        "text": "C and D have direct service because they look nearby",
+        "explanation": "Spatial proximity on this layout is not an edge."
+      },
+      {
+        "id": "d",
+        "text": "A is west of B in real geography",
+        "explanation": "The coordinates are arbitrary schematic placements, not a geographic reference."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A schematic route map can preserve connection and stop order while sacrificing geographic distance. Interpret only the properties the encoding promises.",
+    "sources": [
+      {
+        "label": "W11 slide 40: route-map connectivity",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p32"
+      }
+    ]
+  },
+  {
+    "id": "t12-10",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Replacing a map for magnitude ranking",
+    "relatedTopics": ["t04", "t05"],
+    "prompt": "An analyst replaces a regional map with this view because the current task is to rank regions by repairs completed. Why is the replacement appropriate?",
+    "stimulus": {
+      "kind": "bars",
+      "title": "Completed repairs by region",
+      "xLabel": "Repairs completed",
+      "yLabel": "Region",
+      "values": [
+        { "label": "Harbor", "value": 90 },
+        { "label": "Hill", "value": 65 },
+        { "label": "Valley", "value": 40 }
+      ],
+      "note": "Synthetic totals for one common reporting period. Region names identify categories."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "It preserves each region's geographic size more accurately",
+        "explanation": "Bars do not preserve geographic size; that is not the present task."
+      },
+      {
+        "id": "b",
+        "text": "It establishes why Harbor completed more repairs",
+        "explanation": "Ranking totals does not identify their causes."
+      },
+      {
+        "id": "c",
+        "text": "Aligned lengths and visible values support ranking without using position for geography",
+        "explanation": "The view directly encodes magnitude on a common quantitative scale."
+      },
+      {
+        "id": "d",
+        "text": "It converts the counts into per-person rates automatically",
+        "explanation": "No population denominator is provided or applied."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Losing geographic geometry can improve a nonspatial comparison. The change serves the ranking task while leaving other questions, such as spatial coverage, for a map.",
+    "sources": [
+      {
+        "label": "W11 slide 32: ranking uses a sorted bar chart",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p26"
+      }
+    ]
+  },
+  {
+    "id": "t12-11",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Count rankings versus normalized rankings",
+    "relatedTopics": ["t07"],
+    "prompt": "Which comparison follows from the table? Count repeat library visits as separate visits; do not interpret them as unique visitors.",
+    "stimulus": {
+      "kind": "table",
+      "title": "Library use by service district",
+      "columns": ["District", "Recorded visits", "Residents"],
+      "rows": [
+        ["North", 600, 3000],
+        ["South", 1000, 10000]
+      ],
+      "note": "Synthetic complete counts for the same period and compatible resident populations."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "South has more visits, but North has more visits per 1,000 residents",
+        "explanation": "South leads in count; North has 200 per 1,000 versus South's 100."
+      },
+      {
+        "id": "b",
+        "text": "South leads on both count and visits per 1,000 residents",
+        "explanation": "Its larger population reverses the normalized comparison."
+      },
+      {
+        "id": "c",
+        "text": "North leads in total visits because its rate is higher",
+        "explanation": "A higher rate does not imply a higher total; North has 600 versus 1,000."
+      },
+      {
+        "id": "d",
+        "text": "Exactly 20% of North residents visited the library",
+        "explanation": "Repeat visits prevent converting event counts into a unique-person participation percentage."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "North's rate is 600/3000 × 1000 = 200; South's is 1000/10000 × 1000 = 100. Counts and rates answer different questions.",
+    "sources": [
+      {
+        "label": "W11 slides 37-38: denominators change geographic comparisons",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      }
+    ]
+  },
+  {
+    "id": "t12-12",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Position for nonspatial association",
+    "relatedTopics": ["t08", "t04"],
+    "prompt": "Each point is a service district. The analyst wants to inspect the association between weekly staffed hours and visits. What has been gained by using this scatterplot instead of a map?",
+    "stimulus": {
+      "kind": "scatter",
+      "title": "District staffing and visits",
+      "xLabel": "Staffed hours per week",
+      "yLabel": "Visits per week",
+      "points": [
+        { "x": 20, "y": 120, "label": "A" },
+        { "x": 30, "y": 190, "label": "B" },
+        { "x": 40, "y": 180, "label": "C" },
+        { "x": 50, "y": 300, "label": "D" }
+      ],
+      "note": "Synthetic district-level observations. Point position encodes the two axis measures."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Exact district boundaries are preserved",
+        "explanation": "The plot contains measure coordinates rather than geographic boundaries."
+      },
+      {
+        "id": "b",
+        "text": "Nearby points are now guaranteed to be neighboring districts",
+        "explanation": "Proximity means similar measured values, not geographic proximity."
+      },
+      {
+        "id": "c",
+        "text": "The design proves staffing causes visits",
+        "explanation": "A relationship between observed district measures does not establish causality."
+      },
+      {
+        "id": "d",
+        "text": "Both positional channels now encode the measures being compared",
+        "explanation": "The scatterplot spends position on the association task instead of location."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A map reserves position for geography. Reassigning it to two quantities can make their relationship easier to inspect while sacrificing geographic context.",
+    "sources": [
+      {
+        "label": "W11 slide 32: scatterplots for associations",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p26"
+      },
+      {
+        "label": "W11 slide 45: lose the map tradeoff",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.h6045ae6c6da71e30_0_480"
+      }
+    ]
+  },
+  {
+    "id": "t12-13",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Stable scales for geographic time comparisons",
+    "relatedTopics": ["t11", "t06"],
+    "prompt": "A designer will turn each year-column into a separate regional map. Which rule is needed if readers are to compare absolute rates using the same fill colors across years?",
+    "stimulus": {
+      "kind": "heatmap",
+      "title": "Requests per 1,000 residents",
+      "columns": ["Year 1", "Year 2"],
+      "rowLabels": ["Coast", "Plain", "Ridge"],
+      "values": [
+        [10, 20],
+        [20, 30],
+        [30, 40]
+      ],
+      "legendLabel": "Requests per 1,000 residents",
+      "note": "Synthetic rates. The displayed matrix uses one shared sequential scale."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Give each map its own low-to-high scale fitted to that year's values",
+        "explanation": "The same color would then represent different absolute rates across years."
+      },
+      {
+        "id": "b",
+        "text": "Hide the legends so readers focus on the pattern",
+        "explanation": "Readers still need the mapping from color to rate."
+      },
+      {
+        "id": "c",
+        "text": "Use one common domain or identical class boundaries with the same color mapping",
+        "explanation": "This keeps each color's quantitative meaning stable across panels."
+      },
+      {
+        "id": "d",
+        "text": "Switch between counts and rates depending on which has stronger contrast",
+        "explanation": "Changing the measure makes cross-year color comparison invalid."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "A shared legend is part of a comparable repeated-map design. Independent rescaling can preserve apparent relative patterns while concealing absolute change.",
+    "sources": [
+      {
+        "label": "W11 slide 51: shared bins across temporal maps",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p35"
+      },
+      {
+        "label": "W12 slide 44: changed map legends",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1345"
+      }
+    ]
+  },
+  {
+    "id": "t12-14",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Missing geographic values",
+    "relatedTopics": ["t02", "t06"],
+    "prompt": "In a proposed choropleth, districts that did not report data are filled exactly like districts with a verified rate of zero. Which revision best protects interpretation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assign nonreporting districts the national mean without saying so",
+        "explanation": "Undisclosed imputation turns missing observations into apparently measured values."
+      },
+      {
+        "id": "b",
+        "text": "Give missing districts a separate labeled treatment and keep observed zero on the numeric scale",
+        "explanation": "This distinguishes lack of evidence from evidence of no recorded events."
+      },
+      {
+        "id": "c",
+        "text": "Remove nonreporting districts from the map without explanation",
+        "explanation": "Unexplained removal can look like absent geography or distort coverage."
+      },
+      {
+        "id": "d",
+        "text": "Label both states 'no activity'",
+        "explanation": "Nonreporting does not establish inactivity."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A choropleth's low endpoint is a quantitative state. Missingness needs a separate semantic state rather than an invented zero.",
+    "sources": [
+      {
+        "label": "W11 slide 37: rates require defined measurements",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      },
+      {
+        "label": "W7 slide 26: match data semantics and preserve legends",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p18"
+      }
+    ]
+  },
+  {
+    "id": "t12-15",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Geographic area and visual attention",
+    "relatedTopics": ["t05"],
+    "prompt": "A tiny urban district has the highest measured rate, but it is nearly invisible in a choropleth dominated by large rural polygons. The reader must locate all high-rate districts. What is a useful addition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Treat the large rural polygons as more important because they occupy more pixels",
+        "explanation": "Geographic area is not a measure of importance, population, or rate."
+      },
+      {
+        "id": "b",
+        "text": "Delete the tiny district from the underlying data",
+        "explanation": "This discards relevant evidence rather than solving visibility."
+      },
+      {
+        "id": "c",
+        "text": "Increase every district's rate in proportion to its land area",
+        "explanation": "This changes the measure and corrupts the intended rate comparison."
+      },
+      {
+        "id": "d",
+        "text": "Add an inset or searchable companion ranking with exact rates",
+        "explanation": "These make small regions discoverable while preserving geographic context."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Choropleths allocate display area according to geography. Supplemental views can recover important values that occupy little map space.",
+    "sources": [
+      {
+        "label": "W11 slide 32: complementary geographic and ranked views",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p26"
+      },
+      {
+        "label": "W10 slide 11: locating targets in dense views",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p10"
+      }
+    ]
+  },
+  {
+    "id": "t12-16",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Color semantics for geographic deviations",
+    "relatedTopics": ["t06"],
+    "prompt": "A hypothetical map will show each district's change in average travel time relative to a target: negative means below target and positive means above. Zero is substantively meaningful. Which palette design best matches this variable?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A diverging palette centered at zero, with labeled values and direction",
+        "explanation": "Two arms distinguish opposite departures from the meaningful reference."
+      },
+      {
+        "id": "b",
+        "text": "A categorical palette with unrelated hues for each numeric value",
+        "explanation": "Category colors do not communicate ordered magnitude or signed departure."
+      },
+      {
+        "id": "c",
+        "text": "One identical fill for every district",
+        "explanation": "It would not distinguish either sign or magnitude."
+      },
+      {
+        "id": "d",
+        "text": "A diverging palette centered at the smallest observed value",
+        "explanation": "The intended reference is zero, not whichever district has the lowest value."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Color should reflect the variable's semantics. A meaningful reference supports a diverging design; labeling prevents ambiguous interpretation of the two directions.",
+    "sources": [
+      {
+        "label": "W7 slide 17: diverging palettes and meaningful reference",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p8"
+      }
+    ]
+  },
+  {
+    "id": "t12-17",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Overlapping proportional geographic symbols",
+    "relatedTopics": ["t05", "t09"],
+    "prompt": "These service sites use local planar coordinates; circle area represents order count. In the dense cluster, some symbols overlap. The task is to inspect each site's workload. Which response addresses that limitation while preserving location meaning?",
+    "stimulus": {
+      "kind": "scatter",
+      "title": "Sites in local coordinates",
+      "xLabel": "Easting from local origin (km)",
+      "yLabel": "Northing from local origin (km)",
+      "points": [
+        { "x": 1, "y": 1, "size": 100, "label": "A" },
+        { "x": 1.04, "y": 1.03, "size": 200, "label": "B" },
+        { "x": 1.08, "y": 1.05, "size": 300, "label": "C" },
+        { "x": 4, "y": 3, "size": 80, "label": "D" }
+      ],
+      "note": "Synthetic site locations and order counts. Symbol area encodes orders; axes use a local planar reference."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Add zoom and a linked site list or detail view with counts",
+        "explanation": "This helps reveal or select individual sites without treating arbitrary displacement as true location."
+      },
+      {
+        "id": "b",
+        "text": "Infer that any hidden site has no orders",
+        "explanation": "Occlusion does not mean a site has a zero value."
+      },
+      {
+        "id": "c",
+        "text": "Move sites far apart and keep labeling the new coordinates as measured locations",
+        "explanation": "Undisclosed displacement misrepresents geography."
+      },
+      {
+        "id": "d",
+        "text": "Remove the smaller sites and call the display complete",
+        "explanation": "This conceals relevant records and falsely implies complete coverage."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "Proportional symbols retain geographic context but can overlap. Navigation and linked details improve inspection while keeping data and layout semantics explicit.",
+    "sources": [
+      {
+        "label": "W11 slide 48: geographic proportional symbols",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.h6045ae6c6da71e30_0_620"
+      },
+      {
+        "label": "W10 slide 12: navigation with orientation cues",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p11"
+      }
+    ]
+  },
+  {
+    "id": "t12-18",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Regional versus individual relationships",
+    "relatedTopics": ["t02", "t07"],
+    "prompt": "Across districts, higher average household income is associated with higher average transit use. A report concludes that within every district, higher-income individuals use transit more. What is the key problem?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maps cannot show any useful association",
+        "explanation": "Spatial and linked views can show associations; the issue is the level of inference."
+      },
+      {
+        "id": "b",
+        "text": "The association must be negative within districts",
+        "explanation": "The individual relationship is unknown, not necessarily opposite."
+      },
+      {
+        "id": "c",
+        "text": "A different projection would prove the individual claim",
+        "explanation": "Changing map geometry does not supply individual-level data."
+      },
+      {
+        "id": "d",
+        "text": "A relationship between district averages does not establish the relationship among individuals",
+        "explanation": "Aggregation changes the unit of analysis and can conceal within-district variation."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "The evidence concerns districts. An individual-level claim requires compatible individual observations or additional justified evidence.",
+    "sources": [
+      {
+        "label": "W11 slide 32: relationships between regional measures",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p26"
+      },
+      {
+        "label": "W8 slide 2: define the cohort and rate",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      }
+    ]
+  },
+  {
+    "id": "t12-19",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Boundary-dependent spatial aggregation",
+    "relatedTopics": ["t02", "t07"],
+    "prompt": "Four equal-population cells form a 2×2 square. Compare totals after combining cells into two horizontal regions versus two vertical regions. Which conclusion is supported?",
+    "stimulus": {
+      "kind": "table",
+      "title": "Events in four neighboring cells",
+      "columns": ["Position", "Events"],
+      "rows": [
+        ["Northwest", 8],
+        ["Northeast", 0],
+        ["Southwest", 8],
+        ["Southeast", 0]
+      ],
+      "note": "Synthetic counts. Each cell has the same population; horizontal and vertical combinations each join two cells."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "Both groupings produce regional totals of 8 and 8",
+        "explanation": "Only the north/south grouping does; west/east gives 16 and 0."
+      },
+      {
+        "id": "b",
+        "text": "Changing the boundaries changes the total number of recorded events",
+        "explanation": "All four cells still sum to 16 in either grouping."
+      },
+      {
+        "id": "c",
+        "text": "Horizontal totals are 8 and 8; vertical totals are 16 and 0, despite unchanged cell data",
+        "explanation": "Different groupings change the apparent between-region pattern without changing the underlying observations."
+      },
+      {
+        "id": "d",
+        "text": "The vertical grouping proves different individual behavior caused the pattern",
+        "explanation": "The regrouping is arithmetic and does not identify behavioral causes."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Regional summaries depend on the chosen units. The same fine-scale data can appear uniform or unequal after changing boundaries.",
+    "sources": [
+      {
+        "label": "W11 slide 31: areas define spatial entities",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p25"
+      },
+      {
+        "label": "W11 slide 37: regional numerators and denominators",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      }
+    ]
+  },
+  {
+    "id": "t12-20",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "intermediate",
+    "concept": "Scope of distance preservation",
+    "relatedTopics": [],
+    "prompt": "A map's documentation says distances from a specified central point are preserved. Which inference is justified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Distances between every pair of locations are preserved",
+        "explanation": "The statement specifies distances involving the center, not arbitrary pairs."
+      },
+      {
+        "id": "b",
+        "text": "Center-to-location distance readings are supported within the stated map scope",
+        "explanation": "This matches the limited guarantee without extending it to other pairs."
+      },
+      {
+        "id": "c",
+        "text": "All region areas are also preserved",
+        "explanation": "A distance property does not automatically provide an area guarantee."
+      },
+      {
+        "id": "d",
+        "text": "Every shortest route must appear as a straight segment",
+        "explanation": "The given property does not establish how all routes appear or account for a transport network."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Distance preservation requires a reference or scope. A projection's guarantee must not be generalized beyond what it states.",
+    "sources": [
+      {
+        "label": "W11 slide 33: distance needs a stated scope or reference",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p27"
+      }
+    ]
+  },
+  {
+    "id": "t12-21",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Pooling regional rates",
+    "relatedTopics": ["t07"],
+    "prompt": "Two disjoint districts will be combined into one service region. What is the combined percentage of eligible residents enrolled? Each enrolled resident is counted once.",
+    "stimulus": {
+      "kind": "table",
+      "title": "Resident enrollment",
+      "columns": ["District", "Enrolled residents", "Eligible residents"],
+      "rows": [
+        ["Small", 40, 100],
+        ["Large", 90, 900]
+      ],
+      "note": "Synthetic complete counts from the same eligibility definition and date."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "25%, by averaging 40% and 10% equally",
+        "explanation": "Equal weighting ignores that the districts have very different eligible populations."
+      },
+      {
+        "id": "b",
+        "text": "50%, by adding 40% and 10%",
+        "explanation": "Percentages from disjoint populations do not add into a combined percentage."
+      },
+      {
+        "id": "c",
+        "text": "40%, because the higher district rate dominates",
+        "explanation": "The larger district has the lower rate and most of the eligible population."
+      },
+      {
+        "id": "d",
+        "text": "13%, from 130 enrolled out of 1,000 eligible residents",
+        "explanation": "Pooling the numerators and denominators gives the correct population-weighted result."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "A merged region's rate is (40 + 90)/(100 + 900) = 0.13. It is not generally the unweighted mean of the original regional rates.",
+    "sources": [
+      {
+        "label": "W11 slide 37: normalized geographic measures",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      }
+    ]
+  },
+  {
+    "id": "t12-22",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Sensitivity of rates to small denominators",
+    "relatedTopics": ["t07"],
+    "prompt": "District A has 1 event among 10 eligible people; B has 10 among 100. Both currently map to 10%. One additional event, with denominators unchanged, would produce which result and interpretation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both become 11%, so denominator size is irrelevant",
+        "explanation": "One event is one percentage point only for a denominator of 100."
+      },
+      {
+        "id": "b",
+        "text": "A becomes 20% and B 11%; A's rate is more sensitive to a single event",
+        "explanation": "2/10 = 20% and 11/100 = 11%, showing the effect of denominator size."
+      },
+      {
+        "id": "c",
+        "text": "A becomes 2% and B 11%; a smaller denominator suppresses changes",
+        "explanation": "2/10 is 20%, and smaller denominators amplify the change from one event."
+      },
+      {
+        "id": "d",
+        "text": "A must have a higher underlying long-run event probability",
+        "explanation": "The arithmetic sensitivity does not establish a true long-run probability difference."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "Equal displayed rates can have different sensitivity to sparse counts. Counts and denominator context help readers avoid treating every saturated map region as equally stable.",
+    "sources": [
+      {
+        "label": "W11 slide 37: numerator and denominator context",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      },
+      {
+        "label": "W8 slide 2: cohort size matters",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      }
+    ]
+  },
+  {
+    "id": "t12-23",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Changing classification thresholds",
+    "relatedTopics": ["t06", "t11", "t13"],
+    "prompt": "A region has the same dark category in two hypothetical yearly maps. The table gives the relevant legends and values. Which statement is warranted?",
+    "stimulus": {
+      "kind": "table",
+      "title": "One region under two legends",
+      "columns": ["Year", "Rate per 1,000", "Dark category interval"],
+      "rows": [
+        [1, 30, "20 to below 40"],
+        [2, 60, "40 to below 80"]
+      ],
+      "note": "Synthetic map values and classification rules. This table describes maps rather than rendering their fills."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "The region's rate is unchanged because its category color is unchanged",
+        "explanation": "The two legends assign the same color to different numeric intervals."
+      },
+      {
+        "id": "b",
+        "text": "The rate rose by 30% because 60 - 30 = 30",
+        "explanation": "Thirty is the absolute change per 1,000; percentage change is 30/30 = 100%."
+      },
+      {
+        "id": "c",
+        "text": "The rate doubled, but independent legends hide that change if readers compare color alone",
+        "explanation": "The rate rises from 30 to 60 while the color's meaning changes."
+      },
+      {
+        "id": "d",
+        "text": "The changed legend proves the designer intended to deceive",
+        "explanation": "The misleading effect is observable, but intent is not established by the display alone."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Read the quantitative mapping before comparing colors. Stable class labels or colors do not ensure comparability when the underlying boundaries move.",
+    "sources": [
+      {
+        "label": "W12 slide 44: paired maps with different legends",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1345"
+      },
+      {
+        "label": "W12 slide 46: intent is a separate question",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1355"
+      }
+    ]
+  },
+  {
+    "id": "t12-24",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Event rates are not participation percentages",
+    "relatedTopics": ["t02", "t07"],
+    "prompt": "A district records 142 shuttle boardings by its 100 eligible residents during one week; residents can board repeatedly. The dashboard calls this '142% of residents used the shuttle.' Which correction is justified?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Report 1.42 boardings per eligible resident and obtain unique-rider counts for a participation percentage",
+        "explanation": "The observed numerator is events, while participation requires distinct people."
+      },
+      {
+        "id": "b",
+        "text": "Cap the result at 100% and keep the participation label",
+        "explanation": "Capping an event rate does not create a unique-person measure."
+      },
+      {
+        "id": "c",
+        "text": "Conclude the records must be erroneous because boardings exceed population",
+        "explanation": "Repeated boardings make a count larger than the population possible."
+      },
+      {
+        "id": "d",
+        "text": "Report that exactly 42 residents boarded twice",
+        "explanation": "Many distributions of repeated boardings can generate the same total."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A denominator cannot change the numerator's unit. Event intensity may exceed one event per person, but unique-person participation cannot be recovered from aggregate events alone.",
+    "sources": [
+      {
+        "label": "W11 slide 37: boardings per eligible population",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      },
+      {
+        "label": "W12 slide 11: boardings are not unique riders",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1862"
+      }
+    ]
+  },
+  {
+    "id": "t12-25",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Route travel time versus drawn length",
+    "relatedTopics": ["t10"],
+    "prompt": "Edge labels give fixed travel times in minutes; transfers add no time. Which route from A to D is fastest, and what is the basis for the choice?",
+    "stimulus": {
+      "kind": "network",
+      "title": "Schematic routes with travel times",
+      "nodes": [
+        { "id": "A", "label": "A", "x": 10, "y": 50 },
+        { "id": "B", "label": "B", "x": 45, "y": 50 },
+        { "id": "C", "label": "C", "x": 50, "y": 10 },
+        { "id": "D", "label": "D", "x": 90, "y": 50 }
+      ],
+      "edges": [
+        { "from": "A", "to": "B", "label": "8 min" },
+        { "from": "B", "to": "D", "label": "8 min" },
+        { "from": "A", "to": "C", "label": "2 min" },
+        { "from": "C", "to": "D", "label": "2 min" }
+      ],
+      "directed": false,
+      "note": "Synthetic bidirectional services. Node coordinates are schematic, and edge labels encode travel time."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "A-B-D, because its drawn path is straighter",
+        "explanation": "Schematic geometry does not encode travel time."
+      },
+      {
+        "id": "b",
+        "text": "A-C-D, because its edge times sum to 4 minutes",
+        "explanation": "The alternative sums to 16 minutes; the labeled weights determine the answer."
+      },
+      {
+        "id": "c",
+        "text": "Both tie because both use two links",
+        "explanation": "Equal hop counts do not imply equal weighted travel time."
+      },
+      {
+        "id": "d",
+        "text": "Directly A-D, because the nodes share a horizontal level",
+        "explanation": "No direct A-D edge is represented."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanation": "A route choice must use the measure relevant to the task. Travel-time weights support the comparison; schematic distance and number of hops alone do not.",
+    "sources": [
+      {
+        "label": "W11 slide 40: schematic connectivity",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p32"
+      },
+      {
+        "label": "W11 slide 16: fewest hops versus fastest travel",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p15"
+      }
+    ]
+  },
+  {
+    "id": "t12-26",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "difficult",
+    "concept": "Density and per-capita intensity answer different questions",
+    "relatedTopics": ["t07", "t03"],
+    "prompt": "Which comparison correctly distinguishes request density per square kilometer from requests per 1,000 residents?",
+    "stimulus": {
+      "kind": "table",
+      "title": "Two service zones",
+      "columns": ["Zone", "Requests", "Area (km²)", "Residents"],
+      "rows": [
+        ["A", 600, 1, 6000],
+        ["B", 400, 4, 1000]
+      ],
+      "note": "Synthetic counts for one shared reporting period and fixed boundaries."
+    },
+    "options": [
+      {
+        "id": "a",
+        "text": "A is higher on both, because it has more requests",
+        "explanation": "Population normalization makes B higher despite its lower count."
+      },
+      {
+        "id": "b",
+        "text": "B is higher on both, because it has fewer residents",
+        "explanation": "A has 600 requests/km², compared with B's 100."
+      },
+      {
+        "id": "c",
+        "text": "The measures must have identical rankings because both are rates",
+        "explanation": "Different denominators express different questions and can reverse rankings."
+      },
+      {
+        "id": "d",
+        "text": "A has higher requests per km²; B has higher requests per 1,000 residents",
+        "explanation": "A: 600/km² and 100 per 1,000. B: 100/km² and 400 per 1,000."
+      }
+    ],
+    "correctOptionId": "d",
+    "explanation": "Normalization is not a generic correction. Area density describes geographic concentration, while population normalization describes intensity relative to people.",
+    "sources": [
+      {
+        "label": "W11 slide 37: choose a meaningful denominator",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      }
+    ]
+  },
+  {
+    "id": "t12-27",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Changing boundaries and reaggregation evidence",
+    "relatedTopics": ["t02", "t07", "t11"],
+    "prompt": "District A annexes 20% of district B's land area between two annual maps. Only the old districts' event totals and population totals are available. An analyst transfers 20% of B's events and population to A and calls the resulting rates exact. Which assessment is strongest?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The result assumes uniform distribution within B; exact comparable rates need events and population reassigned to common boundaries using finer spatial data",
+        "explanation": "A land-area fraction does not establish where events or people are located. Both numerator and denominator need compatible reaggregation."
+      },
+      {
+        "id": "b",
+        "text": "The result is exact because population always occupies land uniformly",
+        "explanation": "Uniform population is an unsupported assumption, and events may also have a different distribution."
+      },
+      {
+        "id": "c",
+        "text": "Only the event numerator needs reassignment; the old population remains valid",
+        "explanation": "The new geographic rate needs the population corresponding to the same boundaries."
+      },
+      {
+        "id": "d",
+        "text": "Changing the color palette makes the two geographic units comparable",
+        "explanation": "An encoding change cannot repair incompatible spatial definitions."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanation": "A changed region is a changed unit of analysis. Area-weighted estimates can be labeled as estimates under explicit assumptions, but should not be presented as exact boundary-matched observations.",
+    "sources": [
+      {
+        "label": "W11 slide 31: geographic areas define entities",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p25"
+      },
+      {
+        "label": "W11 slide 37: matching counts and eligible population",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      },
+      {
+        "label": "W11 slide 51: comparable repeated maps",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p35"
+      }
+    ]
+  },
+  {
+    "id": "t12-28",
+    "topic": "t12",
+    "type": "mcq",
+    "difficulty": "challenge",
+    "concept": "Linked filters and geographic denominator semantics",
+    "relatedTopics": ["t09", "t07", "t02"],
+    "prompt": "A linked age filter retains only visits by residents aged 18-24 in each district, but the map still divides by the district's all-age population. Its title updates to 'Visits per 1,000 residents aged 18-24.' Which repair preserves a valid interpretation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keep the denominator because filtering affects only appearance",
+        "explanation": "The filter changes the numerator's population, so the measure's semantics change."
+      },
+      {
+        "id": "b",
+        "text": "Divide by the number of visible districts",
+        "explanation": "District count is not the eligible-person denominator named in the title."
+      },
+      {
+        "id": "c",
+        "text": "Use compatible district populations aged 18-24, or retain the all-age denominator and label the measure explicitly as age-group visits per 1,000 all-age residents",
+        "explanation": "Either can define a valid measure, but the label must name the actual numerator and denominator."
+      },
+      {
+        "id": "d",
+        "text": "Renormalize the colors separately for each age selection and keep the title",
+        "explanation": "Color scaling does not fix the incorrect denominator label and can further impede comparison."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanation": "Linked views must preserve measure definitions as state changes. A filter does not automatically supply a compatible denominator, and two valid denominators answer different questions.",
+    "sources": [
+      {
+        "label": "W11 slide 54: shared units and visible linked state",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p37"
+      },
+      {
+        "label": "W11 slide 37: meaningful denominators",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      },
+      {
+        "label": "W10 slide 7: filtering changes represented records",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p6"
+      }
+    ]
+  },
+  {
+    "id": "t12-29",
+    "topic": "t12",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Choosing map or ranked display",
+    "relatedTopics": ["t03", "t04"],
+    "prompt": "A public library system wants to answer both 'Where are service gaps?' and 'Which branches handled the most loans?' Propose an initial view for each question and explain why using a map for both is not automatically best.",
+    "modelAnswer": "Use a map with branch locations and relevant service-area or distance context for locating geographic gaps. Use a sorted bar chart or ranked table of loan counts for branch workload. The gap question requires location, whereas the ranking question benefits from aligned quantitative positions or lengths. Geographic placement spends those positional channels on location rather than magnitude.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Chooses a map for gaps and names meaningful location, distance, or service-coverage context.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Chooses a ranked quantitative view for loans and explains its magnitude-comparison advantage.",
+        "weight": 2
+      }
+    ],
+    "explanation": "A place-based dataset can support both spatial and nonspatial tasks. The task determines whether geographic layout deserves the positional channels.",
+    "sources": [
+      {
+        "label": "W11 slide 32: task-dependent map choice",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p26"
+      }
+    ]
+  },
+  {
+    "id": "t12-30",
+    "topic": "t12",
+    "type": "written",
+    "difficulty": "foundation",
+    "concept": "Spatial layers and measurement meaning",
+    "relatedTopics": ["t02"],
+    "prompt": "Design a basic geographic representation containing bus stops, bus routes, administrative districts, and estimated travel time from a central terminal at every location. Name the spatial structure for each and explain what the travel-time layer represents.",
+    "modelAnswer": "Represent stops as points, routes as lines, and districts as polygons or areas. Represent estimated travel time across locations as a field or surface. A value at a location describes estimated travel time from the specified terminal under the stated model; it is not a count of stops or an administrative boundary.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Maps stops to points and routes to lines.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Maps administrative districts to polygons/areas.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Maps travel time to a spatial field/surface and correctly identifies its origin and measurement meaning.",
+        "weight": 2
+      }
+    ],
+    "explanation": "Several spatial structures can coexist in one map, but their marks and legends must retain distinct data meanings.",
+    "sources": [
+      {
+        "label": "W11 slide 31: points, lines, areas, and travel-time fields",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p25"
+      }
+    ]
+  },
+  {
+    "id": "t12-31",
+    "topic": "t12",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Auditing proportional-symbol scaling",
+    "relatedTopics": ["t04", "t05"],
+    "prompt": "A proposed map represents 50 parcels with a circle of radius 3 pixels and 450 parcels with a circle of radius 27 pixels. Its legend claims circle area is proportional to parcels. Audit the size ratio, provide the correct larger radius, and name one remaining perceptual limitation.",
+    "modelAnswer": "The data ratio is 450/50 = 9, but the proposed radius ratio is 27/3 = 9, producing an area ratio of 81. With area proportional to parcels, the larger radius should be 3 × sqrt(9) = 9 pixels. Even correct sizing leaves imprecise area comparisons and possible overlap, so a size legend and exact-value details are useful.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Finds data ratio 9 but proposed area ratio 81.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Derives a correct larger radius of 9 pixels using square-root scaling.",
+        "weight": 2
+      },
+      {
+        "id": "c3",
+        "text": "Names a valid remaining limitation such as area-comparison imprecision or symbol overlap.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Correct proportional symbols require correct geometry as well as clear legends. A linear radius mapping exaggerates differences quadratically.",
+    "sources": [
+      {
+        "label": "W11 slide 48: geographic size symbols",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.h6045ae6c6da71e30_0_620"
+      },
+      {
+        "label": "W6 slide 109: geographic symbol-size example",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_745"
+      }
+    ]
+  },
+  {
+    "id": "t12-32",
+    "topic": "t12",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Consistent map classifications",
+    "relatedTopics": ["t06", "t11"],
+    "prompt": "Three annual maps use identical colors, but each year assigns the darkest color to that year's top quarter of districts. A reader wants to know whether a district's absolute rate increased. Explain why colors alone cannot answer this and propose a repair that still allows inspection of rank.",
+    "modelAnswer": "The darkest category expresses a within-year rank group, whose numeric thresholds can change. A district can retain its color while its absolute rate rises or falls. Use common numeric boundaries or a shared continuous domain across years, with units and exact values available. If relative rank is also useful, provide it as a clearly labeled separate view or detail rather than treating it as the same measure as absolute rate.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains that within-year rank categories can have different numeric thresholds.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Proposes common numeric bins/domain and visible units or values for absolute comparison.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Preserves rank as a separately identified measure instead of conflating it with absolute rate.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Stable colors do not imply stable values. Absolute and relative comparisons require explicit, potentially different encodings.",
+    "sources": [
+      {
+        "label": "W11 slide 51: shared bins across maps",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p35"
+      },
+      {
+        "label": "W12 slide 44: legends change interpretation",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1345"
+      }
+    ]
+  },
+  {
+    "id": "t12-33",
+    "topic": "t12",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Cartogram versus geofacet tradeoffs",
+    "relatedTopics": ["t11", "t04"],
+    "prompt": "A team wants to show population magnitude and compare monthly service trends across regions. Explain how a population cartogram and a geofacet address different parts of this need, and state a geographic property readers should not assume is exact in either view.",
+    "modelAnswer": "A population cartogram makes displayed area encode population, emphasizing regional population magnitude. A geofacet can place monthly line charts in an approximate geographic grid, supporting repeated temporal comparisons with consistent axes. Exact distances and shapes are generally sacrificed; adjacency can also be approximate depending on the layout. Neither view should be used to measure travel distance from drawn separation without an explicit guarantee.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains population-as-area in the cartogram.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Explains repeated monthly charts in approximate geographic layout and the need for comparable axes.",
+        "weight": 2
+      },
+      {
+        "id": "c3",
+        "text": "Identifies an appropriately qualified geographic limitation such as approximate distance, shape, or adjacency.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Both designs trade geographic fidelity for thematic comparison, but one spends area on magnitude while the other reserves space for repeated charts.",
+    "sources": [
+      {
+        "label": "W11 slide 39: cartograms and geofacets",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p31"
+      },
+      {
+        "label": "W11 slide 22: comparable temporal small multiples",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p18"
+      }
+    ]
+  },
+  {
+    "id": "t12-34",
+    "topic": "t12",
+    "type": "written",
+    "difficulty": "intermediate",
+    "concept": "Map navigation and semantic zoom",
+    "relatedTopics": ["t09"],
+    "prompt": "At a national overview, a map shows one region-level count per region. On zooming in, it replaces those counts with individual service locations. Explain how this differs from simply enlarging marks, and specify two context cues needed for users to interpret the new view.",
+    "modelAnswer": "This is semantic zoom: the represented level changes from regional aggregates to individual locations. Simple geometric zoom would enlarge the same representation. Show the current geographic extent with an overview or location cue, and label the current unit of analysis/aggregation level and legend. Active filters or counts can further clarify what is included.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies a change in representation/aggregation and distinguishes it from geometric magnification.",
+        "weight": 2
+      },
+      {
+        "id": "c2",
+        "text": "Provides a geographic orientation cue such as an overview or current-region label.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Provides a cue for the changed data level or unit, with an appropriate legend or count.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Navigation can change both location and meaning. Users need visible state for both when regional totals become individual entities.",
+    "sources": [
+      {
+        "label": "W10 slide 13: geometric and semantic zoom",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p12"
+      },
+      {
+        "label": "W11 slide 31: geographic entities",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p25"
+      }
+    ]
+  },
+  {
+    "id": "t12-35",
+    "topic": "t12",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Spatial proximity versus network access",
+    "relatedTopics": ["t10", "t03"],
+    "prompt": "A neighborhood lies close to a clinic in straight-line geographic distance, but a river separates them and the nearest bridge is far away. A map labels the neighborhood 'well served' based only on straight-line distance. Critique the measure and propose a more task-appropriate geographic representation for travel access.",
+    "modelAnswer": "Straight-line proximity ignores the route constraints that determine actual access. Use a route network with usable crossings and travel-time or distance weights, or a travel-time surface derived from that network, retaining the clinic and neighborhood locations. State the transport mode and relevant assumptions. Geographic closeness alone cannot establish practical accessibility, and even estimated travel time may omit service availability or individual mobility constraints.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Explains why the river/bridge creates a mismatch between straight-line proximity and travel access.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Proposes a weighted route/network measure or compatible travel-time field using actual crossings.",
+        "weight": 2
+      },
+      {
+        "id": "c3",
+        "text": "States a relevant assumption or limit such as mode, operating conditions, or availability.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A distance measure is only useful when it represents the task's constraints. Geography and network structure may need to be combined.",
+    "sources": [
+      {
+        "label": "W11 slide 31: routes and travel-time fields",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p25"
+      },
+      {
+        "label": "W11 slide 16: weighted travel versus hops",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p15"
+      }
+    ]
+  },
+  {
+    "id": "t12-36",
+    "topic": "t12",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Spatial aggregation hides internal variation",
+    "relatedTopics": ["t07", "t02"],
+    "prompt": "Compute the three local enrollment percentages and the combined-region percentage. Explain why a single uniform choropleth fill for the combined region is inadequate if the task is to find local enrollment gaps, and propose a complementary view.",
+    "stimulus": {
+      "kind": "table",
+      "title": "Enrollment within one larger region",
+      "columns": ["Local area", "Enrolled residents", "Eligible residents"],
+      "rows": [
+        ["West", 80, 100],
+        ["Central", 20, 100],
+        ["East", 400, 800]
+      ],
+      "note": "Synthetic complete counts. Local areas are disjoint and exhaust the larger region."
+    },
+    "modelAnswer": "West is 80%, Central 20%, and East 50%. The combined region is (80 + 20 + 400)/(100 + 100 + 800) = 500/1000 = 50%. That regional average conceals Central's low enrollment and West's high enrollment. Use finer-area fills or a linked ranked chart/table showing local rates and denominators while retaining the larger-region context.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes local rates of 80%, 20%, and 50%.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Computes the combined rate as 500/1000 = 50% using pooled counts.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Explains that a uniform regional fill hides meaningful within-region variation.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Proposes finer spatial detail or a linked local comparison with denominator context.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A valid regional average can still be a poor answer to a local question. Aggregation level must match the target of analysis.",
+    "sources": [
+      {
+        "label": "W11 slide 37: regional rate definitions",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      },
+      {
+        "label": "W10 slide 7: abstract and elaborate",
+        "url": "https://docs.google.com/presentation/d/1Oa34eWBOWdRVDP1ztKi3_Ci_YYJcIzNHRViY_PC-G8o/edit#slide=id.p6"
+      }
+    ]
+  },
+  {
+    "id": "t12-37",
+    "topic": "t12",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Geographic volume, intensity, and denominator validity",
+    "relatedTopics": ["t07", "t04"],
+    "prompt": "A city wants to compare total branch workload and borrowing intensity relative to the eligible population. A proposed choropleth fills each branch's catchment by total loans and labels it 'Most engaged residents.' Explain two problems and design a better paired display. Loans can repeat for one borrower; catchment populations are known.",
+    "modelAnswer": "Raw total loans measure workload and may largely reflect different catchment populations. They also count events, so they do not identify how many distinct residents are engaged. Use proportional symbols or a ranked bar chart for total loans and a choropleth of loans per eligible person for intensity, with clearly separated legends and a shared period. Label the rate as loans per person, not participation. To claim a fraction of residents borrowed, obtain distinct borrowers with a compatible eligible population.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Identifies population-size effects on raw loan totals.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Distinguishes repeat loan events from unique-person engagement or participation.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Designs separate, correctly labeled volume and population-normalized comparisons.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Names unique borrowers and a compatible population as necessary for a participation fraction.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Volume, event intensity, and person-level participation are different measures. Useful maps make those distinctions explicit rather than treating normalization as a cosmetic change.",
+    "sources": [
+      {
+        "label": "W11 slide 37: counts versus rates",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      },
+      {
+        "label": "W12 slide 11: event counts versus unique people",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1862"
+      }
+    ]
+  },
+  {
+    "id": "t12-38",
+    "topic": "t12",
+    "type": "written",
+    "difficulty": "difficult",
+    "concept": "Projection requirements and incompatible guarantees",
+    "relatedTopics": ["t03"],
+    "prompt": "A client requests one flat world map that preserves all region areas, all local angles, and every pairwise distance exactly. They need to compare land coverage and also estimate distances from one headquarters. Explain the problem with the request and propose a task-based alternative without naming a specific projection.",
+    "modelAnswer": "Flattening the globe necessarily introduces distortion, so one flat world map cannot preserve every requested property everywhere. Use an equal-area view for comparing land coverage. For headquarters distance, use a separately identified view whose distance preservation is defined from that reference within a stated scope, or provide computed geographic distances as labeled values. Explain each view's guarantees and limitations; area preservation does not make all distance readings valid.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Rejects the simultaneous global preservation guarantee and explains unavoidable flattening distortion.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Selects an equal-area property for land-coverage comparison.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Provides a headquarters-referenced distance method with stated scope or explicit computed distances.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Separates and labels the views' preservation properties rather than implying universal accuracy.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Projection choice is a task-specific tradeoff. Complementary representations can serve different tasks more honestly than an impossible all-purpose guarantee.",
+    "sources": [
+      {
+        "label": "W11 slide 33: projection tradeoffs and distance scope",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p27"
+      }
+    ]
+  },
+  {
+    "id": "t12-39",
+    "topic": "t12",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "Geographic association and claim level",
+    "relatedTopics": ["t08", "t07", "t13"],
+    "prompt": "Two district maps show high average income and high online-service adoption in similar places. A headline says 'Raising anyone's income will make them adopt the service.' Design an analysis and communication revision that addresses both the geographic comparison and the individual causal claim. State what the existing maps can support.",
+    "modelAnswer": "Use a district-level scatterplot of income and adoption, with district identity and denominator context, to inspect the association directly; link it to a map if spatial clustering matters. The maps can motivate a statement about geographic co-occurrence or a district-level association, not individual behavior or a causal effect. Individual-level data would be needed to assess the within-district relationship, and a suitable causal design or additional identification evidence would be needed to attribute change to income. Revise the headline to a qualified district-level observation and disclose aggregation and relevant uncertainty.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Proposes direct comparison of district measures, such as a scatterplot, while retaining location only where useful.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Separates district-level evidence from an individual-level relationship.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Distinguishes association from a causal effect and names the need for additional individual and causal evidence.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Provides a qualified district-level framing with aggregation/denominator context.",
+        "weight": 1
+      }
+    ],
+    "explanation": "The claim changes both analytical level and causal strength. Neither change is licensed by similar-looking regional maps.",
+    "sources": [
+      {
+        "label": "W11 slide 45: nonspatial association comparison",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.h6045ae6c6da71e30_0_480"
+      },
+      {
+        "label": "W8 slide 2: cohort and unit context",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p4"
+      },
+      {
+        "label": "W12 slide 17: observational and causal claims",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      }
+    ]
+  },
+  {
+    "id": "t12-40",
+    "topic": "t12",
+    "type": "written",
+    "difficulty": "challenge",
+    "concept": "Changing population and geographic growth narratives",
+    "relatedTopics": ["t11", "t07", "t13"],
+    "prompt": "A district keeps the same boundaries. Its total annual library visits rise from 100,000 to 150,000, while eligible population rises from 10,000 to 30,000. Definitions and reporting completeness are unchanged. Calculate the change in total visits and in visits per eligible person. Design a two-view comparison and explain why neither result alone establishes a change in individual enthusiasm for reading.",
+    "modelAnswer": "Total visits rise by 50,000, or 50%. Visits per eligible person fall from 100000/10000 = 10 to 150000/30000 = 5, a 50% decrease. Show absolute totals for workload alongside a map or aligned chart of per-person rates with consistent scales, explicit years, units, and denominators. Population composition, access, repeat visiting, and other factors could change; aggregate visits do not measure each individual's enthusiasm. Both descriptions are compatible because they answer different questions.",
+    "criteria": [
+      {
+        "id": "c1",
+        "text": "Computes +50,000 total visits and +50% total growth.",
+        "weight": 1
+      },
+      {
+        "id": "c2",
+        "text": "Computes 10 to 5 visits per eligible person and a 50% rate decrease.",
+        "weight": 1
+      },
+      {
+        "id": "c3",
+        "text": "Designs explicitly labeled total and normalized views with comparable temporal scales or bins and denominator context.",
+        "weight": 1
+      },
+      {
+        "id": "c4",
+        "text": "Explains why aggregate event measures do not establish individual attitudes or a causal mechanism.",
+        "weight": 1
+      }
+    ],
+    "explanation": "A growing population can produce rising volume with falling per-person intensity. A transparent geographic narrative preserves both when each is relevant.",
+    "sources": [
+      {
+        "label": "W11 slide 37: volume and normalized use",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      },
+      {
+        "label": "W11 slide 51: temporal map comparability",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p35"
+      },
+      {
+        "label": "W12 slide 17: limits on interpretation",
+        "url": "https://docs.google.com/presentation/d/1gFg0jAmIvogldeYTLowIk6DxTwxYFXK5GIW623M-K6M/edit#slide=id.h55e78987f05e4788_1_1925"
+      }
+    ]
+  }
+]
