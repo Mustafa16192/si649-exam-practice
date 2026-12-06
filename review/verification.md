@@ -22,4 +22,10 @@ Verified on December 6, 2026. These checks concern the practice website and its 
 
 Written scores depend on the learner's rubric assessment. The site stores work in the current browser and does not synchronize devices. Exported backups provide a portable copy. Source coverage reflects the available materials and cannot establish every possible question on the actual exam.
 
-Publication is performed separately through the repository's GitHub Pages workflow. A local build passing alone is not evidence of a successful public deployment.
+## Public deployment
+
+The GitHub Pages workflow for application commit `c6504c3` completed successfully: [build and deployment run](https://github.com/Mustafa16192/si649-exam-practice/actions/runs/47638269683).
+
+At 10:25 UTC on December 6, 2026, a fresh browser context loaded [the deployed website](https://mustafa16192.github.io/si649-exam-practice/) with HTTP 200 and the complete 560-question count. A ten-question MCQ session saved its selected answer through a page reload, submitted successfully, displayed explanations and locked the original response. There were no JavaScript errors or failed HTTP responses during this live check.
+
+The final t14 independent review covered all 40 tools questions and found no remaining blocker. Its reviewed content hash matches the deployed application's question file. The subsequent review-document commit does not change application behavior or content.
