@@ -163,7 +163,7 @@ export function validateQuestion(value: unknown): Question {
   record(value);
   const q = value;
   text(q.id, "question id");
-  check(/^t(0[1-9]|1[0-4])-\d{2}$/.test(q.id), "Invalid question id.");
+  check(/^t(0[1-9]|1[0-4])-(?:fp)?\d{2}$/.test(q.id), "Invalid question id.");
   text(q.topic, "topic");
   check(
     topicPattern.test(q.topic) && q.id.startsWith(q.topic + "-"),

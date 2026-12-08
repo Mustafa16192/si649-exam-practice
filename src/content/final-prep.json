@@ -1,0 +1,746 @@
+[
+  {
+    "id": "t01-fp01",
+    "topic": "t01",
+    "relatedTopics": [],
+    "difficulty": "intermediate",
+    "concept": "Defining information visualization",
+    "prompt": "What is information visualization? Give an example of how it helps someone reason about abstract data.",
+    "sources": [
+      {
+        "label": "W1, slide 31",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_8"
+      },
+      {
+        "label": "W1, slide 33",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_249"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Information visualization uses computer-generated visual representations of abstract data, often with interaction, to amplify cognition. A librarian can scan a line of daily checkout counts to see exactly when demand spikes.",
+    "explanation": "A definition explains both the representation and its purpose. In the example, seeing the peak replaces searching a column of daily counts.",
+    "criteria": [
+      {
+        "id": "c1",
+        "weight": 2,
+        "text": "Describe a visual representation of abstract data and its role in human reasoning."
+      },
+      {
+        "id": "c2",
+        "weight": 2,
+        "text": "Give a concrete example that connects a visual feature to something a reader can learn."
+      }
+    ]
+  },
+  {
+    "id": "t01-fp02",
+    "topic": "t01",
+    "relatedTopics": [],
+    "difficulty": "foundation",
+    "concept": "Why visualize?",
+    "prompt": "Two clinics report the same mean wait. What could a plot of daily waits reveal that the two means alone cannot?",
+    "sources": [
+      {
+        "label": "W1, slide 22",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_171"
+      },
+      {
+        "label": "W2, slide 5",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3fa602a0b4c_0_36"
+      },
+      {
+        "label": "W4, slide 48",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f77c922e3e_0_189"
+      }
+    ],
+    "type": "mcq",
+    "correctOptionId": "a",
+    "explanation": "Different distributions can produce the same mean. Plotting the daily observations exposes their spread and timing.",
+    "options": [
+      {
+        "id": "a",
+        "text": "One clinic had a single extreme day while the other had consistently similar waits.",
+        "explanation": "Different distributions can produce the same mean. Plotting the daily observations exposes their spread and timing."
+      },
+      {
+        "id": "b",
+        "text": "Which clinic had the larger mean.",
+        "explanation": "The premise gives both clinics the same mean."
+      },
+      {
+        "id": "c",
+        "text": "What caused a particular delay.",
+        "explanation": "A spike identifies when a delay occurred. Establishing the cause needs additional evidence."
+      },
+      {
+        "id": "d",
+        "text": "The exact wait of every patient.",
+        "explanation": "A daily summary can hide differences among patients seen that day."
+      }
+    ]
+  },
+  {
+    "id": "t01-fp03",
+    "topic": "t01",
+    "relatedTopics": [],
+    "difficulty": "foundation",
+    "concept": "Judging a good visualization",
+    "prompt": "Staff use a chart to find overdue orders. Which evaluation gives the strongest evidence that the design works?",
+    "sources": [
+      {
+        "label": "W1, slide 37",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_277"
+      },
+      {
+        "label": "W2, slide 11",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_145"
+      }
+    ],
+    "type": "mcq",
+    "correctOptionId": "a",
+    "explanation": "This tests the actual readers on the actual decision. Accuracy checks whether the encoding supports correct judgments.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ask staff to identify overdue orders and measure their accuracy and time.",
+        "explanation": "This tests the actual readers on the actual decision. Accuracy checks whether the encoding supports correct judgments."
+      },
+      {
+        "id": "b",
+        "text": "Count how many order attributes appear.",
+        "explanation": "More fields can add clutter without improving detection."
+      },
+      {
+        "id": "c",
+        "text": "Ask which color palette staff prefer.",
+        "explanation": "Preference alone cannot establish how accurately staff identify overdue orders."
+      },
+      {
+        "id": "d",
+        "text": "Measure how long staff spend looking at the chart.",
+        "explanation": "Long viewing time alone could reflect either interest or confusion."
+      }
+    ]
+  },
+  {
+    "id": "t01-fp04",
+    "topic": "t01",
+    "relatedTopics": [],
+    "difficulty": "intermediate",
+    "concept": "Task-centered design",
+    "prompt": "A diner wants a short wait at lunch. A supervisor wants to schedule staff. How could the same wait-time records support two different designs?",
+    "sources": [
+      {
+        "label": "W1, slide 37",
+        "url": "https://docs.google.com/presentation/d/1ivkdfvvQqtMOxroKPwuFpkzrM1DtYjzC7yTNOoiZWS8/edit#slide=id.g3f7430a5211_0_277"
+      },
+      {
+        "label": "W2, slide 11",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_145"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Show the diner typical waits for available lunch slots today so they can pick a time. Show the supervisor recurring peaks by weekday and shift so they can decide where to assign staff.",
+    "explanation": "The two readers act at different time scales. A defensible design identifies what each reader decides and makes the relevant comparison visible.",
+    "criteria": [
+      {
+        "id": "c1",
+        "weight": 2,
+        "text": "Connect a specific comparison and display to the diner’s decision."
+      },
+      {
+        "id": "c2",
+        "weight": 2,
+        "text": "Connect a different comparison and display to staffing."
+      }
+    ]
+  },
+  {
+    "id": "t01-fp05",
+    "topic": "t01",
+    "relatedTopics": [],
+    "difficulty": "intermediate",
+    "concept": "Block model and reuse",
+    "prompt": "Describe the four blocks of visualization design. Which abstraction could a bus dispatcher and a housing coordinator reuse?",
+    "sources": [
+      {
+        "label": "W2, slide 11",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_145"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Start with the domain problem, abstract the data and task, select a visual encoding and interaction, then implement it with an algorithm. Both coordinators can compare demand with capacity for each unit, whether the unit is a route or a residence hall.",
+    "explanation": "The shared structure makes the design transferable even though the real-world units and decisions differ.",
+    "criteria": [
+      {
+        "id": "c1",
+        "weight": 2,
+        "text": "Name the domain, abstraction, visual technique and algorithm in a defensible sequence."
+      },
+      {
+        "id": "c2",
+        "weight": 2,
+        "text": "Identify a shared abstract task and show how it maps to both domains."
+      }
+    ]
+  },
+  {
+    "id": "t01-fp06",
+    "topic": "t01",
+    "relatedTopics": [],
+    "difficulty": "foundation",
+    "concept": "What, why and how",
+    "prompt": "A librarian compares monthly loans by branch using aligned dots. Which description correctly assigns what, why and how?",
+    "sources": [
+      {
+        "label": "W2, slide 32",
+        "url": "https://docs.google.com/presentation/d/12nRh2mtyKgSROVBpqE8xJFqFuoLKscN9_-V6UnwEkZc/edit#slide=id.g3f75c239607_0_795"
+      },
+      {
+        "label": "W8, slide 8",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.h3dd6f0a3f2dc9a61_4_23"
+      }
+    ],
+    "type": "mcq",
+    "correctOptionId": "a",
+    "explanation": "What specifies the data. Why specifies the task. How specifies how a reader sees or interacts with the data.",
+    "options": [
+      {
+        "id": "a",
+        "text": "What = branches, months and loan counts. Why = compare counts. How = dots positioned on a shared scale.",
+        "explanation": "What specifies the data. Why specifies the task. How specifies how a reader sees or interacts with the data."
+      },
+      {
+        "id": "b",
+        "text": "What = dots. Why = loan counts. How = compare.",
+        "explanation": "Dots describe the encoding, counts describe the data, and comparison describes the task."
+      },
+      {
+        "id": "c",
+        "text": "What = compare branches. Why = dots. How = loan counts.",
+        "explanation": "Comparing branches is a task. The dots are the visual technique."
+      },
+      {
+        "id": "d",
+        "text": "What = branches and counts. Why = plot dots. How = determine which branch leads.",
+        "explanation": "This reverses the task and its visual implementation."
+      }
+    ]
+  },
+  {
+    "id": "t04-fp07",
+    "topic": "t04",
+    "relatedTopics": [],
+    "difficulty": "foundation",
+    "concept": "Channel accuracy",
+    "prompt": "A reader must distinguish 42% from 44% across ten departments. Which encoding supports the most precise visual comparison?",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      },
+      {
+        "label": "SI 649 W5, slide 39",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_128"
+      },
+      {
+        "label": "SI 649 W6, slide 13",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_9"
+      }
+    ],
+    "type": "mcq",
+    "correctOptionId": "a",
+    "explanation": "All ten values share a reference scale. Readers can compare small positional differences directly.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dot positions on a common percentage axis.",
+        "explanation": "All ten values share a reference scale. Readers can compare small positional differences directly."
+      },
+      {
+        "id": "b",
+        "text": "The areas of separate circles.",
+        "explanation": "Comparing two close areas requires a less precise magnitude judgment."
+      },
+      {
+        "id": "c",
+        "text": "The saturation of ten fills.",
+        "explanation": "Close saturation levels are difficult to distinguish and read quantitatively."
+      },
+      {
+        "id": "d",
+        "text": "The angles of ten separate wedges.",
+        "explanation": "Comparing angles across wedges is generally less precise than comparing aligned positions."
+      }
+    ]
+  },
+  {
+    "id": "t04-fp08",
+    "topic": "t04",
+    "relatedTopics": [],
+    "difficulty": "foundation",
+    "concept": "Matching mappings to data types",
+    "prompt": "A chart shows department, urgency (low/medium/high), and wait in minutes. Which mapping respects all three data types?",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 30",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_36"
+      },
+      {
+        "label": "SI 649 W5, slide 35",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3f78e0ee39c_0_497"
+      },
+      {
+        "label": "SI 649 W5, slide 37",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.g3fae215a692_1_90"
+      }
+    ],
+    "type": "mcq",
+    "correctOptionId": "a",
+    "explanation": "Department is nominal, urgency is ordinal, and minutes are quantitative. Each mapping preserves the relationships the data support.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Distinct hues for department, ordered shades for urgency, numerical position for minutes.",
+        "explanation": "Department is nominal, urgency is ordinal, and minutes are quantitative. Each mapping preserves the relationships the data support."
+      },
+      {
+        "id": "b",
+        "text": "Light-to-dark by department rank, unrelated shapes for urgency, position for minutes.",
+        "explanation": "Department has no inherent rank, and unrelated shapes hide urgency order."
+      },
+      {
+        "id": "c",
+        "text": "Distinct hues for department, position for urgency, arbitrary shapes for minutes.",
+        "explanation": "Arbitrary shapes do not communicate the size of numerical differences in wait."
+      },
+      {
+        "id": "d",
+        "text": "Distinct hues for all three fields, each with its own legend.",
+        "explanation": "Unordered hues can distinguish groups but do not convey rank or numerical distance."
+      }
+    ]
+  },
+  {
+    "id": "t05-fp09",
+    "topic": "t05",
+    "relatedTopics": [],
+    "difficulty": "foundation",
+    "concept": "Conjunction search",
+    "prompt": "Which target requires a conjunction search?",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 74: conjunction search",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_1190"
+      },
+      {
+        "label": "SI 649 W6, slide 76: most conjunctions",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_336"
+      },
+      {
+        "label": "SI 649 W6, slide 77: exceptions",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_374"
+      }
+    ],
+    "type": "mcq",
+    "correctOptionId": "a",
+    "explanation": "Both red and triangular occur among distractors. The target is distinguished by their combination.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A red triangle among red circles and blue triangles.",
+        "explanation": "Both red and triangular occur among distractors. The target is distinguished by their combination."
+      },
+      {
+        "id": "b",
+        "text": "The only red mark among gray marks.",
+        "explanation": "A single color feature distinguishes this target."
+      },
+      {
+        "id": "c",
+        "text": "The only triangle among circles.",
+        "explanation": "Shape alone identifies the triangle."
+      },
+      {
+        "id": "d",
+        "text": "The only moving mark in a static display.",
+        "explanation": "Motion alone separates this target."
+      }
+    ]
+  },
+  {
+    "id": "t05-fp10",
+    "topic": "t05",
+    "relatedTopics": [],
+    "difficulty": "intermediate",
+    "concept": "Weber fraction",
+    "prompt": "A person can just distinguish a bar of length 106 from one of length 100 under fixed conditions. What are ΔI and the estimated Weber fraction k?",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 87: just-noticeable difference",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_0"
+      },
+      {
+        "label": "SI 649 W6, slide 93: Weber's law",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_578"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "type": "mcq",
+    "correctOptionId": "a",
+    "explanation": "ΔI is the smallest detectable increment, 106 − 100 = 6. Divide by the starting intensity: k = 6 / 100 = 0.06.",
+    "options": [
+      {
+        "id": "a",
+        "text": "ΔI = 6 and k = 0.06.",
+        "explanation": "ΔI is the smallest detectable increment, 106 − 100 = 6. Divide by the starting intensity: k = 6 / 100 = 0.06."
+      },
+      {
+        "id": "b",
+        "text": "ΔI = 106 and k = 1.06.",
+        "explanation": "106 is the final intensity. The increment is the difference between the two lengths."
+      },
+      {
+        "id": "c",
+        "text": "ΔI = 6 and k = 6.",
+        "explanation": "Divide the increment by the baseline to obtain a dimensionless fraction."
+      },
+      {
+        "id": "d",
+        "text": "ΔI = 100 and k = 1.",
+        "explanation": "100 is the starting intensity. The threshold fraction depends on the stimulus and conditions."
+      }
+    ]
+  },
+  {
+    "id": "t05-fp11",
+    "topic": "t05",
+    "relatedTopics": [],
+    "difficulty": "intermediate",
+    "concept": "Predicting a just-noticeable difference",
+    "prompt": "Under the same conditions, assume k = 0.06. Starting at length 250, which larger length is predicted to be just distinguishable?",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 87: just-noticeable difference",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_0"
+      },
+      {
+        "label": "SI 649 W6, slide 93: Weber's law",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_578"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "type": "mcq",
+    "correctOptionId": "a",
+    "explanation": "The required increase is ΔI = kI = 0.06 × 250 = 15. Adding the increment to the baseline gives 265.",
+    "options": [
+      {
+        "id": "a",
+        "text": "265",
+        "explanation": "The required increase is ΔI = kI = 0.06 × 250 = 15. Adding the increment to the baseline gives 265."
+      },
+      {
+        "id": "b",
+        "text": "15",
+        "explanation": "15 is the increment. The question asks for the new total length."
+      },
+      {
+        "id": "c",
+        "text": "256",
+        "explanation": "Reusing an increment of 6 ignores the new baseline."
+      },
+      {
+        "id": "d",
+        "text": "250.06",
+        "explanation": "0.06 is a proportion. Multiply it by the starting length before adding."
+      }
+    ]
+  },
+  {
+    "id": "t05-fp12",
+    "topic": "t05",
+    "relatedTopics": [],
+    "difficulty": "intermediate",
+    "concept": "Stevens’ power law",
+    "prompt": "A circle of area A receives a magnitude rating of 10. Assume the fitted exponent for judged area is 0.7. What rating does the model predict for an area of 2A?",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 20: power law; printed equation corrected",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_62"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "type": "mcq",
+    "correctOptionId": "a",
+    "explanation": "The ratio of ratings is (2A/A)^0.7, about 1.62. The predicted rating is 10 × 1.62. An exponent below one compresses the perceived ratio.",
+    "options": [
+      {
+        "id": "a",
+        "text": "About 16.2.",
+        "explanation": "The ratio of ratings is (2A/A)^0.7, about 1.62. The predicted rating is 10 × 1.62. An exponent below one compresses the perceived ratio."
+      },
+      {
+        "id": "b",
+        "text": "20.0.",
+        "explanation": "A doubled rating assumes a linear response, which would require an exponent of 1."
+      },
+      {
+        "id": "c",
+        "text": "7.0.",
+        "explanation": "The exponent applies to the physical intensity ratio. It is not a multiplier on the original rating."
+      },
+      {
+        "id": "d",
+        "text": "10.7.",
+        "explanation": "The power law scales the response multiplicatively rather than adding the exponent."
+      }
+    ]
+  },
+  {
+    "id": "t05-fp13",
+    "topic": "t05",
+    "relatedTopics": [],
+    "difficulty": "intermediate",
+    "concept": "Estimating the Stevens exponent",
+    "prompt": "How could you obtain the exponent from ratings rather than being given it? Areas of 100 and 200 receive ratings of 10 and 16.2 on the same ratio scale.",
+    "sources": [
+      {
+        "label": "SI 649 W6, slide 20: power law; printed equation corrected",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5fc3e949bbe85cf0_4_62"
+      },
+      {
+        "label": "Munzner, Visualization Analysis and Design, ch. 5, pp. 103-113: channel effectiveness and psychophysics",
+        "url": "https://drive.google.com/file/d/11mm54j_RB6fcGdJEro9yWhZDT0z2GnXv/view"
+      }
+    ],
+    "type": "mcq",
+    "correctOptionId": "a",
+    "explanation": "In S = aIⁿ, taking a ratio cancels a. Taking logs gives n = log(S₂/S₁) / log(I₂/I₁). With several observations, estimate the slope of log rating versus log intensity.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compute log(16.2/10) divided by log(200/100), about 0.70.",
+        "explanation": "In S = aIⁿ, taking a ratio cancels a. Taking logs gives n = log(S₂/S₁) / log(I₂/I₁). With several observations, estimate the slope of log rating versus log intensity."
+      },
+      {
+        "id": "b",
+        "text": "Divide 16.2 by 10 to get 1.62.",
+        "explanation": "This is the perceived ratio. The exponent relates it to the physical ratio."
+      },
+      {
+        "id": "c",
+        "text": "Divide the rating change of 6.2 by the area change of 100.",
+        "explanation": "This estimates a slope on the original axes. The exponent is a slope on log axes."
+      },
+      {
+        "id": "d",
+        "text": "Use 0.7 for every size judgment.",
+        "explanation": "The exponent is estimated from judgments and varies with the stimulus, task and conditions."
+      }
+    ]
+  },
+  {
+    "id": "t04-fp14",
+    "topic": "t04",
+    "relatedTopics": [],
+    "difficulty": "foundation",
+    "concept": "Expressiveness",
+    "prompt": "A dashboard draws a rising line through three unordered product names and calls it a trend. Which design principle does that interpretation violate?",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      },
+      {
+        "label": "SI 649 W6, slide 12",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_0"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ],
+    "type": "mcq",
+    "correctOptionId": "a",
+    "explanation": "Alphabetical or arbitrary placement does not create a meaningful sequence. Unconnected marks can show the values without suggesting a trend.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Expressiveness, because the claimed progression has no counterpart in the data.",
+        "explanation": "Alphabetical or arbitrary placement does not create a meaningful sequence. Unconnected marks can show the values without suggesting a trend."
+      },
+      {
+        "id": "b",
+        "text": "Effectiveness solely because the line is thin.",
+        "explanation": "Changing line width leaves the implied progression intact."
+      },
+      {
+        "id": "c",
+        "text": "Normalization, because product totals must always be percentages.",
+        "explanation": "Counts can be valid. The issue is the claimed sequence."
+      },
+      {
+        "id": "d",
+        "text": "Sampling, because every line needs at least four points.",
+        "explanation": "Three meaningful time points can support a line. The problem here is the unordered x variable."
+      }
+    ]
+  },
+  {
+    "id": "t04-fp15",
+    "topic": "t04",
+    "relatedTopics": [],
+    "difficulty": "intermediate",
+    "concept": "Effectiveness",
+    "prompt": "A pie correctly shows four mutually exclusive shares that sum to 100%. Your reader needs to rank shares of 24% and 25%. Is the pie expressive? How could you improve effectiveness?",
+    "sources": [
+      {
+        "label": "SI 649 W5, slide 29",
+        "url": "https://docs.google.com/presentation/d/1HER-0d4vdnZtpQOzoEIa1U0jgtfCLJdnM2f65otfTiw/edit#slide=id.h60069b3f64b7903c_0_26"
+      },
+      {
+        "label": "SI 649 W6, slide 12",
+        "url": "https://docs.google.com/presentation/d/1ajw9TncBixfZJBLvVDG3pGYWR0xwnBQgj-BxRl4P_ms/edit#slide=id.h5d2b9740f511b5dc_1_0"
+      },
+      {
+        "label": "Practical Chart Selection Guide",
+        "url": "https://docs.google.com/document/d/1zDcK7v4VMIVWaGZn7uKnBGh5E16gkx1d/edit"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Yes. The slices faithfully express a part-to-whole relationship. For ranking close shares, plot dots on one numerical axis or use aligned bars with labels so the reader can distinguish the one-point gap.",
+    "explanation": "Expressiveness asks whether the display represents true relationships. Effectiveness asks how well the design supports this reader’s task.",
+    "criteria": [
+      {
+        "id": "c1",
+        "weight": 2,
+        "text": "Explain why a pie can faithfully represent these shares."
+      },
+      {
+        "id": "c2",
+        "weight": 2,
+        "text": "Identify a better encoding for the small difference and explain the perceptual advantage."
+      }
+    ]
+  },
+  {
+    "id": "t12-fp16",
+    "topic": "t12",
+    "relatedTopics": [],
+    "difficulty": "intermediate",
+    "concept": "Choropleth values",
+    "prompt": "County A records 18,000 ballots among 30,000 eligible voters. County B records 9,000 among 10,000. Which fill values answer “Where was turnout higher?”",
+    "sources": [
+      {
+        "label": "W11 slide 37: meaningful denominators",
+        "url": "https://docs.google.com/presentation/d/1HbvLDdx7Q_6lQ_4FtosVe5Z4A7_RutGcXc4aYImZ1hc/edit#slide=id.p28"
+      }
+    ],
+    "type": "mcq",
+    "correctOptionId": "a",
+    "explanation": "A choropleth assigns a value to each region. Dividing ballots by eligible voters measures participation and makes these populations comparable.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A = 60%, B = 90%.",
+        "explanation": "A choropleth assigns a value to each region. Dividing ballots by eligible voters measures participation and makes these populations comparable."
+      },
+      {
+        "id": "b",
+        "text": "A = 18,000, B = 9,000.",
+        "explanation": "Ballot counts measure volume. A larger eligible population can cast more ballots despite lower turnout."
+      },
+      {
+        "id": "c",
+        "text": "A = 67%, B = 33%, using the total ballots across both counties.",
+        "explanation": "These are shares of all ballots cast, a different denominator from each county’s eligible population."
+      },
+      {
+        "id": "d",
+        "text": "A = 30,000, B = 10,000.",
+        "explanation": "These are eligible populations, with no information about the fraction who voted."
+      }
+    ]
+  },
+  {
+    "id": "t12-fp17",
+    "topic": "t12",
+    "relatedTopics": [],
+    "difficulty": "intermediate",
+    "concept": "Election map palettes",
+    "prompt": "Choose a color scale for each county map: winning party, turnout percentage, and change in turnout since the last election. When would two contrasting hues, such as blue and red, carry different meanings?",
+    "sources": [
+      {
+        "label": "W7 slide 17: diverging palettes and meaningful reference",
+        "url": "https://docs.google.com/presentation/d/1XGhAuFmqNeMIMSOd5XbaKtD-zIv3Nx04EcnhtnR5bCE/edit#slide=id.p8"
+      }
+    ],
+    "type": "written",
+    "modelAnswer": "Use distinct labeled hues for winning party because party is nominal. Use ordered lightness for turnout from lower to higher. For signed change, use a diverging scale with a neutral zero and two hue directions. On the winner map hues name parties. On the change map they indicate direction, with intensity showing magnitude.",
+    "explanation": "Start with what the fill represents. The same colors can identify groups or represent opposite directions around a reference point. A meaningful midpoint and labeled legend make the latter interpretation possible.",
+    "criteria": [
+      {
+        "id": "c1",
+        "weight": 2,
+        "text": "Match nominal party and quantitative turnout to qualitative and sequential scales, respectively."
+      },
+      {
+        "id": "c2",
+        "weight": 2,
+        "text": "Use a diverging scale centered on zero for signed change and distinguish the two roles of hue."
+      }
+    ]
+  },
+  {
+    "id": "t03-fp18",
+    "topic": "t03",
+    "relatedTopics": [],
+    "difficulty": "foundation",
+    "concept": "Action and target",
+    "prompt": "A manager asks, “Which branch had the longest median wait on Saturday?” What are the action and the target?",
+    "sources": [
+      {
+        "label": "SI 649 W4, slide 13",
+        "url": "https://docs.google.com/presentation/d/12At6cXJcAV6-jVIrS1YcgAasdxI7tYrAFyR9HU_m754/edit#slide=id.g3f76c961cf3_2_259"
+      },
+      {
+        "label": "SI 649 W8, slide 15",
+        "url": "https://docs.google.com/presentation/d/1Eaf390Y9-kWkJMIwRrMsAO5xM_7XSkEXI42CjgHoX_8/edit#slide=id.p5"
+      }
+    ],
+    "type": "mcq",
+    "correctOptionId": "a",
+    "explanation": "Identify is the action. The maximum of a specified measure across branches, restricted to Saturday, is the target.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Identify the maximum among Saturday median wait times by branch.",
+        "explanation": "Identify is the action. The maximum of a specified measure across branches, restricted to Saturday, is the target."
+      },
+      {
+        "id": "b",
+        "text": "Filter Saturday and click the tallest bar.",
+        "explanation": "These are possible interface operations. They omit the analytical target."
+      },
+      {
+        "id": "c",
+        "text": "Summarize the distribution of all individual waits.",
+        "explanation": "A distribution summary answers a broader question and drops the branch-level medians."
+      },
+      {
+        "id": "d",
+        "text": "Compare total visits across branches.",
+        "explanation": "The grouping is right but the measure is visits rather than waiting time."
+      }
+    ]
+  }
+]

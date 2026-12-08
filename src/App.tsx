@@ -3,6 +3,7 @@ import type { Attempt, Difficulty, Question, Setup, TopicId } from "./types";
 import {
   BANK,
   BANK_VERSION,
+  FINAL_PREP,
   DIFFICULTIES,
   DIFFICULTY_LABELS,
   TOPICS,
@@ -28,6 +29,7 @@ import {
 import { PersistenceQueue } from "./lib/persistence";
 import Figure from "./components/Figure";
 
+const courseQuestionIds = new Set(BANK.map((q) => q.id));
 const defaults: Setup = {
   mode: "mock",
   topics: TOPICS.filter((t) => !t.optional).map((t) => t.id),
@@ -208,7 +210,7 @@ export default function App() {
     try {
       const seed = crypto.getRandomValues(new Uint32Array(1))[0];
       const selected = selectQuestions(
-        retry?.questions ?? BANK,
+        retry?.questions ?? (setup.mode === "final-prep" ? FINAL_PREP : BANK),
         setup,
         seed,
         retry ? getRetryIds(retry) : undefined,
@@ -434,7 +436,7 @@ function Home({
   const underway = attempts.find((a) => a.submittedAt === undefined);
   const answeredIds = new Set(
     attempts.flatMap((a) =>
-      a.questions.filter((q) => isAnswered(a, q)).map((q) => q.id),
+      a.questions.filter((q) => courseQuestionIds.has(q.id) && isAnswered(a, q)).map((q) => q.id),
     ),
   );
   const toggleTopic = (id: TopicId) =>
@@ -505,6 +507,15 @@ function Home({
             aria-label="Question bank coverage"
           />
         </aside>
+      </section>
+      <section className="resume-banner" id="final-prep" aria-labelledby="final-prep-title">
+        <div>
+          <h2 id="final-prep-title">Final Prep question bank</h2>
+          <p>{FINAL_PREP.length} practice questions based on the Final Prep Google Doc, in document order.</p>
+        </div>
+        <button className="button primary" onClick={() => start({ ...defaults, mode: "final-prep", count: "all" })}>
+          Start Final Prep
+        </button>
       </section>
       {underway && (
         <section className="resume-banner">

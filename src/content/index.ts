@@ -1,4 +1,7 @@
+import finalPrep from "./final-prep.json";
+import { validateQuestion } from "../validation";
 import type { Question, Topic } from "../types";
+export const FINAL_PREP = finalPrep.map(validateQuestion);
 export const BANK_VERSION = "2026-12-v1";
 export const TOPICS: Topic[] = [
   {

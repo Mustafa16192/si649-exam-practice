@@ -41,7 +41,9 @@ export function selectQuestions(
 ): Question[] {
   const rng = random(seed);
   let selected: Question[];
-  if (setup.mode === "mock") {
+  if (setup.mode === "final-prep") {
+    selected = bank;
+  } else if (setup.mode === "mock") {
     const challengeTopics = new Set(shuffle(core, rng).slice(0, 5));
     const hardWritten = new Set(shuffle(core, rng).slice(0, 5));
     selected = [];
@@ -82,7 +84,8 @@ export function selectQuestions(
         ? pool
         : pool.slice(0, setup.count);
   }
-  return shuffle(structuredClone(selected), rng).map((q) =>
+  const ordered = setup.mode === "final-prep" ? selected : shuffle(selected, rng);
+  return structuredClone(ordered).map((q) =>
     q.type === "mcq" ? { ...q, options: shuffle(q.options, rng) } : q,
   );
 }
@@ -102,6 +105,7 @@ export function createAttempt(
     practice: "Topic practice",
     bank: "Entire question bank",
     retry: "Targeted retry",
+    "final-prep": "Final Prep question bank",
   };
   return {
     schemaVersion: 1,

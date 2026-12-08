@@ -48,7 +48,7 @@ export function validateAttempt(value: unknown): Attempt {
   text(a.bankVersion, "bank version", 100);
   text(a.title, "title", 200);
   check(
-    ["mock", "practice", "bank", "retry"].includes(String(a.mode)),
+    ["mock", "practice", "bank", "retry", "final-prep"].includes(String(a.mode)),
     "Invalid attempt mode.",
   );
   finite(a.createdAt, "creation time");

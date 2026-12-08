@@ -319,3 +319,20 @@ test("check an MCQ in place using its shuffled option order", async ({
   await page.getByRole("button", { name: /Next question/ }).click();
   await expect(result).toBeEmpty();
 });
+
+test("Final Prep opens in source order, checks MCQs and resumes", async ({ page }) => {
+  await page.goto("./#final-prep");
+  await page.getByRole("button", { name: "Start Final Prep" }).click();
+  await expect(page.getByRole("heading", { name: "Question 1 of 18" })).toBeVisible();
+  await expect(page.locator(".stem")).toContainText("What is information visualization?");
+  await page.getByLabel("Your written answer").fill("A visual representation helps a reader reason about data.");
+  await page.getByRole("button", { name: /Next question/ }).click();
+  await page.locator('.choices input[value="b"]').check();
+  await page.getByRole("button", { name: "Check answer", exact: true }).click();
+  await expect(page.locator(".choices [role=status]")).toContainText("Incorrect.");
+  await expect(page.locator(".choices [role=status]")).toContainText("One clinic had a single extreme day");
+  await expect(page.getByText("Saved in this browser", { exact: true })).toBeVisible();
+  await page.reload();
+  await expect(page.getByRole("heading", { name: "Question 2 of 18" })).toBeVisible();
+  await expect(page.locator('.choices input[value="b"]')).toBeChecked();
+});

@@ -111,7 +111,7 @@ export type Topic = {
   description: string;
   optional?: boolean;
 };
-export type PracticeMode = "mock" | "practice" | "bank" | "retry";
+export type PracticeMode = "mock" | "practice" | "bank" | "retry" | "final-prep";
 export type Setup = {
   mode: PracticeMode;
   topics: TopicId[];
