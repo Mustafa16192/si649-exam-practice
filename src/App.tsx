@@ -403,9 +403,8 @@ export default function App() {
               emphasis is theory.
             </p>
             <p>
-              Answers are hidden in the interface until submission, not secured
-              against inspection. This is a self-study tool. A self-assessed
-              score is not an instructor grade.
+              You can check a multiple-choice answer during practice. Submit
+              your session to review all answers and see your practice score.
             </p>
           </details>
         </footer>
@@ -529,7 +528,7 @@ function Home({
             <p className="eyebrow">CHOOSE YOUR SESSION</p>
             <h2 id="setup-heading">A full rehearsal or a focused reset.</h2>
           </div>
-          <p>Solutions stay hidden until you submit.</p>
+          <p>Check answers as you go or save them for review.</p>
         </div>
         <div className="mode-grid">
           {[
@@ -1102,7 +1101,7 @@ function Exam({
             <p className="sidebar-note">
               {submitted
                 ? "Your original responses are preserved. Start a retry to answer again."
-                : "Save and return whenever you need. Solutions appear after submission."}
+                : "Check an MCQ as you go. Submit the session for scores and written-answer rubrics."}
             </p>
           </div>
         </aside>
@@ -1126,38 +1125,12 @@ function Exam({
           <QuestionBody q={q} />
           {!submitted ? (
             q.type === "mcq" ? (
-              <fieldset className="choices">
-                <legend>Choose one answer</legend>
-                {q.options.map((o, i) => (
-                  <label
-                    key={o.id}
-                    className={
-                      "choice " + (a.responses[q.id] === o.id ? "chosen" : "")
-                    }
-                  >
-                    <input
-                      type="radio"
-                      name={q.id}
-                      value={o.id}
-                      checked={a.responses[q.id] === o.id}
-                      onChange={() => response(o.id)}
-                    />
-                    <span className="choice-letter">
-                      {String.fromCharCode(65 + i)}
-                    </span>
-                    <span>
-                      <Text>{o.text}</Text>
-                    </span>
-                  </label>
-                ))}
-                <button
-                  className="text-button clear-answer"
-                  disabled={!a.responses[q.id]}
-                  onClick={() => response("")}
-                >
-                  Clear answer
-                </button>
-              </fieldset>
+              <McqChoices
+                key={a.id + q.id}
+                q={q}
+                value={a.responses[q.id] ?? ""}
+                onChange={response}
+              />
             ) : (
               <div className="written-input">
                 <label htmlFor={"answer-" + q.id}>Your written answer</label>
@@ -1259,6 +1232,91 @@ function Exam({
         </div>
       </dialog>
     </div>
+  );
+}
+
+function McqChoices({
+  q,
+  value,
+  onChange,
+}: {
+  q: Extract<Question, { type: "mcq" }>;
+  value: string;
+  onChange: (value: string) => void;
+}) {
+  const [checked, setChecked] = useState(false);
+  const selected = q.options.find((option) => option.id === value);
+  const correctIndex = q.options.findIndex(
+    (option) => option.id === q.correctOptionId,
+  );
+  const correct = q.options[correctIndex];
+  function choose(next: string) {
+    setChecked(false);
+    onChange(next);
+  }
+  return (
+    <fieldset className="choices">
+      <legend>Choose one answer</legend>
+      {q.options.map((o, i) => (
+        <label
+          key={o.id}
+          className={"choice " + (value === o.id ? "chosen" : "")}
+        >
+          <input
+            type="radio"
+            name={q.id}
+            value={o.id}
+            checked={value === o.id}
+            onChange={() => choose(o.id)}
+          />
+          <span className="choice-letter">{String.fromCharCode(65 + i)}</span>
+          <span>
+            <Text>{o.text}</Text>
+          </span>
+        </label>
+      ))}
+      <div className="choice-actions">
+        <button
+          type="button"
+          className="button secondary"
+          disabled={!value}
+          onClick={() => setChecked(true)}
+        >
+          Check answer
+        </button>
+        <button
+          className="text-button clear-answer"
+          disabled={!value}
+          onClick={() => choose("")}
+        >
+          Clear answer
+        </button>
+      </div>
+      <div role="status" aria-live="polite" aria-atomic="true">
+        {checked && selected && correct && (
+          <div className="inline-result">
+            <strong>
+              {selected.id === correct.id ? "Correct." : "Incorrect."}
+            </strong>
+            {selected.id !== correct.id && (
+              <>
+                <p>
+                  <Text>{selected.explanation}</Text>
+                </p>
+                <p>
+                  <b>Correct answer</b> ·{" "}
+                  {String.fromCharCode(65 + correctIndex)}.{" "}
+                  <Text>{correct.text}</Text>
+                </p>
+              </>
+            )}
+            <p>
+              <Text>{correct.explanation}</Text>
+            </p>
+          </div>
+        )}
+      </div>
+    </fieldset>
   );
 }
 

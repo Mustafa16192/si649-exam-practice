@@ -11,7 +11,7 @@ The bank contains 560 questions: 392 multiple-choice questions and 168 written q
 - Full-course mocks: 52 questions, comprising three MCQs and one written response per theory topic.
 - Topic practice: choose topics, difficulty, question type and session length.
 - Entire-bank practice: work through the full theory bank, optionally including tools.
-- Explanations for every MCQ option and weighted criteria for every written answer, revealed after submission.
+- Check an MCQ during a session for immediate feedback. Submission shows all option explanations and weighted criteria for written answers.
 - Separate automatic MCQ and self-assessed written scores. A combined score appears only after all written answers are reviewed.
 - Local autosave, resume, history, flags, targeted retries, JSON backups and printable review.
 - An optional 90-minute warning timer that never submits for you. This is a practice setting, not an announced exam duration.
@@ -34,7 +34,7 @@ The source snapshot is the available SI 649 course materials through December 3,
 
 Known source slips are corrected rather than copied: Stevens' power law uses `S = k I^n`; CIELAB has +a toward red, -a toward green, +b toward yellow and -b toward blue; and the formal task taxonomy distinguishes consuming information from producing it. Tool questions use linked official documentation where appropriate.
 
-Answers are hidden in the interface before submission but are present in the static application files. This is a self-study tool, not secure examination software. Self-assessed results are not instructor grades.
+Learners can reveal MCQ feedback during an attempt. The answer key is included in the static application files. This is a self-study tool, not secure examination software. Self-assessed results are not instructor grades.
 
 ## Run locally
 

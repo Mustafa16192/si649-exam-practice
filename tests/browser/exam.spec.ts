@@ -276,3 +276,46 @@ test("temporary storage failure retains work until an explicit retry succeeds", 
     page.getByRole("textbox", { name: "Your written answer" }),
   ).toHaveValue("Keep this response despite a temporary write failure.");
 });
+
+test("check an MCQ in place using its shuffled option order", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await page.getByRole("button", { name: /02 Topic practice/ }).click();
+  await page.getByLabel("Question types").selectOption("mcq");
+  await page.getByLabel("Session length").selectOption("10");
+  await page.getByRole("button", { name: /Start topic practice/ }).click();
+  const id = await page.locator(".question-controls > span").innerText();
+  const topic = JSON.parse(
+    await readFile("src/content/topics/" + id.split("-")[0] + ".json", "utf8"),
+  );
+  const question = topic.find((q: { id: string }) => q.id === id);
+  const correct = question.options.find(
+    (o: { id: string }) => o.id === question.correctOptionId,
+  );
+  const wrong = question.options.find(
+    (o: { id: string }) => o.id !== question.correctOptionId,
+  );
+  const check = page.getByRole("button", { name: "Check answer", exact: true });
+  const result = page.locator(".choices [role=status]");
+  await expect(check).toBeDisabled();
+  const choose = (id: string) =>
+    page.locator('.choices input[value="' + id + '"]').check();
+  await choose(wrong.id);
+  await check.click();
+  await expect(result).toContainText("Incorrect.");
+  await expect(result).toContainText(wrong.explanation.replaceAll("`", ""));
+  await expect(result).toContainText(correct.text.replaceAll("`", ""));
+  await choose(correct.id);
+  await expect(result).toBeEmpty();
+  await check.click();
+  await expect(result).toContainText("Correct.");
+  await expect(result).toContainText(correct.explanation.replaceAll("`", ""));
+  await page.getByRole("button", { name: "Clear answer" }).click();
+  await expect(result).toBeEmpty();
+  await expect(check).toBeDisabled();
+  await choose(wrong.id);
+  await check.click();
+  await page.getByRole("button", { name: /Next question/ }).click();
+  await expect(result).toBeEmpty();
+});
