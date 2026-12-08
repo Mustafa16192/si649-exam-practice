@@ -202,6 +202,7 @@ textarea::placeholder {
 }
 .site-header nav {
   display: flex;
+  flex-wrap: wrap;
   gap: 14px;
   align-items: center;
 }
@@ -398,6 +399,39 @@ progress::-webkit-progress-value {
 }
 progress::-moz-progress-bar {
   background: var(--green);
+}
+.prep-module {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: clamp(36px, 7vw, 80px) 24px;
+}
+.prep-module h1 {
+  font: 500 clamp(2.4rem, 6vw, 3.55rem)/1.12 Georgia, serif;
+  margin: 0;
+}
+.prep-intro {
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+.prep-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0 32px;
+}
+.prep-module details {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+}
+.prep-module summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+.prep-module li {
+  margin: 8px 0;
+}
+.site-header a[aria-current="page"] {
+  text-decoration-color: currentColor;
 }
 .resume-banner {
   display: flex;
@@ -1463,7 +1497,7 @@ tbody tr:nth-child(even) {
     font-size: 0.52rem;
   }
   .site-header nav {
-    margin-left: 53px;
+    margin-left: 0;
     gap: 8px;
     margin-top: -4px;
   }

@@ -321,7 +321,16 @@ test("check an MCQ in place using its shuffled option order", async ({
 });
 
 test("Final Prep opens in source order, checks MCQs and resumes", async ({ page }) => {
-  await page.goto("./#final-prep");
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("./");
+  const moduleLink = page.getByRole("navigation").getByRole("link", { name: "Final Prep" });
+  await moduleLink.click();
+  await expect(page).toHaveURL(/#final-prep$/);
+  await expect(page.getByRole("heading", { name: "Final Prep", exact: true })).toBeVisible();
+  await page.goBack();
+  await expect(page.getByRole("link", { name: "Open Final Prep" })).toBeVisible();
+  await page.goForward();
+  await page.reload();
   await page.getByRole("button", { name: "Start Final Prep" }).click();
   await expect(page.getByRole("heading", { name: "Question 1 of 18" })).toBeVisible();
   await expect(page.locator(".stem")).toContainText("What is information visualization?");
@@ -335,4 +344,7 @@ test("Final Prep opens in source order, checks MCQs and resumes", async ({ page 
   await page.reload();
   await expect(page.getByRole("heading", { name: "Question 2 of 18" })).toBeVisible();
   await expect(page.locator('.choices input[value="b"]')).toBeChecked();
+  await moduleLink.click();
+  await page.getByRole("button", { name: "Resume Final Prep" }).click();
+  await expect(page.getByRole("heading", { name: "Question 2 of 18" })).toBeVisible();
 });

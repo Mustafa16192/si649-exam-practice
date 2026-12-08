@@ -48,10 +48,10 @@ const date = (ms: number) =>
   }).format(ms);
 const percent = (n: number, d: number) =>
   d ? Math.round((n / d) * 100) + "%" : "Not applicable";
-function routeId() {
+function routeId(hash: string) {
   try {
-    return location.hash.startsWith("#attempt/")
-      ? decodeURIComponent(location.hash.slice(9))
+    return hash.startsWith("#attempt/")
+      ? decodeURIComponent(hash.slice(9))
       : null;
   } catch {
     return null;
@@ -126,7 +126,7 @@ function QuestionBody({ q }: { q: Question }) {
 
 export default function App() {
   const [attempts, setAttempts] = useState<Attempt[]>([]),
-    [activeId, setActiveId] = useState<string | null>(null),
+    [hash, setHash] = useState(() => location.hash),
     [ready, setReady] = useState(false);
   const [error, setError] = useState(""),
     [notice, setNotice] = useState(""),
@@ -155,8 +155,6 @@ export default function App() {
         if (live) {
           attemptsRef.current = items;
           setAttempts(items);
-          const id = routeId();
-          if (items.some((a) => a.id === id)) setActiveId(id);
         }
       })
       .catch((e) => live && setError(String(e.message)))
@@ -168,8 +166,8 @@ export default function App() {
   useEffect(() => {
     const route = () => {
       if (location.hash === "#main-content") return;
-      const id = routeId();
-      setActiveId(attemptsRef.current.some((a) => a.id === id) ? id : null);
+      setHash(location.hash);
+      if (location.hash === "#final-prep") window.scrollTo(0, 0);
     };
     window.addEventListener("hashchange", route);
     return () => window.removeEventListener("hashchange", route);
@@ -184,7 +182,9 @@ export default function App() {
     window.addEventListener("beforeunload", warn);
     return () => window.removeEventListener("beforeunload", warn);
   }, []);
+  const activeId = routeId(hash);
   const active = attempts.find((a) => a.id === activeId);
+  const finalPrep = hash === "#final-prep";
   function update(a: Attempt) {
     const next = { ...a, updatedAt: Math.max(Date.now(), a.updatedAt + 1) };
     const items = [
@@ -196,12 +196,10 @@ export default function App() {
     saver.current!.enqueue(next);
   }
   function open(a: Attempt) {
-    setActiveId(a.id);
     location.hash = "attempt/" + a.id;
     window.scrollTo(0, 0);
   }
   function home() {
-    setActiveId(null);
     location.hash = "";
     setNotice("");
     window.scrollTo(0, 0);
@@ -315,6 +313,9 @@ export default function App() {
             <button className="text-button" onClick={home}>
               Practice
             </button>
+            <a className="text-button" href="#final-prep" aria-current={finalPrep ? "page" : undefined}>
+              Final Prep
+            </a>
             <button
               className="text-button"
               onClick={() => backup()}
@@ -377,6 +378,12 @@ export default function App() {
               print={() => setPrinting(true)}
               exportAttempt={() => backup(active)}
             />
+          ) : finalPrep ? (
+            <FinalPrepSection
+              attempts={attempts.filter((a) => a.mode === "final-prep")}
+              start={() => start({ ...defaults, mode: "final-prep", count: "all" })}
+              open={open}
+            />
           ) : (
             <Home attempts={attempts} start={start} open={open} />
           )}
@@ -413,6 +420,44 @@ export default function App() {
       </div>
       {printing && active && <PrintReport a={active} />}
     </>
+  );
+}
+
+function FinalPrepSection({
+  attempts,
+  start,
+  open,
+}: {
+  attempts: Attempt[];
+  start: () => void;
+  open: (a: Attempt) => void;
+}) {
+  const latest = attempts.find((a) => a.submittedAt === undefined);
+  const reviewed = attempts.find((a) => a.submittedAt !== undefined);
+  const mcqs = FINAL_PREP.filter((q) => q.type === "mcq").length;
+  return (
+    <section className="prep-module" aria-labelledby="prep-heading">
+      <h1 id="prep-heading">Final Prep</h1>
+      <p className="prep-intro">
+        Practice the questions from the Final Prep Google Doc in document order,
+        from choosing a visual encoding to explaining Weber’s and Stevens’ laws.
+      </p>
+      <p>{mcqs} multiple choice · {FINAL_PREP.length - mcqs} written answers</p>
+      {latest && (
+        <p>Current session · {latest.questions.filter((q) => isAnswered(latest, q)).length} of {latest.questions.length} answered</p>
+      )}
+      <div className="prep-actions">
+        {latest && <button className="button primary" onClick={() => open(latest)}>Resume Final Prep</button>}
+        <button className={latest ? "button secondary" : "button primary"} onClick={start}>
+          {latest ? "Start a new attempt" : "Start Final Prep"}
+        </button>
+        {reviewed && <button className="text-button" onClick={() => open(reviewed)}>Review last submission</button>}
+      </div>
+      <details>
+        <summary>Questions in this module ({FINAL_PREP.length})</summary>
+        <ol>{FINAL_PREP.map((q) => <li key={q.id}>{q.concept}</li>)}</ol>
+      </details>
+    </section>
   );
 }
 
@@ -508,14 +553,12 @@ function Home({
           />
         </aside>
       </section>
-      <section className="resume-banner" id="final-prep" aria-labelledby="final-prep-title">
+      <section className="resume-banner" aria-labelledby="final-prep-title">
         <div>
           <h2 id="final-prep-title">Final Prep question bank</h2>
           <p>{FINAL_PREP.length} practice questions based on the Final Prep Google Doc, in document order.</p>
         </div>
-        <button className="button primary" onClick={() => start({ ...defaults, mode: "final-prep", count: "all" })}>
-          Start Final Prep
-        </button>
+        <a className="button secondary" href="#final-prep">Open Final Prep</a>
       </section>
       {underway && (
         <section className="resume-banner">
